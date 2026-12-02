@@ -17,8 +17,9 @@ interface CachedGetOptions extends FetchWithRetryOptions {
   ttlMs?: number;
 }
 
-let lastRequestAt = 0;
+let nextSlotAt = 0;
 const DEFAULT_MIN_GAP = 350;
+const USER_AGENT = "f-uno-center/0.1.0 (+https://f-uno-center.vercel.app)";
 
 /**
  * Fetch con throttle (máx ~3 req/s) y retry exponencial ante 429,
@@ -29,11 +30,15 @@ export async function fetchWithRetry(
   { retries = 2, minGapMs = DEFAULT_MIN_GAP }: FetchWithRetryOptions = {},
 ): Promise<Response> {
   for (let attempt = 0; ; attempt++) {
-    const gap = Date.now() - lastRequestAt;
-    if (gap < minGapMs) await sleep(minGapMs - gap);
-    lastRequestAt = Date.now();
+    const now = Date.now();
+    const waitSlot = Math.max(0, nextSlotAt - now);
+    nextSlotAt = Math.max(now, nextSlotAt) + minGapMs;
+    if (waitSlot > 0) await sleep(waitSlot);
 
-    const res = await fetch(url, { headers: { accept: "application/json" } });
+    const headers: Record<string, string> = { accept: "application/json" };
+    if (typeof window === "undefined") headers["user-agent"] = USER_AGENT;
+
+    const res = await fetch(url, { headers });
     if (res.status !== 429) return res;
     if (attempt >= retries) return res;
 
