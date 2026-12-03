@@ -289,6 +289,7 @@ import Layout from "../layouts/Layout.astro";
   const BASE = "https://api.jolpi.ca/ergast/f1";
   const OPENF1 = "https://api.openf1.org/v1";
   let provisionalCheckId = 0;
+  let calendarRaces = [];
 
   // ============================================================
   // COLORES DE EQUIPOS
@@ -2071,7 +2072,7 @@ import Layout from "../layouts/Layout.astro";
                 );
 
             const fastestLap =
-              r.FastestLap
+              r.FastestLap?.Time?.time
 
                 ? `
 
@@ -2534,6 +2535,18 @@ import Layout from "../layouts/Layout.astro";
     verstappen:
       3,
 
+    max_verstappen:
+      3,
+
+    rafael_camara:
+      51,
+
+    nikola_tsolov:
+      91,
+
+    frederik_vesti:
+      72,
+
     russell:
       63,
 
@@ -2599,20 +2612,32 @@ import Layout from "../layouts/Layout.astro";
   // ENCONTRAR PIT OPENF1
   // ============================================================
 
+  const dynamicDriverNumbers =
+    new Map();
+
+  function getDriverNumber(
+    driverId
+  ) {
+
+    const id =
+      normalize(driverId);
+
+    return (
+      dynamicDriverNumbers.get(id) ??
+      DRIVER_NUMBERS[id] ??
+      null
+    );
+  }
+
   function findOpenF1Pit(
     jolpicaPit,
     openf1Pits
   ) {
 
-    const driverId =
-      normalize(
+    const driverNumber =
+      getDriverNumber(
         jolpicaPit.driverId
       );
-
-    const driverNumber =
-      DRIVER_NUMBERS[
-        driverId
-      ];
 
     const lap =
       Number(
@@ -2946,21 +2971,29 @@ import Layout from "../layouts/Layout.astro";
     // HEADER
     // ==========================================================
 
-    if (race) {
+    const calMeta =
+      calendarRaces.find(
+        r => Number(r.round) === Number(round)
+      );
+
+    const headerRace =
+      race || calMeta;
+
+    if (headerRace) {
 
       heroBadge.textContent =
-        `Ronda ${race.round} · 2026`;
+        `Ronda ${headerRace.round} · 2026`;
 
       heroDate.textContent =
-        race.date ?? "";
+        headerRace.date ?? "";
 
       heroTitle.textContent =
-        race.raceName;
+        headerRace.raceName;
 
       heroSubtitle.textContent =
-        `${race.Circuit?.circuitName} — ` +
-        `${race.Circuit?.Location?.locality}, ` +
-        `${race.Circuit?.Location?.country}`;
+        `${headerRace.Circuit?.circuitName} — ` +
+        `${headerRace.Circuit?.Location?.locality}, ` +
+        `${headerRace.Circuit?.Location?.country}`;
 
     } else {
 
@@ -2980,6 +3013,24 @@ import Layout from "../layouts/Layout.astro";
 
     const results =
       race?.Results ?? [];
+
+    dynamicDriverNumbers.clear();
+
+    for (const r of results) {
+
+      const id =
+        normalize(r.Driver?.driverId);
+
+      const num =
+        Number(
+          r.Driver?.permanentNumber ??
+          r.number
+        );
+
+      if (id && Number.isFinite(num) && num > 0) {
+        dynamicDriverNumbers.set(id, num);
+      }
+    }
 
     if (
       results.length >= 3
@@ -3108,11 +3159,9 @@ import Layout from "../layouts/Layout.astro";
 
                 openf1DriverNumber:
                   op?.driver_number ??
-                  DRIVER_NUMBERS[
-                    normalize(
-                      jp.driverId
-                    )
-                  ] ??
+                  getDriverNumber(
+                    jp.driverId
+                  ) ??
                   null,
 
                 openf1Date:
@@ -3195,6 +3244,8 @@ import Layout from "../layouts/Layout.astro";
         ?.MRData
         ?.RaceTable
         ?.Races ?? [];
+
+    calendarRaces = races;
 
     const now =
       Date.now();
