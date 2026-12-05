@@ -208,7 +208,7 @@ import Layout from "../layouts/Layout.astro";
           </tbody>
         </table>
       </div>
-      <p class="text-xs text-on-surface-variant italic">Fuente Jolpica Alpha (fallback OpenF1).</p>
+      <p class="text-xs text-on-surface-variant italic">Fuente Jolpica Alpha; fallback clasificación oficial OpenF1.</p>
     </div>
     <div        id="tab-content-fp1"        class="hidden bg-panel-surface/80 border border-border-subtle rounded-2xl p-6 backdrop-blur-xl shadow-2xl space-y-4"      >
       <div class="overflow-x-auto hide-scrollbar">
@@ -232,7 +232,7 @@ import Layout from "../layouts/Layout.astro";
           </tbody>
         </table>
       </div>
-      <p class="text-xs text-on-surface-variant italic">Fuente Jolpica Alpha (fallback OpenF1).</p>
+      <p class="text-xs text-on-surface-variant italic">Fuente Jolpica Alpha; fallback clasificación oficial OpenF1.</p>
     </div>
     <div        id="tab-content-fp2"        class="hidden bg-panel-surface/80 border border-border-subtle rounded-2xl p-6 backdrop-blur-xl shadow-2xl space-y-4"      >
       <div class="overflow-x-auto hide-scrollbar">
@@ -256,7 +256,7 @@ import Layout from "../layouts/Layout.astro";
           </tbody>
         </table>
       </div>
-      <p class="text-xs text-on-surface-variant italic">En fines de semana Sprint no hay FP2. Fuente Jolpica Alpha (fallback OpenF1).</p>
+      <p class="text-xs text-on-surface-variant italic">En fines de semana Sprint no hay FP2. Fuente Jolpica Alpha; fallback clasificación oficial OpenF1.</p>
     </div>
     <div        id="tab-content-fp3"        class="hidden bg-panel-surface/80 border border-border-subtle rounded-2xl p-6 backdrop-blur-xl shadow-2xl space-y-4"      >
       <div class="overflow-x-auto hide-scrollbar">
@@ -280,7 +280,7 @@ import Layout from "../layouts/Layout.astro";
           </tbody>
         </table>
       </div>
-      <p class="text-xs text-on-surface-variant italic">En fines de semana Sprint no hay FP3. Fuente Jolpica Alpha (fallback OpenF1).</p>
+      <p class="text-xs text-on-surface-variant italic">En fines de semana Sprint no hay FP3. Fuente Jolpica Alpha; fallback clasificación oficial OpenF1.</p>
     </div>
   </div>
 </div>
@@ -343,7 +343,27 @@ import Layout from "../layouts/Layout.astro";
   // FETCH
   // ============================================================
 
-  async function fetchJson(url) {
+  function openF1Throttle(run: () => Promise<any>) {
+    const w = window as any;
+    w.__openf1Chain = w.__openf1Chain || Promise.resolve();
+    w.__openf1Last = w.__openf1Last || 0;
+    const task = async () => {
+      const wait = Math.max(0, w.__openf1Last + 400 - Date.now());
+      if (wait > 0) await new Promise((r) => setTimeout(r, wait));
+      w.__openf1Last = Date.now();
+      return run();
+    };
+    const p = w.__openf1Chain.then(task, task);
+    w.__openf1Chain = p.then(() => undefined, () => undefined);
+    return p;
+  }
+
+  async function fetchJson(url: string) {
+    if (String(url).startsWith(OPENF1)) return openF1Throttle(() => fetchJsonRaw(url));
+    return fetchJsonRaw(url);
+  }
+
+  async function fetchJsonRaw(url: string) {
 
     try {
 
@@ -373,7 +393,12 @@ import Layout from "../layouts/Layout.astro";
     }
   }
 
-  async function fetchJsonFresh(url) {
+  async function fetchJsonFresh(url: string) {
+    if (String(url).startsWith(OPENF1)) return openF1Throttle(() => fetchJsonFreshRaw(url));
+    return fetchJsonFreshRaw(url);
+  }
+
+  async function fetchJsonFreshRaw(url: string) {
 
     const controller =
       new AbortController();
@@ -3480,7 +3505,25 @@ import Layout from "../layouts/Layout.astro";
   function norm(v) { return String(v ?? "").trim().toLowerCase(); }
 
   let blocked401 = false;
-  async function fetchJson2(url) {
+  function openF1Throttle(run: () => Promise<any>) {
+    const w = window as any;
+    w.__openf1Chain = w.__openf1Chain || Promise.resolve();
+    w.__openf1Last = w.__openf1Last || 0;
+    const task = async () => {
+      const wait = Math.max(0, w.__openf1Last + 400 - Date.now());
+      if (wait > 0) await sleep(wait);
+      w.__openf1Last = Date.now();
+      return run();
+    };
+    const p = w.__openf1Chain.then(task, task);
+    w.__openf1Chain = p.then(() => undefined, () => undefined);
+    return p;
+  }
+  async function fetchJson2(url: string) {
+    if (String(url).startsWith(OPENF1_2)) return openF1Throttle(() => fetchJson2Raw(url));
+    return fetchJson2Raw(url);
+  }
+  async function fetchJson2Raw(url: string) {
     try {
       const res = await fetch(url);
       if (res.status === 401) { blocked401 = true; return null; }
@@ -3600,12 +3643,20 @@ import Layout from "../layouts/Layout.astro";
       emptyRow(tbodyId, 6, "Sin datos en OpenF1 (sesión no disputada o sin históricos).");
       return;
     }
-    const best = rows[0].best;
+    let best = null;
+    for (const r of rows) {
+      if (r.best != null && (best == null || r.best < best)) best = r.best;
+    }
     $(tbodyId).innerHTML = rows.map((r, i) => {
       const pos = i + 1;
-      const gap = pos === 1 || r.best == null || best == null
+      const officialGap = r.gap != null && Number.isFinite(Number(r.gap)) ? Number(r.gap) : null;
+      const gap = pos === 1
         ? `<span class="text-primary font-bold">LÍDER</span>`
-        : `<span class="text-on-surface-variant">+${(r.best - best).toFixed(3)}</span>`;
+        : officialGap != null
+          ? `<span class="text-on-surface-variant">+${officialGap.toFixed(3)}</span>`
+          : (r.best == null || best == null
+            ? `<span class="text-on-surface-variant">--</span>`
+            : `<span class="text-on-surface-variant">+${(r.best - best).toFixed(3)}</span>`);
       return `<tr class="hover:bg-surface-container-high/40 transition-colors border-b border-border-subtle/30">
         <td class="py-3.5 px-3 text-center font-bold ${pos <= 3 ? "text-primary-container" : "text-on-surface-variant"}">${pos}</td>
         <td class="py-3.5 px-3"><div class="flex items-center gap-2.5"><span class="w-1 h-5 rounded-full shrink-0" style="background-color: ${r.color}"></span><span class="font-bold text-on-surface uppercase tracking-tight">${r.name}</span><span class="text-xs text-on-surface-variant ml-2 font-mono">${r.acro}</span></div></td>
@@ -3632,13 +3683,15 @@ import Layout from "../layouts/Layout.astro";
     }
     loadingRow(tbodyId, 6, "Cargando datos OpenF1...");
     await sleep(300);
-    const [drivers, laps] = await Promise.all([
+    const [drivers, laps, sessionResult] = await Promise.all([
       fetchJson2(`${OPENF1_2}/drivers?session_key=${session.session_key}`),
       fetchJson2(`${OPENF1_2}/laps?session_key=${session.session_key}`).then((d) => (sleep(300).then(() => d))),
+      fetchJson2(`${OPENF1_2}/session_result?session_key=${session.session_key}`),
     ]);
     const dList = Array.isArray(drivers) ? drivers : [];
     const lList = Array.isArray(laps) ? laps : [];
-    if (!dList.length && !lList.length) {
+    const srList = Array.isArray(sessionResult) ? sessionResult : [];
+    if (!dList.length && !lList.length && !srList.length) {
       emptyRow(tbodyId, 6, blocked401 ? BLOCKED_MSG : "Sin datos en OpenF1 (sesión no disputada o sin históricos).");
       sessionCache.set(key, []);
       return;
@@ -3653,15 +3706,38 @@ import Layout from "../layouts/Layout.astro";
         if (prev == null || l.lap_duration < prev) bestMap.set(l.driver_number, l.lap_duration);
       }
     }
-    const rows = dList.map((d) => ({
-      num: d.driver_number,
-      name: (d.full_name || d.name_acronym || `#${d.driver_number}`).toUpperCase(),
-      acro: d.name_acronym || "",
-      team: d.team_name || "--",
-      color: d.team_colour ? `#${String(d.team_colour).replace("#", "")}` : "#a1a1aa",
-      best: bestMap.get(d.driver_number) ?? null,
-      laps: countMap.get(d.driver_number) || 0,
-    })).sort((a, b) => (a.best ?? Infinity) - (b.best ?? Infinity));
+    const driverMap = new Map(dList.map((d) => [Number(d.driver_number), d]));
+    const rowsFromResult = srList
+      .filter((r) => r.driver_number != null && r.position != null)
+      .sort((a, b) => Number(a.position) - Number(b.position))
+      .map((r) => {
+        const d = driverMap.get(Number(r.driver_number)) || {};
+        return {
+          num: r.driver_number,
+          name: (d.full_name || d.name_acronym || `#${r.driver_number}`).toUpperCase(),
+          acro: d.name_acronym || "",
+          team: d.team_name || "--",
+          color: d.team_colour ? `#${String(d.team_colour).replace("#", "")}` : "#a1a1aa",
+          best: r.duration != null ? Number(r.duration) : null,
+          gap: r.gap_to_leader != null ? Number(r.gap_to_leader) : null,
+          laps: r.number_of_laps != null ? Number(r.number_of_laps) : (countMap.get(Number(r.driver_number)) || 0),
+        };
+      });
+    const classified = new Set(rowsFromResult.map((r) => Number(r.num)));
+    const rowsFromLaps = dList
+      .filter((d) => !classified.has(Number(d.driver_number)))
+      .map((d) => ({
+        num: d.driver_number,
+        name: (d.full_name || d.name_acronym || `#${d.driver_number}`).toUpperCase(),
+        acro: d.name_acronym || "",
+        team: d.team_name || "--",
+        color: d.team_colour ? `#${String(d.team_colour).replace("#", "")}` : "#a1a1aa",
+        best: bestMap.get(d.driver_number) ?? null,
+        gap: null,
+        laps: countMap.get(d.driver_number) || 0,
+      }))
+      .sort((a, b) => (a.best ?? Infinity) - (b.best ?? Infinity));
+    const rows = rowsFromResult.length ? rowsFromResult.concat(rowsFromLaps) : rowsFromLaps;
     sessionCache.set(key, rows);
     renderOpenF1Session(tbodyId, rows);
   }
@@ -3696,14 +3772,17 @@ import Layout from "../layouts/Layout.astro";
         laps: r.laps ?? "--",
         pos: Number(r.position) || 99,
       }))
-      .sort((a, b) => (a.best ?? Infinity) - (b.best ?? Infinity) || a.pos - b.pos);
-    const best = rows.find((x) => x.best != null)?.best ?? null;
+      .sort((a, b) => a.pos - b.pos || (a.best ?? Infinity) - (b.best ?? Infinity));
+    let best = null;
+    for (const x of rows) {
+      if (x.best != null && (best == null || x.best < best)) best = x.best;
+    }
     $(tbodyId).innerHTML = rows.map((r, i) => {
-      const pos = i + 1;
-      const gap = best == null
-        ? `<span class="text-on-surface-variant">—</span>`
-        : (pos === 1 || r.best == null
-          ? `<span class="text-primary font-bold">LÍDER</span>`
+      const pos = r.pos !== 99 ? r.pos : i + 1;
+      const gap = pos === 1
+        ? `<span class="text-primary font-bold">LÍDER</span>`
+        : (r.best == null || best == null
+          ? `<span class="text-on-surface-variant">--</span>`
           : `<span class="text-on-surface-variant">+${(r.best - best).toFixed(3)}</span>`);
       return `<tr class="hover:bg-surface-container-high/40 transition-colors border-b border-border-subtle/30">
         <td class="py-3.5 px-3 text-center font-bold ${pos <= 3 ? "text-primary-container" : "text-on-surface-variant"}">${pos}</td>

@@ -150,18 +150,27 @@ import Layout from "../layouts/Layout.astro";
   let alphaEntries: AlphaEntry[] = [];
 
   // ---- Helpers ----
+  let fetchChain: Promise<any> = Promise.resolve();
+  let lastFetchAt = 0;
   async function fetchSeq(url: string, delayMs = 300): Promise<any[]> {
-    await SLEEP(delayMs);
-    try {
-      const res = await fetch(url);
-      if (res.status === 401) {
-        globalBlocked = true;
-        return [];
-      }
-      if (!res.ok) return [];
-      const d = await res.json();
-      return Array.isArray(d) ? d : [];
-    } catch { return []; }
+    const run = async (): Promise<any[]> => {
+      const wait = Math.max(delayMs, lastFetchAt + 400 - Date.now());
+      if (wait > 0) await SLEEP(wait);
+      lastFetchAt = Date.now();
+      try {
+        const res = await fetch(url);
+        if (res.status === 401) {
+          globalBlocked = true;
+          return [];
+        }
+        if (!res.ok) return [];
+        const d = await res.json();
+        return Array.isArray(d) ? d : [];
+      } catch { return []; }
+    };
+    const p = fetchChain.then(run, run);
+    fetchChain = p.then(() => undefined, () => undefined);
+    return p;
   }
 
   function fmtTime(sec: number | null | undefined): string {
@@ -573,20 +582,35 @@ import Layout from "../layouts/Layout.astro";
 
   // ---- Results render ----
   // Solo para sesiones por mejor vuelta (FP/Quali/SQ). Carrera/Sprint usan render oficial.
-  function renderResults(drivers: any[], laps: any[], stints: any[]) {
+  // Si llega session_result (clasificación oficial de OpenF1/Alpha), ese manda:
+  // posición, tiempo y diferencia salen de ahí; /laps solo aporta los sectores.
+  function renderResults(drivers: any[], laps: any[], stints: any[], sessionResult?: any[]) {
     setTableMode("practice");
-    if (!drivers.length && !laps.length) {
+
+    const officialList = (sessionResult ?? [])
+      .filter((r: any) => r?.driver_number != null && r?.position != null)
+      .sort((a: any, b: any) => Number(a.position) - Number(b.position));
+
+    if (!drivers.length && !laps.length && !officialList.length) {
       resultsTbody.innerHTML = `<tr><td colspan="9" class="py-12 text-center text-on-surface-variant">No hay datos disponibles para esta sesión todavía.</td></tr>`;
       return;
     }
 
+    const officialByNumber = new Map<number, any>();
+    for (const r of officialList) officialByNumber.set(Number(r.driver_number), r);
+
     // Build best lap per driver
     const bestLapMap = new Map<number, { time: number; s1: number | null; s2: number | null; s3: number | null }>();
+    const lapsByDriver = new Map<number, any[]>();
     for (const l of laps) {
       if (!l.driver_number || !l.lap_duration) continue;
-      const existing = bestLapMap.get(l.driver_number);
+      const num = Number(l.driver_number);
+      const list = lapsByDriver.get(num) ?? [];
+      list.push(l);
+      lapsByDriver.set(num, list);
+      const existing = bestLapMap.get(num);
       if (!existing || l.lap_duration < existing.time) {
-        bestLapMap.set(l.driver_number, {
+        bestLapMap.set(num, {
           time: l.lap_duration,
           s1: l.duration_sector_1 ?? null,
           s2: l.duration_sector_2 ?? null,
@@ -595,54 +619,95 @@ import Layout from "../layouts/Layout.astro";
       }
     }
 
-    // Session best sectors
+    // Para pilotos con tiempo oficial, buscar la vuelta exacta que produjo ese tiempo.
+    // Si no se encuentra, no mostramos sectores de una vuelta potencialmente borrada.
+    function lapInfoFor(driverNumber: number) {
+      const official = officialByNumber.get(driverNumber);
+      const officialTime = official?.duration != null ? Number(official.duration) : null;
+      if (officialTime != null && Number.isFinite(officialTime)) {
+        const match = (lapsByDriver.get(driverNumber) ?? []).find(
+          (l: any) => l.lap_duration != null && Math.abs(Number(l.lap_duration) - officialTime) < 0.002
+        );
+        return {
+          time: officialTime,
+          s1: match?.duration_sector_1 ?? null,
+          s2: match?.duration_sector_2 ?? null,
+          s3: match?.duration_sector_3 ?? null,
+        };
+      }
+      return bestLapMap.get(driverNumber) ?? null;
+    }
+
+    // Session best sectors (solo vueltas válidas)
     let bestS1 = Infinity, bestS2 = Infinity, bestS3 = Infinity, bestOverall = Infinity;
-    for (const [, v] of bestLapMap) {
-      if (v.time < bestOverall) bestOverall = v.time;
-      if (v.s1 && v.s1 < bestS1) bestS1 = v.s1;
-      if (v.s2 && v.s2 < bestS2) bestS2 = v.s2;
-      if (v.s3 && v.s3 < bestS3) bestS3 = v.s3;
+    const allNumbers = new Set<number>();
+    for (const d of drivers) if (d.driver_number != null) allNumbers.add(Number(d.driver_number));
+    for (const r of officialList) allNumbers.add(Number(r.driver_number));
+    const lapInfoMap = new Map<number, { time: number; s1: number | null; s2: number | null; s3: number | null } | null>();
+    for (const num of allNumbers) {
+      const info = lapInfoFor(num);
+      lapInfoMap.set(num, info);
+      if (!info) continue;
+      if (info.time < bestOverall) bestOverall = info.time;
+      if (info.s1 && info.s1 < bestS1) bestS1 = info.s1;
+      if (info.s2 && info.s2 < bestS2) bestS2 = info.s2;
+      if (info.s3 && info.s3 < bestS3) bestS3 = info.s3;
     }
 
     // Current compound per driver from stints
     const compoundMap = new Map<number, string>();
-    for (const s of stints) {
-      const existing = compoundMap.get(s.driver_number);
-      if (!existing) compoundMap.set(s.driver_number, s.compound ?? "UNKNOWN");
-      // prefer latest stint
-    }
-    for (const s of [...stints].sort((a,b) => a.stint_number - b.stint_number)) {
-      if (s.compound) compoundMap.set(s.driver_number, s.compound);
+    for (const s of [...stints].sort((a, b) => a.stint_number - b.stint_number)) {
+      if (s.compound) compoundMap.set(Number(s.driver_number), s.compound);
     }
 
-    // Last known position per driver
-    const posMap = new Map<number, number>();
-    for (const d of drivers) {
-      if (d.driver_number) posMap.set(d.driver_number, d.position ?? 99);
+    // Orden: clasificación oficial si existe; si no, mejor vuelta.
+    let rows: { d: any; sr: any | null; fallbackPos: number }[];
+    if (officialList.length) {
+      const driverMap = new Map(drivers.map((d) => [Number(d.driver_number), d]));
+      const classified = new Set(officialList.map((r) => Number(r.driver_number)));
+      const maxOfficialPos = Math.max(...officialList.map((r) => Number(r.position) || 0));
+      const rest = drivers
+        .filter((d) => !classified.has(Number(d.driver_number)))
+        .sort((a, b) => (bestLapMap.get(Number(a.driver_number))?.time ?? Infinity) - (bestLapMap.get(Number(b.driver_number))?.time ?? Infinity));
+      rows = [
+        ...officialList.map((r) => ({
+          d: driverMap.get(Number(r.driver_number)) ?? { driver_number: r.driver_number },
+          sr: r,
+          fallbackPos: Number(r.position),
+        })),
+        ...rest.map((d, i) => ({ d, sr: null, fallbackPos: maxOfficialPos + i + 1 })),
+      ];
+    } else {
+      rows = [...drivers]
+        .sort((a, b) => {
+          const aLap = bestLapMap.get(Number(a.driver_number))?.time ?? Infinity;
+          const bLap = bestLapMap.get(Number(b.driver_number))?.time ?? Infinity;
+          if (aLap !== bLap) return aLap - bLap;
+          return (a.position ?? 99) - (b.position ?? 99);
+        })
+        .map((d, i) => ({ d, sr: null, fallbackPos: i + 1 }));
     }
 
-    // Build rows from drivers list (sorted by best lap time if available, else position)
-    const rows = [...drivers].sort((a, b) => {
-      const aLap = bestLapMap.get(a.driver_number)?.time ?? Infinity;
-      const bLap = bestLapMap.get(b.driver_number)?.time ?? Infinity;
-      if (aLap !== bLap) return aLap - bLap;
-      return (a.position ?? 99) - (b.position ?? 99);
-    });
-
-    // Update summary best lap
-    if (bestOverall !== Infinity) {
-      sumBest.textContent = fmtTime(bestOverall);
+    // Mejor vuelta del líder (oficial si está disponible)
+    let leaderBest: number | null = null;
+    const officialLeader = officialList.find((r) => Number(r.position) === 1) ?? officialList[0];
+    if (officialLeader?.duration != null && Number.isFinite(Number(officialLeader.duration))) {
+      leaderBest = Number(officialLeader.duration);
+    } else if (bestOverall !== Infinity) {
+      leaderBest = bestOverall;
     }
 
-    let leaderBest: number | null = bestOverall !== Infinity ? bestOverall : null;
+    if (leaderBest != null) sumBest.textContent = fmtTime(leaderBest);
 
-    resultsTbody.innerHTML = rows.map((d, idx) => {
-      const lap = bestLapMap.get(d.driver_number);
-      const compound = compoundMap.get(d.driver_number) ?? "UNKNOWN";
+    resultsTbody.innerHTML = rows.map(({ d, sr, fallbackPos }) => {
+      const num = Number(d.driver_number);
+      const lap = lapInfoMap.get(num) ?? null;
+      const compound = compoundMap.get(num) ?? "UNKNOWN";
       const cCls = compoundClass(compound);
       const cLabel = compoundLabel(compound);
       const color = teamColor(d.team_colour);
-      const pos = idx + 1;
+      const pos = sr?.position != null ? Number(sr.position) : fallbackPos;
+      const bestTime = sr?.duration != null ? Number(sr.duration) : (lap?.time ?? null);
 
       const s1 = lap?.s1 ?? null;
       const s2 = lap?.s2 ?? null;
@@ -652,9 +717,14 @@ import Layout from "../layouts/Layout.astro";
       const s2Cls = s2 !== null && Math.abs(s2 - bestS2) < 0.001 ? "sector-best" : (s2 !== null ? "sector-personal" : "");
       const s3Cls = s3 !== null && Math.abs(s3 - bestS3) < 0.001 ? "sector-best" : (s3 !== null ? "sector-personal" : "");
 
-      const gapDisplay = pos === 1 || !lap || !leaderBest
+      const officialGap = sr?.gap_to_leader != null ? Number(sr.gap_to_leader) : null;
+      const gapDisplay = pos === 1
         ? `<span class="text-primary font-bold">LÍDER</span>`
-        : `<span class="text-on-surface-variant">+${(lap.time - leaderBest).toFixed(3)}</span>`;
+        : officialGap != null
+          ? `<span class="text-on-surface-variant">+${officialGap.toFixed(3)}</span>`
+          : (bestTime != null && leaderBest != null
+            ? `<span class="text-on-surface-variant">+${(bestTime - leaderBest).toFixed(3)}</span>`
+            : `<span class="text-on-surface-variant">--</span>`);
 
       return `
         <tr class="hover:bg-surface-container-high/40 transition-colors group">
@@ -675,7 +745,7 @@ import Layout from "../layouts/Layout.astro";
             <span class="text-xs font-bold px-2 py-0.5 rounded border ${cCls}">${cLabel}</span>
           </td>
           <td class="py-3.5 px-3 text-center font-mono font-bold text-on-surface text-xs">
-            ${lap ? fmtTime(lap.time) : "<span class='text-on-surface-variant/40'>--</span>"}
+            ${bestTime != null ? fmtTime(bestTime) : "<span class='text-on-surface-variant/40'>--</span>"}
           </td>
           <td class="py-3.5 px-3 text-center font-mono text-xs">
             <span class="${s1Cls}">${s1 ? s1.toFixed(3) : "<span class='text-on-surface-variant/30'>--</span>"}</span>
@@ -781,15 +851,16 @@ import Layout from "../layouts/Layout.astro";
       return;
     }
 
-    const [drivers, laps, stints, weather, raceControl] = await Promise.all([
+    const [drivers, laps, stints, weather, raceControl, sessionResult] = await Promise.all([
       fetchSeq(`${OPENF1}/drivers?session_key=${sessionKey}`, 0),
       fetchSeq(`${OPENF1}/laps?session_key=${sessionKey}`, 350),
       fetchSeq(`${OPENF1}/stints?session_key=${sessionKey}`, 350),
       fetchSeq(`${OPENF1}/weather?session_key=${sessionKey}`, 350),
       fetchSeq(`${OPENF1}/race_control?session_key=${sessionKey}`, 350),
+      fetchSeq(`${OPENF1}/session_result?session_key=${sessionKey}`, 350),
     ]);
 
-    const hasData = drivers.length > 0 || laps.length > 0;
+    const hasData = drivers.length > 0 || laps.length > 0 || sessionResult.length > 0;
 
     if (!hasData) {
       showPanel("nodata");
@@ -799,7 +870,8 @@ import Layout from "../layouts/Layout.astro";
 
     showPanel("results");
     summaryBar.classList.remove("hidden");
-    renderResults(drivers, laps, stints);
+    dataSourceLabel.textContent = sessionResult.length ? "Datos oficiales (OpenF1)" : "Datos OpenF1 (provisional)";
+    renderResults(drivers, laps, stints, sessionResult);
     renderWeather(weather);
     renderRaceControl(raceControl);
   }
@@ -835,7 +907,7 @@ import Layout from "../layouts/Layout.astro";
 
   // Adapta resultados Alpha al formato que espera renderResults (solo sesiones por mejor vuelta)
   // Para R/SR no se usa: tienen tiempo total + FLAP, y se ordenan por posición oficial.
-  function adaptAlpha(list: any[], code?: string): { drivers: any[]; laps: any[] } {
+  function adaptAlpha(list: any[], code?: string): { drivers: any[]; laps: any[]; sessionResult: any[] } {
     const isRace = code ? isAlphaRaceCode(code) : false;
     const drivers = list.map((r: any) => ({
       driver_number: r.car_number ?? r.driver?.permanent_car_number ?? 0,
@@ -854,10 +926,19 @@ import Layout from "../layouts/Layout.astro";
         duration_sector_3: null,
       };
     }).filter((l: any) => l.driver_number && l.lap_duration);
-    return { drivers, laps };
+    const sessionResult = list
+      .map((r: any) => ({
+        driver_number: r.car_number ?? r.driver?.permanent_car_number ?? 0,
+        position: r.position,
+        duration: isRace ? parseAlphaTime(r.components?.FLAP?.time ?? null) : parseAlphaTime(r.time),
+        gap_to_leader: null,
+        number_of_laps: r.laps ?? null,
+      }))
+      .filter((r: any) => r.driver_number && r.position != null);
+    return { drivers, laps, sessionResult };
   }
 
-  async function loadAlphaSession(entry: AlphaEntry, allowFallback = true): Promise<boolean> {
+  async function loadAlphaSession(entry: AlphaEntry): Promise<boolean> {
     showPanel("none");
     resultsTbody.innerHTML = `<tr><td colspan="9" class="py-12 text-center text-on-surface-variant"><span class="animate-pulse">Cargando datos...</span></td></tr>`;
     weatherPanel.classList.add("hidden");
@@ -867,18 +948,6 @@ import Layout from "../layouts/Layout.astro";
 
     const j = await fetchAlpha(entry.results_url);
     const list = j?.data?.results ?? [];
-
-    if (!list.length && allowFallback) {
-      // La última sesión iniciada puede no tener datos aún → probar anteriores
-      const idx = alphaEntries.findIndex(e => e.code === entry.code);
-      for (let i = idx - 1; i >= 0; i--) {
-        const prev = await fetchAlpha(alphaEntries[i].results_url);
-        if ((prev?.data?.results ?? []).length) {
-          sessionSelect.value = alphaEntries[i].code;
-          return loadAlphaSession(alphaEntries[i], false);
-        }
-      }
-    }
 
     if (!list.length) {
       showPanel("nodata");
@@ -897,8 +966,8 @@ import Layout from "../layouts/Layout.astro";
       // Carrera / Sprint: orden oficial por posición, como en Resultados
       renderAlphaOfficialRace(list);
     } else {
-      const { drivers, laps } = adaptAlpha(list, entry.code);
-      renderResults(drivers, laps, []);
+      const { drivers, laps, sessionResult } = adaptAlpha(list, entry.code);
+      renderResults(drivers, laps, [], sessionResult);
     }
     return true;
   }
@@ -972,7 +1041,7 @@ import Layout from "../layouts/Layout.astro";
       ).join("");
       const latest = [...entries].reverse().find(e => e.ts <= now) ?? entries[0];
       sessionSelect.value = latest.code;
-      await loadAlphaSession(latest, true);
+      await loadAlphaSession(latest);
     }
 
     // Reintentar OpenF1 en segundo plano para recuperar el modo completo
@@ -1002,7 +1071,7 @@ import Layout from "../layouts/Layout.astro";
         if (entry) {
           sumSession.textContent = entry.label;
           tableTitle.textContent = `Resultados — ${entry.label}`;
-          await loadAlphaSession(entry, false);
+          await loadAlphaSession(entry);
         }
         return;
       }
