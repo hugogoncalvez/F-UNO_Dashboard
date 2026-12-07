@@ -14,7 +14,7 @@
     "teamColor": "#0093CC",
     "source": "Olé",
     "originalLink": "https://www.ole.com.ar/opinion/colapinto-puntos-podio-2027_0_Fe7wd6vfsf.html",
-    "date": "2026-12-07T15:14:04.149Z"
+    "date": "2026-12-07T18:14:03.434Z"
   },
   {
     "slug": "colapinto-cierra-2026-en-p11-tras-peor-largada-del-ano-en-abu-dhabi",
@@ -32,7 +32,59 @@
     "teamColor": "#0093CC",
     "source": "Motorsport.com LAT",
     "originalLink": "https://lat.motorsport.com/f1/news/colapinto-lamenta-peor-largada-del-ano-tras-terminar-cerca-de-los-puntos-en-abu-dhabi/10881055/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-F1&amp;utm_term=News&amp;utm_content=lat",
-    "date": "2026-12-07T15:14:03.149Z"
+    "date": "2026-12-07T18:14:02.434Z"
+  },
+  {
+    "slug": "f1-de-la-crisis-del-yo-yo-en-melbourne-al-exito-tecnico-en-abu-dhabi",
+    "title": "F1: De la crisis del 'yo-yo' en Melbourne al éxito técnico en Abu Dhabi",
+    "summary": "La F1 superó la crisis de las nuevas unidades de potencia que paralizó un tercio de los coches en los test de febrero. Tras 273 días de ajustes, la temporada cerró con una carrera competitiva en Yas Marina.",
+    "content": "<p>El 28 de febrero, los test de pretemporada en Sakhir revelaron una crisis técnica grave: un tercio de los monoplazas se quedó parado en la parrilla y solo los motores de Ferrari completaron el procedimiento de salida aceptablemente. Max Verstappen cuestionó su continuidad ante el descontento generalizado con las nuevas unidades de potencia.</p><p>El 8 de marzo, en Melbourne, se confirmó el problema con el fenómeno del 'yo-yo', donde grandes diferencias en la disponibilidad de energía eléctrica provocaban intercambios de posición no intencionados. Mercedes dominó, pero la crítica mediática y de pilotos fue unánime. El 6 de diciembre, en Yas Marina, la temporada concluyó con una carrera apasionante donde Max Verstappen logró su quinto triunfo del año, escoltado en el podio por Andrea Kimi Antonelli y Oscar Piastri, tras 273 días de correcciones técnicas.</p>",
+    "category": "Técnica",
+    "keyPoints": [
+      "28 de febrero: Test en Sakhir con un tercio de los coches parados en la parrilla.",
+      "8 de marzo: Carrera de Melbourne marcada por el fenómeno del 'yo-yo' y dominio de Mercedes.",
+      "6 de diciembre: Cierre de temporada en Abu Dhabi con victoria de Verstappen (5º triunfo) y podio de Antonelli y Piastri."
+    ],
+    "team": "general",
+    "teamColor": "#e10600",
+    "source": "Motorsport.com ES",
+    "originalLink": "https://es.motorsport.com/f1/news/opinion-como-formula1-salvado-si-misma/10881118/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-F1&amp;utm_term=News&amp;utm_content=es",
+    "date": "2026-12-07T17:31:52.000Z"
+  },
+  {
+    "slug": "briatore-fija-objetivo-para-alpine-2027-cerrar-brecha-con-los-cuatro-grandes-tra",
+    "title": "Briatore fija objetivo para Alpine 2027: cerrar brecha con los cuatro grandes tras ser 6°",
+    "summary": "Flavio Briatore exige mayor ambición a Alpine para 2027 tras pasar de último a sexto en Constructores. El equipo busca reducir la distancia con los cuatro líderes mediante la constancia.",
+    "content": "<p>Flavio Briatore, asesor ejecutivo de Alpine, estableció como meta para la temporada 2027 achicar la distancia con los cuatro equipos líderes de la Fórmula 1. Tras una campaña en la que la escudería ascendió del último al sexto puesto en el Mundial de Constructores, Briatore afirmó que el equipo cuenta con los elementos necesarios para ser más ambicioso, destacando la regularidad como clave para competir habitualmente con los mejores.</p><p>En la temporada 2025, Alpine sumó 89 puntos, superando su posición anterior de último lugar. Pierre Gasly aportó 54 puntos (10° en pilotos) y Franco Colapinto 35 (12° en pilotos). La brecha actual es de 27 puntos frente a Racing Bulls (quinto, 116 pts) y de 395 puntos frente a McLaren (cuarto, 484 pts). Briatore solicitó un alto nivel de exigencia tanto a los pilotos como al equipo técnico para sostener el rendimiento en las carreras donde el auto tiene ritmo para pelear por posiciones de podio o puntos.</p>",
+    "category": "Equipo",
+    "keyPoints": [
+      "Alpine terminó 6° en Constructores 2025 con 89 puntos, saliendo del último puesto.",
+      "Gasly sumó 54 pts (10°) y Colapinto 35 pts (12°) en el campeonato de pilotos.",
+      "La diferencia con el 5° puesto (Racing Bulls) es de 27 puntos; con el 4° (McLaren) es de 395 puntos.",
+      "Briatore prioriza la constancia y la exigencia para 2027 para reducir la brecha con los cuatro grandes."
+    ],
+    "team": "alpine",
+    "teamColor": "#0093CC",
+    "source": "Olé",
+    "originalLink": "https://www.ole.com.ar/autos/flaviobriatore-alpine-formula1-mundialdeconstructores-pierregasly-francocolapinto_0_fyTSelS4TD.html",
+    "date": "2026-12-07T17:24:27.000Z"
+  },
+  {
+    "slug": "audi-redisena-su-motor-de-f1-para-2028-tras-deficit-del-4-frente-a-red-bull",
+    "title": "Audi rediseña su motor de F1 para 2028 tras déficit del 4% frente a Red Bull",
+    "summary": "Mattia Binotto confirmó que Audi sacrificará el desarrollo de 2027 para lanzar un nuevo concepto de motor en 2028. La unidad actual presenta un déficit del 4% en potencia frente a Red Bull, lo que obliga a un rediseño integral del tren de potencia.",
+    "content": "<p>Mattia Binotto, jefe del equipo Audi, reveló en el GP de Abu Dhabi que la marca alemana ha iniciado el rediseño completo de su unidad de potencia para la temporada 2028. Esta decisión se toma tras los resultados del ADUO de noviembre, que estimaron que el motor de combustión interna (ICE) de Audi es un 4% menos potente que el de Red Bull, la referencia actual. Este déficit ha eclipsado el rendimiento del chasis, considerado el cuarto mejor de la parrilla, y motivó a Audi a sacrificar parte del desarrollo de 2027 para priorizar la competitividad de 2028.</p><p>El nuevo paquete incluirá un sistema híbrido, caja de cambios y tren de potencia completamente renovados, listos para 2028. Binotto señaló que el objetivo es convertir a Audi en un aspirante al título para 2030, año en el que la F1 introducirá un límite al número de equipos clientes por fabricante. El jefe del equipo subrayó que el camino hacia la cima es largo y que la estrategia actual es necesaria para cerrar la brecha tecnológica con los equipos punteros antes del cambio a motores V8 previsto para 2031.</p>",
+    "category": "Equipo",
+    "keyPoints": [
+      "Audi rediseñará su motor completo para 2028, sacrificando el desarrollo de 2027.",
+      "El motor actual de Audi tiene un déficit del 4% en potencia frente a Red Bull según el ADUO.",
+      "El objetivo estratégico es ser aspirante al título en 2030, cuando se limite el número de equipos clientes."
+    ],
+    "team": "sauber",
+    "teamColor": "#52E252",
+    "source": "Motorsport.com ES",
+    "originalLink": "https://es.motorsport.com/f1/news/audi-nuevo-motor-2028-objetivo-2030/10881282/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-F1&amp;utm_term=News&amp;utm_content=es",
+    "date": "2026-12-07T13:54:22.000Z"
   },
   {
     "slug": "f1-confirmados-los-pilotos-para-los-tests-de-jovenes-y-neumaticos-en-abu-dhabi",
@@ -170,6 +222,24 @@
     "source": "Motorsport.com ES",
     "originalLink": "https://es.motorsport.com/f1/news/leclerc-declaraciones-carrera-abu-dhabi-2026/10881076/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-F1&amp;utm_term=News&amp;utm_content=es",
     "date": "2026-12-06T16:57:34.000Z"
+  },
+  {
+    "slug": "antonelli-lidera-el-mundial-de-f1-2026-con-442-puntos-tras-el-gp-de-abu-dhabi",
+    "title": "Antonelli lidera el Mundial de F1 2026 con 442 puntos tras el GP de Abu Dhabi",
+    "summary": "Max Verstappen ganó el Gran Premio de Abu Dhabi, pero Antonio Giovinazzi (Antonelli) mantiene el liderato del campeonato con 442 puntos. Verstappen acumula 341 unidades, seguido de Russell (292) y Norris (286).",
+    "content": "<p>El Gran Premio de Abu Dhabi de la temporada 2026 de Fórmula 1 fue ganado por Max Verstappen (Red Bull Racing), quien completó la carrera con 24 vueltas en neumáticos blandos y 20 en medios. Oscar Piastri (McLaren) terminó segundo y Antonio Giovinazzi (Mercedes) tercero, consolidando su posición en la cima del campeonato de pilotos.</p><p>En la clasificación general, Antonio Giovinazzi lidera con 442 puntos, seguido de Max Verstappen con 341, George Russell con 292 y Lando Norris con 286. Otros resultados destacados incluyen a Lewis Hamilton en sexta posición y Charles Leclerc en séptima. El equipo Mercedes domina la parte alta de la tabla con dos de los tres primeros pilotos.</p>",
+    "category": "Carrera",
+    "keyPoints": [
+      "Max Verstappen ganó el GP de Abu Dhabi 2026.",
+      "Antonio Giovinazzi lidera el Mundial con 442 puntos.",
+      "Max Verstappen es segundo en el campeonato con 341 puntos.",
+      "George Russell (292) y Lando Norris (286) completan el top 4."
+    ],
+    "team": "general",
+    "teamColor": "#e10600",
+    "source": "Motorsport.com LAT",
+    "originalLink": "https://lat.motorsport.com/f1/news/abu-dhabi-resultados-carrera/10881038/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-F1&amp;utm_term=News&amp;utm_content=lat",
+    "date": "2026-12-06T15:51:27.000Z"
   },
   {
     "slug": "colapinto-la-peor-largada-del-ano-le-costo-puntos-en-abu-dhabi",
@@ -1656,75 +1726,5 @@
     "source": "Motorsport.com LAT",
     "originalLink": "https://lat.motorsport.com/f1/news/antonelli-gana-carrera-qatar-resultados-colapinto-checo-perez/10879119/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-F1&amp;utm_term=News&amp;utm_content=lat",
     "date": "2026-11-29T17:29:23.000Z"
-  },
-  {
-    "slug": "mercedes-y-ferrari-sellan-titulos-red-bull-y-mclaren-empatan-por-el-tercer-puest",
-    "title": "Mercedes y Ferrari sellan títulos; Red Bull y McLaren empatan por el tercer puesto",
-    "summary": "Mercedes y Ferrari aseguran el campeonato y subcampeonato de constructores tras Qatar. Red Bull y McLaren empatan a 456 puntos por el tercer puesto, mientras Verstappen cierra su temporada en segunda posición.",
-    "content": "<p>Mercedes confirmó su dominio al ganar el Mundial de Constructores, con Andrea Kimi Antonelli como vencedor en Qatar y George Russell segundo. Ferrari selló el subcampeonato con 75 puntos de ventaja sobre Red Bull. En la lucha por el tercer puesto, Red Bull y McLaren están empatados a 456 puntos a falta de la última carrera.</p><p>En el Mundial de Pilotos, Max Verstappen es segundo con 316 puntos, 34 por delante de Russell (282), quien ya no puede alcanzarlo. Lewis Hamilton (275) y Lando Norris (274) están descartados. La batalla por el séptimo puesto entre Haas (31) y Audi (29) es la más ajustada. Fernando Alonso es 18º con 7 puntos, Carlos Sainz es 16º con 11, y Checo Pérez cierra la tabla en 21ª posición sin puntos.</p>",
-    "category": "Carrera",
-    "keyPoints": [
-      "Mercedes y Ferrari ganan el Mundial de Constructores.",
-      "Red Bull y McLaren empatan a 456 puntos por el tercer puesto.",
-      "Verstappen es segundo en pilotos con 316 puntos; Russell tiene 282.",
-      "Haas (31) y Audi (29) pelean por el séptimo puesto.",
-      "Fernando Alonso es 18º con 7 puntos; Checo Pérez es 21º con 0."
-    ],
-    "team": "general",
-    "teamColor": "#e10600",
-    "source": "Motorsport.com ES",
-    "originalLink": "https://es.motorsport.com/f1/news/mundial-formula1-2026-qatar-puntos-posiciones/10879094/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-F1&amp;utm_term=News&amp;utm_content=es",
-    "date": "2026-11-29T17:29:14.000Z"
-  },
-  {
-    "slug": "colapinto-se-detuvo-a-saludar-a-ninos-en-la-previa-del-gp-de-qatar",
-    "title": "Colapinto se detuvo a saludar a niños en la previa del GP de Qatar",
-    "summary": "Franco Colapinto interrumpió su rutina antes de la carrera para interactuar con un grupo de niños al costado de la pista. El piloto de Alpine, que largó desde la 14° posición, compartió el momento en redes sociales.",
-    "content": "<p>Franco Colapinto protagonizó un momento de interacción con un grupo de niños que esperaban su saludo al costado de la pista, previo al Gran Premio de Qatar. El piloto de Alpine se detuvo, cruzó palabras con los pequeños y realizó gestos de cercanía, como chocar los cinco.</p><p>La escena fue captada por las cámaras oficiales y se viralizó rápidamente en redes sociales. Este gesto ocurrió en la previa de la carrera, donde el argentino partió desde la 14° posición de la grilla.</p>",
-    "category": "Piloto",
-    "keyPoints": [
-      "Colapinto saludó a niños al costado de la pista antes del GP de Qatar",
-      "El piloto de Alpine largó desde la 14° posición",
-      "El video de la interacción se volvió tendencia en redes sociales"
-    ],
-    "team": "alpine",
-    "teamColor": "#0093CC",
-    "source": "Olé",
-    "originalLink": "https://www.ole.com.ar/autos/franco-colapinto-video-tierno-nenes-qatar-gp_0_kdvnCOySMP.html",
-    "date": "2026-11-29T16:26:39.000Z"
-  },
-  {
-    "slug": "colapinto-arranca-14-en-el-gp-de-qatar-buscando-puntos-con-alpine",
-    "title": "Colapinto arranca 14° en el GP de Qatar buscando puntos con Alpine",
-    "summary": "Franco Colapinto saldrá desde la 14ª posición en la parrilla del Gran Premio de Qatar. El piloto de Alpine buscará sumar puntos en una carrera que se presenta complicada.",
-    "content": "<p>Franco Colapinto, piloto del equipo Alpine, tomará la salida desde el 14° cajón en el Gran Premio de Qatar. Su objetivo principal es ingresar a la zona de puntos, aunque las condiciones de la carrera se anticipan difíciles.</p><p>La información proviene de la cobertura de Olé, que detalla la posición de partida y las expectativas del argentino para la jornada de competencia.</p>",
-    "category": "Piloto",
-    "keyPoints": [
-      "Franco Colapinto corre para Alpine",
-      "Posición de salida: 14°",
-      "Objetivo: sumar puntos en el GP de Qatar"
-    ],
-    "team": "alpine",
-    "teamColor": "#0093CC",
-    "source": "Olé",
-    "originalLink": "https://www.ole.com.ar/autos/franco-colapinto-gp-qatar-f1-hoy-vivo-hora-carrera-ver_0_VZaX1ZxfkZ.html",
-    "date": "2026-11-29T15:14:03.697Z"
-  },
-  {
-    "slug": "alonso-el-deficit-de-potencia-de-honda-frena-al-aston-martin-en-curvas-rapidas",
-    "title": "Alonso: El déficit de potencia de Honda frena al Aston Martin en curvas rápidas",
-    "summary": "Fernando Alonso atribuye la lentitud del AMR26 en las curvas rápidas de Losail a la falta de potencia del motor Honda. El asturiano explica que el coche se queda sin batería al final de la recta, perdiendo tracción en el último sector.",
-    "content": "<p>Fernando Alonso calificó 17º en el Gran Premio de Qatar, quedando a 2.153 segundos de George Russell, el más rápido en la Q1. El piloto de Aston Martin explicó que el problema no es aerodinámico, sino la gestión de la energía del motor Honda. \"Ponemos toda la energía en la recta... y luego cuando llega el último sector, ahí acabamos la batería\", detalló Alonso.</p><p>Según el asturiano, al cortar la energía eléctrica al final de la recta, el coche entra en las curvas rápidas solo con el motor de combustión. \"La potencia de la recta te empuja hacia adelante, pero cuando vas en apoyo, un buen motor todavía te ayuda más porque hay mucho drag\", argumentó. Alonso estima que la pérdida total respecto al líder es de \"algo más de dos segundos por el motor y un par de décimas por el chasis\".</p>",
-    "category": "Técnica",
-    "keyPoints": [
-      "Alonso calificó 17º, a 2.153s de Russell en la Q1 de Qatar.",
-      "El Aston Martin agota la batería al final de la recta, entrando en curvas solo con motor térmico.",
-      "Alonso estima una pérdida de 2s por motor y 0.2s por chasis respecto al líder."
-    ],
-    "team": "aston-martin",
-    "teamColor": "#229971",
-    "source": "Motorsport.com ES",
-    "originalLink": "https://es.motorsport.com/f1/news/alonso-explica-aston-martin-curva-motor/10878989/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-F1&amp;utm_term=News&amp;utm_content=es",
-    "date": "2026-11-29T13:19:42.000Z"
   }
 ]
