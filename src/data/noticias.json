@@ -1,5 +1,74 @@
 [
   {
+    "slug": "piastri-lidera-test-de-abu-dhabi-ferrari-sufre-rotura-de-motor-y-sainz-es-6",
+    "title": "Piastri lidera test de Abu Dhabi; Ferrari sufre rotura de motor y Sainz es 6º",
+    "summary": "Oscar Piastri marcó el mejor tiempo (1:25.568) en los test de postemporada en Yas Marina. Charles Leclerc fue segundo tras una parada de dos horas por avería en el motor de Ferrari.",
+    "content": "<p>En la primera jornada de los test de postemporada en Abu Dhabi, Oscar Piastri (McLaren) dominó la clasificación con un tiempo de 1:25.568 tras completar 75 vueltas. Charles Leclerc (Ferrari) se situó segundo, a 0.9 segundos, aunque su sesión se vio interrumpida por una rotura de motor que obligó a una parada de dos horas en boxes; aun así, completó 47 giros.</p><p>El top 5 lo completaron Leonardo Fornaroli (McLaren, 3º), Franco Colapinto (Alpine, 4º) y Gabriel Bortoleto (Audi, 5º). Carlos Sainz (Williams) fue sexto, a 0.034 segundos de Bortoleto. Andrea Kimi Antonelli (Mercedes) terminó octavo tras dar 80 vueltas, mientras que Rafael Cámara (Haas) fue 17º limitado por un problema hidráulico.</p>",
+    "category": "Carrera",
+    "keyPoints": [
+      "Oscar Piastri lidera con 1:25.568 y 75 vueltas.",
+      "Ferrari sufrió una rotura de motor que detuvo a Leclerc durante 2 horas.",
+      "Carlos Sainz finalizó en la 6ª posición con el Williams."
+    ],
+    "team": "pilotos",
+    "teamColor": "#e10600",
+    "source": "Motorsport.com ES",
+    "originalLink": "https://es.motorsport.com/f1/news/cronica-resumen-resultados-test-abu-dhabi-postemporada-2026-manana/10881442/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-F1&amp;utm_term=News&amp;utm_content=es",
+    "date": "2026-12-08T09:38:34.000Z"
+  },
+  {
+    "slug": "mercedes-investiga-sensibilidad-del-w17-al-asfalto-tras-caida-de-ritmo-en-abu-dh",
+    "title": "Mercedes investiga sensibilidad del W17 al asfalto tras caída de ritmo en Abu Dhabi",
+    "summary": "Mercedes analiza por qué su W17 pierde rendimiento en circuitos con asfalto viejo tras dominar en Qatar. El equipo probará configuraciones mixtas y participará en los test de Pirelli para entender esta variabilidad.",
+    "content": "<p>Con los títulos de pilotos y constructores ya sellados, Mercedes centra su atención en Abu Dhabi en la planificación de la campaña 2027. El equipo busca comprender por qué el W17, dominante en Qatar, perdió competitividad en la clasificación local, donde ambos pilotos fueron superados por Isack Hadjar (Red Bull). George Russell y Andrea Kimi Antonelli probaron especificaciones de 'mezcla y combinación' durante los entrenamientos para aislar las variables.</p><p>Antonelli, segundo en la clasificación a 0,117 s de Hadjar, señaló que la última actualización del coche ha aumentado su sensibilidad al tipo de asfalto. El italiano explicó que en superficies con textura 'abierta' o más antiguas, como la de Malasia o Abu Dhabi, el auto no replica la velocidad de curvas de velocidad media lograda en asfalto nuevo. Mercedes validará estas hipótesis en los test de neumáticos de Pirelli programados para el próximo martes.</p>",
+    "category": "Técnica",
+    "keyPoints": [
+      "Mercedes sacrifica rendimiento en entrenamientos para probar configuraciones mixtas del W17.",
+      "Andrea Kimi Antonelli quedó segundo en la clasificación, a 0,117 s de Isack Hadjar.",
+      "El equipo identifica la sensibilidad al asfalto como causa de la pérdida de ritmo frente a Qatar.",
+      "Se realizarán test de neumáticos de Pirelli el próximo martes para analizar el comportamiento del coche."
+    ],
+    "team": "mercedes",
+    "teamColor": "#27F4D2",
+    "source": "Motorsport.com ES",
+    "originalLink": "https://es.motorsport.com/f1/news/como-mercedes-abu-dhabi-rompecabezas-afetar-2027/10880901/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-F1&amp;utm_term=News&amp;utm_content=es",
+    "date": "2026-12-08T08:45:19.000Z"
+  },
+  {
+    "slug": "vasseur-gestionar-pilotos-de-f2-es-mas-dificil-que-a-hamilton-y-leclerc",
+    "title": "Vasseur: Gestionar pilotos de F2 es más difícil que a Hamilton y Leclerc",
+    "summary": "Frederic Vasseur afirma que administrar carreras en categorías inferiores es más complejo que en F1 porque los pilotos compiten por su futuro profesional. El director de Ferrari busca una solución duradera para 2027 tras las tensiones internas del equipo.",
+    "content": "<p>Frederic Vasseur, director de Ferrari, declaró en Abu Dhabi que gestionar a dos pilotos en categorías inferiores como la Fórmula 2 es más difícil que hacerlo en la Fórmula 1. El francés argumenta que en las categorías de acceso, el resultado de la lucha interna determina directamente si un piloto asciende a la máxima categoría o no, lo que eleva la presión competitiva.</p><p>Vasseur, quien ganó títulos de GP2 con Nico Rosberg (2005) y Lewis Hamilton (2006), explicó que en F1 el compañero sigue siendo la referencia, pero la trayectoria no depende tan directamente de esa rivalidad inmediata. El director de Ferrari, que no es partidario de las órdenes de equipo como las aplicadas en Qatar, busca durante el invierno una solución para 2027 que permita a Charles Leclerc y su compañero competir libremente sin comprometer los intereses del equipo.</p>",
+    "category": "Equipo",
+    "keyPoints": [
+      "Vasseur considera que en F2 el ganador del duelo interno accede a F1 y el perdedor no, lo que aumenta la dificultad de gestión.",
+      "El director de Ferrari busca una solución duradera para 2027 tras las tensiones entre sus pilotos.",
+      "Vasseur ganó títulos de GP2 con Nico Rosberg (2005) y Lewis Hamilton (2006)."
+    ],
+    "team": "ferrari",
+    "teamColor": "#E8002D",
+    "source": "Motorsport.com ES",
+    "originalLink": "https://es.motorsport.com/f1/news/vasseur-mas-dificil-gestionar-pilotos-f2-que-hamilton-leclerc/10880604/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-F1&amp;utm_term=News&amp;utm_content=es",
+    "date": "2026-12-08T08:05:39.000Z"
+  },
+  {
+    "slug": "colapinto-cierra-su-primer-ano-completo-en-f1-12-con-35-puntos-y-duelo-ajustado-",
+    "title": "Colapinto cierra su primer año completo en F1: 12° con 35 puntos y duelo ajustado con Gasly",
+    "summary": "Franco Colapinto finalizó 12° en el Mundial 2026 con 35 puntos, aportando el 40% de la cosecha de Alpine. Aunque Gasly dominó en clasificación, el argentino superó a su compañero en 8 de las 19 carreras completadas.",
+    "content": "<p>Franco Colapinto concluyó su primera temporada completa en Fórmula 1 (2026) en la 12ª posición del campeonato con 35 puntos, obteniendo el 40% de los puntos totales de Alpine. Su rendimiento se caracterizó por una notable mejora de sábado a domingo: mientras Pierre Gasly ganó 18 de 23 duelos en clasificación, Colapinto logró terminar por delante del francés en 8 de las 19 Grandes Premios donde ambos finalizaron.</p><p>El argentino partió en promedio desde el 13er puesto y mejoró su posición de largada en 13 de las 20 carreras completadas. Sus mejores resultados fueron dos sextos puestos (Canadá y Las Vegas), que le otorgaron 16 de sus 35 puntos, y dos séptimos (Miami y Madrid). La mayor remontada ocurrió en Silverstone, donde avanzó del 19° al 9° lugar. En total, sus cuatro mejores actuaciones representaron el 80% de su puntuación anual.</p>",
+    "category": "Piloto",
+    "keyPoints": [
+      "Colapinto terminó 12° en el Mundial 2026 con 35 puntos.",
+      "Gasly ganó 18 de 23 clasificaciones, pero Colapinto lo superó en 8 de 19 carreras.",
+      "Sus dos sextos puestos (Canadá y Las Vegas) aportaron 16 de sus 35 puntos totales."
+    ],
+    "team": "alpine",
+    "teamColor": "#0093CC",
+    "source": "Olé",
+    "originalLink": "https://www.ole.com.ar/autos/francocolapinto-pierregasly-formula1-alpine_0_UUgP4KtBZc.html",
+    "date": "2026-12-07T18:26:23.000Z"
+  },
+  {
     "slug": "colapinto-cierra-2026-en-12-con-35-puntos-y-fija-podio-como-meta-para-2027",
     "title": "Colapinto cierra 2026 en 12° con 35 puntos y fija podio como meta para 2027",
     "summary": "Franco Colapinto finalizó la temporada 2026 en la 12ª posición del campeonato con 35 puntos, superando su rendimiento de 2025. El argentino estableció un objetivo claro: alcanzar un podio en la próxima campaña.",
@@ -68,6 +137,23 @@
     "source": "Olé",
     "originalLink": "https://www.ole.com.ar/autos/flaviobriatore-alpine-formula1-mundialdeconstructores-pierregasly-francocolapinto_0_fyTSelS4TD.html",
     "date": "2026-12-07T17:24:27.000Z"
+  },
+  {
+    "slug": "piastri-admite-que-una-parada-temprana-en-abu-dhabi-habria-sido-util-para-mclare",
+    "title": "Piastri admite que una parada temprana en Abu Dhabi habría sido útil para McLaren",
+    "summary": "Oscar Piastri reconoció que McLaren debió entrar a boxes una vuelta antes en Abu Dhabi para gestionar mejor el desgaste de los neumáticos blandos. El equipo optó por una estrategia de una parada tras descartar el plan inicial de dos paradas.",
+    "content": "<p>Oscar Piastri cerró la temporada 2026 con tres podios consecutivos, aunque en el Gran Premio de Abu Dhabi la victoria se le escapó por detalles estratégicos. El piloto australiano admitió en rueda de prensa que mantenerse demasiado tiempo con neumáticos blandos complicó la gestión, ya que el desgaste fue rápido. \"Entrar en los boxes una vuelta antes probablemente habría sido bastante útil\", señaló Piastri, quien bromeó sobre la reducción de 15 km en la longitud de las carreras para 2027.</p><p>La decisión de McLaren de optar por una sola parada no fue la original. El equipo planeaba inicialmente una estrategia agresiva de dos paradas para vencer a Red Bull, pero la reacción de sus rivales los obligó a alargar la primera parada y aguantar más tiempo en pista. Piastri defendió que, dado el equilibrio entre las estrategias de una y dos paradas, la elección final fue la correcta, aunque reconoció que la ejecución no fue perfecta.</p>",
+    "category": "Estrategia",
+    "keyPoints": [
+      "Piastri admitió que una parada una vuelta antes habría sido útil en Abu Dhabi.",
+      "McLaren descartó su plan inicial de dos paradas por la reacción de los rivales.",
+      "Las carreras de F1 se acortarán 15 km en 2027 para adaptarse al caudal de combustible."
+    ],
+    "team": "mclaren",
+    "teamColor": "#FF8000",
+    "source": "Motorsport.com ES",
+    "originalLink": "https://es.motorsport.com/f1/news/que-hubo-detras-parada-ultima-hora-mclaren-piastri/10881329/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-F1&amp;utm_term=News&amp;utm_content=es",
+    "date": "2026-12-07T17:02:02.000Z"
   },
   {
     "slug": "audi-redisena-su-motor-de-f1-para-2028-tras-deficit-del-4-frente-a-red-bull",
@@ -1640,91 +1726,5 @@
     "source": "Motorsport.com LAT",
     "originalLink": "https://lat.motorsport.com/f1/news/briatore-alpine-qatar-decepcionante-y-pobre/10879211/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-F1&amp;utm_term=News&amp;utm_content=lat",
     "date": "2026-11-29T19:28:05.000Z"
-  },
-  {
-    "slug": "colapinto-problema-en-boxes-de-alpine-le-costo-la-carrera-en-qatar",
-    "title": "Colapinto: Problema en boxes de Alpine le costó la carrera en Qatar",
-    "summary": "Franco Colapinto perdió la oportunidad de sumar puntos en el GP de Qatar tras un error de Alpine al cambiar la rueda delantera izquierda. El argentino perdió siete segundos en pits tras liderar la estrategia con neumáticos duros.",
-    "content": "<p>Franco Colapinto (23 años) terminó frustrado el Gran Premio de Qatar tras un fallo mecánico en su primera parada en boxes. El piloto de Alpine arrancó 14° y avanzó hasta el 6° puesto gracias a una estrategia con neumáticos duros, mientras que la mayoría de sus rivales usaron medias. Sin embargo, al llevar los neumáticos hasta el límite de 27 vueltas, el equipo sufrió un problema para cambiar la rueda delantera izquierda, lo que le costó unos siete segundos de retraso.</p><p>Colapinto señaló que ese error, sumado a las banderas azules posteriores, echó por tierra su trabajo en pista. \"Perdí seis o siete segundos en la parada en boxes y eso me costó la carrera\", declaró. El argentino admitió que estuvo a dos segundos de Liam Lawson antes de entrar a boxes y reconoció que el auto sufrió falta de carga aerodinámica en comparación con sus rivales, un factor crítico en el circuito de Lusail. A pesar del resultado, se mostró satisfecho con su actuación individual y apuntó a cerrar el año de la mejor manera en Abu Dhabi.</p>",
-    "category": "Piloto",
-    "keyPoints": [
-      "Colapinto perdió 7 segundos por un problema con la rueda delantera izquierda en pits.",
-      "El argentino avanzó de la P14 a la P6 antes del error en boxes.",
-      "Alpine reconoció falta de carga aerodinámica en el A524 durante el fin de semana."
-    ],
-    "team": "alpine",
-    "teamColor": "#0093CC",
-    "source": "Motorsport.com LAT",
-    "originalLink": "https://lat.motorsport.com/f1/news/colapinto-lamenta-problema-alpine-pits-qatar/10879201/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-F1&amp;utm_term=News&amp;utm_content=lat",
-    "date": "2026-11-29T19:10:07.000Z"
-  },
-  {
-    "slug": "colapinto-critica-error-de-alpine-en-boxes-tras-ser-13-en-qatar",
-    "title": "Colapinto critica error de Alpine en boxes tras ser 13° en Qatar",
-    "summary": "Franco Colapinto terminó 13° en el GP de Qatar, pero perdió posiciones por una parada lenta de 6-7 segundos en Alpine. El piloto argentino destacó su buen ritmo en pista y apunta a mejorar en Abu Dhabi.",
-    "content": "<p>Franco Colapinto finalizó en la 13ª posición en el Gran Premio de Qatar, superando a Pierre Gasly (12° en la parrilla), tras partir 14°. El piloto de 22 años expresó su frustración por un error operativo de Alpine en boxes, donde la demora en encastrar la rueda delantera izquierda extendió la parada entre 6 y 7 segundos más de lo previsto, costándole varias posiciones.</p><p>A pesar del incidente, Colapinto valoró su desempeño individual, describiendo un fin de semana consistente en un circuito que históricamente le resulta difícil debido a sus curvas largas. Alpine no sumó puntos en esta fecha, tras el rendimiento positivo en Las Vegas. La próxima cita del campeonato será en Abu Dhabi, del 4 al 6 de diciembre, con una carrera de 58 vueltas.</p>",
-    "category": "Piloto",
-    "keyPoints": [
-      "Colapinto terminó 13° en Qatar, partiendo 14°.",
-      "La parada en boxes fue 6-7 segundos más lenta por un problema con la rueda delantera izquierda.",
-      "La próxima carrera es en Abu Dhabi (4-6 de diciembre) con 58 vueltas."
-    ],
-    "team": "alpine",
-    "teamColor": "#0093CC",
-    "source": "Olé",
-    "originalLink": "https://www.ole.com.ar/autos/fastidio-franco-colapinto-error-alpine-boxes-qatar-f1_0_sQqFlvqgqd.html",
-    "date": "2026-11-29T18:44:46.000Z"
-  },
-  {
-    "slug": "gasly-critica-a-alpine-por-falta-de-agarre-y-termina-14-en-qatar",
-    "title": "Gasly critica a Alpine por falta de agarre y termina 14° en Qatar",
-    "summary": "Pierre Gasly finalizó 14° en el GP de Qatar, un lugar detrás de su compañero Franco Colapinto. El francés denunció que el Alpine A526 carecía de agarre y no se sentía como un auto de carreras.",
-    "content": "<p>Pierre Gasly (30 años) terminó en la 14° posición en el Gran Premio de Qatar, quedando un lugar por detrás de su compañero de equipo, Franco Colapinto. El piloto francés fue adelantado en la salida y no logró recuperar ritmo, terminando a 30 segundos del décimo puesto y a un minuto de Isack Hadjar.</p><p>Gasly describió la experiencia como \"terrible\", señalando que el Alpine A526 carecía de agarre y que \"desde el volante simplemente no se sentía como un auto de carreras\". El francés mencionó momentos incoherentes, como ganar cinco décimas de ritmo cuando los neumáticos duros estaban completamente gastados, y solicitó al equipo revisar los datos para identificar el problema de equilibrio.</p>",
-    "category": "Piloto",
-    "keyPoints": [
-      "Gasly terminó 14°, detrás de Colapinto (13°).",
-      "El piloto denunció falta total de agarre y equilibrio en el A526.",
-      "Gasly terminó a 30 segundos del top 10 y a 1 minuto de Hadjar."
-    ],
-    "team": "alpine",
-    "teamColor": "#0093CC",
-    "source": "Motorsport.com LAT",
-    "originalLink": "https://lat.motorsport.com/f1/news/gasly-denuncia-alpine-no-se-sentia-como-un-auto-de-carreras-en-qatar/10879181/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-F1&amp;utm_term=News&amp;utm_content=lat",
-    "date": "2026-11-29T18:40:42.000Z"
-  },
-  {
-    "slug": "antonelli-gana-en-qatar-tras-incidente-con-russell-y-se-corona-campeon-mas-joven",
-    "title": "Antonelli gana en Qatar tras incidente con Russell y se corona campeón más joven de la historia",
-    "summary": "Kimi Antonelli venció en el GP de Qatar 2026 tras una maniobra agresiva sobre George Russell, quien sufrió daños por restos bajo su monoplaza. El piloto de Mercedes se consagra como el campeón del mundo más joven de la historia de la F1.",
-    "content": "<p>Andrea Kimi Antonelli se adjudicó la victoria en el Gran Premio de Qatar 2026, consolidándose como el campeón del mundo más joven de la historia de la Fórmula 1. La carrera estuvo marcada por una maniobra agresiva de Antonelli sobre su compañero de equipo, George Russell, en la cuarta vuelta, lo que obligó al jefe de equipo, Toto Wolff, a intervenir para evitar un conflicto mayor entre ambos pilotos.</p><p>Russell, quien había sido criticado por Max Verstappen tras el incidente en Las Vegas, no pudo luchar por la victoria debido a unos restos que se incrustaron bajo el suelo de su Mercedes W17. A pesar de una parada en boxes para retirar los escombros, el daño fue irreversible. Antonelli, consciente de su estatus de campeón, mantuvo una postura firme hacia su equipo y su rival, dejando claro que no cederá terreno de cara a la temporada 2027.</p>",
-    "category": "Carrera",
-    "keyPoints": [
-      "Kimi Antonelli gana el GP de Qatar 2026 y se convierte en el campeón del mundo más joven de la historia.",
-      "George Russell sufrió daños en el suelo de su Mercedes W17 por restos incrustados, impidiéndole luchar por la victoria.",
-      "Antonelli realizó una maniobra agresiva sobre Russell en la vuelta 4, provocando la intervención de Toto Wolff."
-    ],
-    "team": "general",
-    "teamColor": "#e10600",
-    "source": "Motorsport.com ES",
-    "originalLink": "https://es.motorsport.com/f1/news/cinco-conclusiones-rapidas-qatar-2026/10879129/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-F1&amp;utm_term=News&amp;utm_content=es",
-    "date": "2026-11-29T17:51:23.000Z"
-  },
-  {
-    "slug": "antonelli-gana-en-qatar-tras-dano-a-russell-verstappen-asegura-subcampeonato",
-    "title": "Antonelli gana en Qatar tras daño a Russell; Verstappen asegura subcampeonato",
-    "summary": "Kimi Antonelli se impuso en el GP de Qatar tras un daño en el coche de George Russell por escombros. Max Verstappen terminó cuarto y aseguró el subcampeonato con una carrera de anticipación.",
-    "content": "<p>George Russell, quien partió desde la pole, sufrió una pérdida de rendimiento inmediata en la segunda vuelta tras recoger un fragmento del endplate del coche de Arvid Lindblad, que había salido de pista en la vuelta inicial. Este daño impidió que el británico defendiera su posición ante su compañero de equipo, Kimi Antonelli, quien lo superó durante el segundo ciclo de paradas en boxes y cruzó la meta con una ventaja de 31s476.</p><p>El podio lo completaron Oscar Piastri (2°) y Max Verstappen (4°), quien rompió su racha de nueve podios consecutivos pero aseguró matemáticamente el subcampeonato de pilotos. En cuanto a los pilotos de interés regional, Franco Colapinto finalizó 13°, por delante de Pierre Gasly, mientras que Checo Pérez terminó 18°, dos vueltas por detrás del líder, superando a Valtteri Bottas.</p>",
-    "category": "Carrera",
-    "keyPoints": [
-      "Antonelli ganó con 31s476 de ventaja sobre Russell.",
-      "Russell perdió velocidad por un fragmento del endplate de Lindblad en su coche.",
-      "Verstappen terminó 4° y aseguró el subcampeonato con una ronda de anticipación.",
-      "Colapinto fue 13° y Checo Pérez 18° (dos vueltas abajo)."
-    ],
-    "team": "pilotos",
-    "teamColor": "#e10600",
-    "source": "Motorsport.com LAT",
-    "originalLink": "https://lat.motorsport.com/f1/news/antonelli-gana-carrera-qatar-resultados-colapinto-checo-perez/10879119/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-F1&amp;utm_term=News&amp;utm_content=lat",
-    "date": "2026-11-29T17:29:23.000Z"
   }
 ]
