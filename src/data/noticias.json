@@ -15,7 +15,7 @@
     "teamColor": "#0093CC",
     "source": "Olé",
     "originalLink": "https://www.ole.com.ar/autos/julian-santero-ole-revancha-titulo-tc-criticas-redes-sociales-anecdota-colapinto_0_voJyYfTkyp.html",
-    "date": "2026-12-15T15:14:10.469Z"
+    "date": "2026-12-15T18:14:04.056Z"
   },
   {
     "slug": "f1-define-ganadores-y-perdedores-de-2026-antonelli-campeon-gasly-destaca-y-colap",
@@ -34,7 +34,60 @@
     "teamColor": "#0093CC",
     "source": "Olé",
     "originalLink": "https://www.ole.com.ar/autos/francocolapinto-formula1-alpine-pierregasly_0_281ywSvjA6.html",
-    "date": "2026-12-15T15:14:09.469Z"
+    "date": "2026-12-15T18:14:03.056Z"
+  },
+  {
+    "slug": "williams-presentara-su-f1-2027-el-8-de-febrero-coincidiendo-con-su-50-aniversari",
+    "title": "Williams presentará su F1 2027 el 8 de febrero, coincidiendo con su 50º aniversario",
+    "summary": "Williams revelará su decoración para 2027 en Londres el 8 de febrero, fecha del 50º aniversario de su fundación. El equipo saltará la denominación FW49 y presentará el chasis FW50 más adelante.",
+    "content": "<p>Williams Grand Prix Engineering celebrará su 50º aniversario el 8 de febrero con un evento en Londres donde desvelará la decoración de su monoplaza para la temporada 2027. Esta fecha coincide con la constitución oficial del equipo, fundado por Frank Williams y Patrick Head. Para marcar la ocasión, la escudería omitirá la denominación FW49 y estrenará el chasis FW50, cuyo anuncio completo se realizará posteriormente a la presentación de la librea.</p><p>El equipo organizará una experiencia inmersiva en Waterloo, Londres, del 11 al 28 de febrero, exhibiendo monoplazas históricos y un coche de exhibición con la nueva decoración. Parte del monoplaza 2027 ya compitió en 2024, ya que Williams fabricó un monocasco nuevo para el Gran Premio de Azerbaiyán para evitar el desarrollo del problemático FW48. James Vowles, director del equipo, destacó que el legado de 50 años es el combustible para competir en lo más alto de la Fórmula 1.</p>",
+    "category": "Equipo",
+    "keyPoints": [
+      "Presentación de decoración 2027 el 8 de febrero en Londres.",
+      "El evento coincide con el 50º aniversario de la fundación de Williams.",
+      "El equipo saltará la denominación FW49 y usará el chasis FW50.",
+      "Experiencia inmersiva en Waterloo del 11 al 28 de febrero."
+    ],
+    "team": "williams",
+    "teamColor": "#64C4FF",
+    "source": "Motorsport.com ES",
+    "originalLink": "https://es.motorsport.com/f1/news/williams-anuncia-fecha-presentacion-coche-2027/10883009/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-F1&amp;utm_term=News&amp;utm_content=es",
+    "date": "2026-12-15T17:43:27.000Z"
+  },
+  {
+    "slug": "mclaren-adelanta-a-julio-de-2027-la-llegada-de-lambiase-como-director-de-competi",
+    "title": "McLaren adelanta a julio de 2027 la llegada de Lambiase como director de competición",
+    "summary": "Gianpiero Lambiase se incorporará a McLaren el 1 de julio de 2027, seis meses antes de lo previsto. Red Bull confirma su salida inmediata y reorganiza su estructura técnica con McCullough y Hart.",
+    "content": "<p>McLaren ha confirmado que Gianpiero Lambiase asumirá el cargo de director de competición el 1 de julio de 2027, reportando directamente a Andrea Stella. Esta fecha representa un adelanto de seis meses respecto al anuncio inicial de abril, cuando se especulaba con una llegada a más tardar en 2028.</p><p>Red Bull ha verificado la salida inmediata de Lambiase, poniendo fin a más de una década en Milton Keynes. Para cubrir su vacante, Tom McCullough (ex-Aston Martin) será responsable de competición desde enero, mientras que Tom Hart, actual ingeniero de rendimiento de Max Verstappen, pasará a ser su ingeniero de carrera.</p>",
+    "category": "Equipo",
+    "keyPoints": [
+      "Lambiase se une a McLaren el 1 de julio de 2027 como director de competición.",
+      "Red Bull confirma la salida inmediata de Lambiase tras más de 10 años.",
+      "Tom McCullough y Tom Hart asumen las funciones técnicas en Red Bull."
+    ],
+    "team": "mclaren",
+    "teamColor": "#FF8000",
+    "source": "Motorsport.com ES",
+    "originalLink": "https://es.motorsport.com/f1/news/mclaren-adelanta-llegada-lambiase-pone-fecha-incorporacion-2027/10883018/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-F1&amp;utm_term=News&amp;utm_content=es",
+    "date": "2026-12-15T16:29:19.000Z"
+  },
+  {
+    "slug": "norris-ganar-el-mundial-en-2025-redujo-sus-dudas-y-bajones-en-la-f1",
+    "title": "Norris: Ganar el Mundial en 2025 redujo sus dudas y bajones en la F1",
+    "summary": "Lando Norris afirma que su título de 2025 le dio la confianza para gestionar mejor sus momentos de duda en 2026. El británico terminó cuarto en la clasificación, por detrás de Antonelli, Verstappen y Russell, tras lograr dos victorias y cuatro poles.",
+    "content": "<p>Lando Norris reveló en una entrevista con Autosport que conquistar el Mundial de 2025 le permitió reducir significativamente sus episodios de inseguridad. El piloto de McLaren indicó que las ocasiones en las que dudó de sus capacidades durante la temporada 2026 fueron solo dos o tres, en comparación con más de diez en el año anterior.</p><p>En la campaña 2026, Norris finalizó cuarto en la clasificación general, superado por el nuevo campeón Andrea Kimi Antonelli, Max Verstappen y George Russell. A pesar de que McLaren quedó lejos de Mercedes en la nueva era reglamentaria, Norris acumuló dos victorias (incluida una dominante en Países Bajos) y cuatro poles. El británico calificó este año como su mejor temporada en F1 debido a su mayor regularidad y capacidad de adaptación frente a su compañero, Oscar Piastri.</p>",
+    "category": "Piloto",
+    "keyPoints": [
+      "Norris ganó el Mundial 2025 en Abu Dhabi por 2 puntos sobre Verstappen.",
+      "En 2026 terminó 4º en la clasificación, con 2 victorias y 4 poles.",
+      "El piloto redujo sus momentos de duda de más de 10 a solo 2-3 ocasiones.",
+      "Considera 2026 su mejor año por la regularidad y adaptación al coche."
+    ],
+    "team": "mclaren",
+    "teamColor": "#FF8000",
+    "source": "Motorsport.com ES",
+    "originalLink": "https://es.motorsport.com/f1/news/norris-revela-como-ayudo-mundial-entrevista/10883000/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-F1&amp;utm_term=News&amp;utm_content=es",
+    "date": "2026-12-15T16:10:36.000Z"
   },
   {
     "slug": "wolff-creia-que-antonelli-ganaria-el-mundial-desde-su-fichaje-en-2018",
@@ -208,6 +261,23 @@
     "source": "Motorsport.com ES",
     "originalLink": "https://es.motorsport.com/f1/news/verstappen-mensaje-saltarse-fia-gala-2026/10882791/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-F1&amp;utm_term=News&amp;utm_content=es",
     "date": "2026-12-14T16:51:20.000Z"
+  },
+  {
+    "slug": "el-trofeo-de-campeon-de-f1-historia-diseno-de-richard-fox-y-la-inclusion-de-anto",
+    "title": "El trofeo de campeón de F1: historia, diseño de Richard Fox y la inclusión de Antonelli",
+    "summary": "El trofeo de campeón de F1, diseñado por Richard Fox en 1995, graba los nombres de todos los ganadores desde 1950. A partir de 2026, Andrea Kimi Antonelli se suma a esta lista histórica.",
+    "content": "<p>El trofeo del Campeonato Mundial de Pilotos de Fórmula 1 fue creado en 1995 por Richard Fox, fundador de Fox Silver, tras una solicitud de Bernie Ecclestone. El diseño se completó en una semana, nueve semanas antes de la Gala de la FIA en París, con el objetivo de que la pieza durara 100 años y tuviera una estética atemporal.</p><p>La copa incluye los nombres de todos los campeones desde 1950 (Pilotos) y 1958 (Constructores). A partir de 2026, el nombre de Andrea Kimi Antonelli se grabará junto a las leyendas anteriores, consolidando el trofeo como un vínculo físico entre generaciones de ganadores.</p>",
+    "category": "Off-track",
+    "keyPoints": [
+      "Diseñado por Richard Fox en 1995 para Bernie Ecclestone.",
+      "Incluye nombres de campeones desde 1950 (Pilotos) y 1958 (Constructores).",
+      "Andrea Kimi Antonelli se suma al trofeo a partir de 2026."
+    ],
+    "team": "general",
+    "teamColor": "#e10600",
+    "source": "Motorsport.com ES",
+    "originalLink": "https://es.motorsport.com/f1/news/historia-trofeo-campeon-formula1/10882511/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-F1&amp;utm_term=News&amp;utm_content=es",
+    "date": "2026-12-14T16:11:45.000Z"
   },
   {
     "slug": "alex-wurz-advierte-de-una-nueva-era-schumacher-si-el-v8-de-2030-falla-en-detalle",
@@ -1669,74 +1739,5 @@
     "source": "Motorsport.com LAT",
     "originalLink": "https://lat.motorsport.com/f1/news/test-abu-dhabi-piastri-lidera-manana-colapinto-cuarto/10881443/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-F1&amp;utm_term=News&amp;utm_content=lat",
     "date": "2026-12-08T09:32:50.000Z"
-  },
-  {
-    "slug": "mercedes-investiga-sensibilidad-del-w17-al-asfalto-tras-caida-de-ritmo-en-abu-dh",
-    "title": "Mercedes investiga sensibilidad del W17 al asfalto tras caída de ritmo en Abu Dhabi",
-    "summary": "Mercedes analiza por qué su W17 pierde rendimiento en circuitos con asfalto viejo tras dominar en Qatar. El equipo probará configuraciones mixtas y participará en los test de Pirelli para entender esta variabilidad.",
-    "content": "<p>Con los títulos de pilotos y constructores ya sellados, Mercedes centra su atención en Abu Dhabi en la planificación de la campaña 2027. El equipo busca comprender por qué el W17, dominante en Qatar, perdió competitividad en la clasificación local, donde ambos pilotos fueron superados por Isack Hadjar (Red Bull). George Russell y Andrea Kimi Antonelli probaron especificaciones de 'mezcla y combinación' durante los entrenamientos para aislar las variables.</p><p>Antonelli, segundo en la clasificación a 0,117 s de Hadjar, señaló que la última actualización del coche ha aumentado su sensibilidad al tipo de asfalto. El italiano explicó que en superficies con textura 'abierta' o más antiguas, como la de Malasia o Abu Dhabi, el auto no replica la velocidad de curvas de velocidad media lograda en asfalto nuevo. Mercedes validará estas hipótesis en los test de neumáticos de Pirelli programados para el próximo martes.</p>",
-    "category": "Técnica",
-    "keyPoints": [
-      "Mercedes sacrifica rendimiento en entrenamientos para probar configuraciones mixtas del W17.",
-      "Andrea Kimi Antonelli quedó segundo en la clasificación, a 0,117 s de Isack Hadjar.",
-      "El equipo identifica la sensibilidad al asfalto como causa de la pérdida de ritmo frente a Qatar.",
-      "Se realizarán test de neumáticos de Pirelli el próximo martes para analizar el comportamiento del coche."
-    ],
-    "team": "mercedes",
-    "teamColor": "#27F4D2",
-    "source": "Motorsport.com ES",
-    "originalLink": "https://es.motorsport.com/f1/news/como-mercedes-abu-dhabi-rompecabezas-afetar-2027/10880901/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-F1&amp;utm_term=News&amp;utm_content=es",
-    "date": "2026-12-08T08:45:19.000Z"
-  },
-  {
-    "slug": "vasseur-gestionar-pilotos-de-f2-es-mas-dificil-que-a-hamilton-y-leclerc",
-    "title": "Vasseur: Gestionar pilotos de F2 es más difícil que a Hamilton y Leclerc",
-    "summary": "Frederic Vasseur afirma que administrar carreras en categorías inferiores es más complejo que en F1 porque los pilotos compiten por su futuro profesional. El director de Ferrari busca una solución duradera para 2027 tras las tensiones internas del equipo.",
-    "content": "<p>Frederic Vasseur, director de Ferrari, declaró en Abu Dhabi que gestionar a dos pilotos en categorías inferiores como la Fórmula 2 es más difícil que hacerlo en la Fórmula 1. El francés argumenta que en las categorías de acceso, el resultado de la lucha interna determina directamente si un piloto asciende a la máxima categoría o no, lo que eleva la presión competitiva.</p><p>Vasseur, quien ganó títulos de GP2 con Nico Rosberg (2005) y Lewis Hamilton (2006), explicó que en F1 el compañero sigue siendo la referencia, pero la trayectoria no depende tan directamente de esa rivalidad inmediata. El director de Ferrari, que no es partidario de las órdenes de equipo como las aplicadas en Qatar, busca durante el invierno una solución para 2027 que permita a Charles Leclerc y su compañero competir libremente sin comprometer los intereses del equipo.</p>",
-    "category": "Equipo",
-    "keyPoints": [
-      "Vasseur considera que en F2 el ganador del duelo interno accede a F1 y el perdedor no, lo que aumenta la dificultad de gestión.",
-      "El director de Ferrari busca una solución duradera para 2027 tras las tensiones entre sus pilotos.",
-      "Vasseur ganó títulos de GP2 con Nico Rosberg (2005) y Lewis Hamilton (2006)."
-    ],
-    "team": "ferrari",
-    "teamColor": "#E8002D",
-    "source": "Motorsport.com ES",
-    "originalLink": "https://es.motorsport.com/f1/news/vasseur-mas-dificil-gestionar-pilotos-f2-que-hamilton-leclerc/10880604/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-F1&amp;utm_term=News&amp;utm_content=es",
-    "date": "2026-12-08T08:05:39.000Z"
-  },
-  {
-    "slug": "colapinto-cierra-su-primer-ano-completo-en-f1-12-con-35-puntos-y-duelo-ajustado-",
-    "title": "Colapinto cierra su primer año completo en F1: 12° con 35 puntos y duelo ajustado con Gasly",
-    "summary": "Franco Colapinto finalizó 12° en el Mundial 2026 con 35 puntos, aportando el 40% de la cosecha de Alpine. Aunque Gasly dominó en clasificación, el argentino superó a su compañero en 8 de las 19 carreras completadas.",
-    "content": "<p>Franco Colapinto concluyó su primera temporada completa en Fórmula 1 (2026) en la 12ª posición del campeonato con 35 puntos, obteniendo el 40% de los puntos totales de Alpine. Su rendimiento se caracterizó por una notable mejora de sábado a domingo: mientras Pierre Gasly ganó 18 de 23 duelos en clasificación, Colapinto logró terminar por delante del francés en 8 de las 19 Grandes Premios donde ambos finalizaron.</p><p>El argentino partió en promedio desde el 13er puesto y mejoró su posición de largada en 13 de las 20 carreras completadas. Sus mejores resultados fueron dos sextos puestos (Canadá y Las Vegas), que le otorgaron 16 de sus 35 puntos, y dos séptimos (Miami y Madrid). La mayor remontada ocurrió en Silverstone, donde avanzó del 19° al 9° lugar. En total, sus cuatro mejores actuaciones representaron el 80% de su puntuación anual.</p>",
-    "category": "Piloto",
-    "keyPoints": [
-      "Colapinto terminó 12° en el Mundial 2026 con 35 puntos.",
-      "Gasly ganó 18 de 23 clasificaciones, pero Colapinto lo superó en 8 de 19 carreras.",
-      "Sus dos sextos puestos (Canadá y Las Vegas) aportaron 16 de sus 35 puntos totales."
-    ],
-    "team": "alpine",
-    "teamColor": "#0093CC",
-    "source": "Olé",
-    "originalLink": "https://www.ole.com.ar/autos/francocolapinto-pierregasly-formula1-alpine_0_UUgP4KtBZc.html",
-    "date": "2026-12-07T18:26:23.000Z"
-  },
-  {
-    "slug": "colapinto-cierra-2026-en-12-con-35-puntos-y-fija-podio-como-meta-para-2027",
-    "title": "Colapinto cierra 2026 en 12° con 35 puntos y fija podio como meta para 2027",
-    "summary": "Franco Colapinto finalizó la temporada 2026 en la 12ª posición del campeonato con 35 puntos, superando su rendimiento de 2025. El argentino estableció un objetivo claro: alcanzar un podio en la próxima campaña.",
-    "content": "<p>Franco Colapinto cerró la temporada 2026 de Fórmula 1 en el 12° puesto de la clasificación general entre 22 pilotos, acumulando 35 puntos. Este resultado marca un salto cualitativo respecto a 2025, cuando el argentino disputó solo parte del campeonato sin obtener unidades. El propio piloto describió su desempeño como \"mucho más consistente\", destacando su crecimiento en el manejo y la regularidad.</p><p>Entre sus mejores actuaciones destacaron los circuitos de Madrid, Las Vegas, Miami y Canadá, así como la gestión de neumáticos en tandas largas en Qatar. Sin embargo, el año también incluyó penalizaciones en México, un abandono por rotura en Singapur y problemas en las salidas en Brasil y Abu Dabi. Para 2027, Colapinto fijó como objetivo principal lograr su primer podio en la categoría.</p>",
-    "category": "Piloto",
-    "keyPoints": [
-      "Colapinto terminó 2026 en la 12ª posición con 35 puntos.",
-      "Sus mejores resultados fueron en Madrid, Las Vegas, Miami y Canadá.",
-      "El objetivo declarado para 2027 es alcanzar un podio."
-    ],
-    "team": "alpine",
-    "teamColor": "#0093CC",
-    "source": "Olé",
-    "originalLink": "https://www.ole.com.ar/opinion/colapinto-puntos-podio-2027_0_Fe7wd6vfsf.html",
-    "date": "2026-12-07T18:14:03.434Z"
   }
 ]
