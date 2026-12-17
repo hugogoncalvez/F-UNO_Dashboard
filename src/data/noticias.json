@@ -15,7 +15,7 @@
     "teamColor": "#0093CC",
     "source": "Olé",
     "originalLink": "https://www.ole.com.ar/autos/julian-santero-ole-revancha-titulo-tc-criticas-redes-sociales-anecdota-colapinto_0_voJyYfTkyp.html",
-    "date": "2026-12-17T11:14:05.563Z"
+    "date": "2026-12-17T15:14:11.710Z"
   },
   {
     "slug": "f1-define-ganadores-y-perdedores-de-2026-antonelli-campeon-gasly-destaca-y-colap",
@@ -34,7 +34,42 @@
     "teamColor": "#0093CC",
     "source": "Olé",
     "originalLink": "https://www.ole.com.ar/autos/francocolapinto-formula1-alpine-pierregasly_0_281ywSvjA6.html",
-    "date": "2026-12-17T11:14:04.563Z"
+    "date": "2026-12-17T15:14:10.710Z"
+  },
+  {
+    "slug": "audi-sacrificara-2027-para-priorizar-su-nueva-unidad-de-potencia-y-chasis-de-202",
+    "title": "Audi sacrificará 2027 para priorizar su nueva unidad de potencia y chasis de 2028",
+    "summary": "Mattia Binotto confirmó que Audi limitará las mejoras de 2027 a una evolución del motor actual para centrar recursos en el rediseño total de la unidad de potencia y el chasis de 2028. La marca alemana busca mantener su objetivo de pelear por el título mundial en 2030.",
+    "content": "<p>Tras un debut en 2026 donde Audi quedó a más de un 4% de Red Bull en la clasificación de rendimiento del motor (ADUO), el equipo ha decidido priorizar su proyecto a largo plazo. Mattia Binotto, director del equipo, explicó en Abu Dhabi que se sacrificará parte del desarrollo de 2027 para introducir una unidad de potencia completamente nueva en 2028, incluyendo un nuevo sistema híbrido y caja de cambios.</p><p>En 2027, el monoplaza de Audi solo recibirá una evolución del motor actual, mientras que los esfuerzos de ingeniería se centrarán en el chasis de 2028. Esta estrategia busca asegurar la competitividad para 2030, cuando la F1 regrese a los motores V8. Audi no logró superar a Haas en la lucha por la séptima posición del campeonato de constructores en 2026, a pesar de una mejora notable tras la actualización de junio.</p>",
+    "category": "Equipo",
+    "keyPoints": [
+      "Audi limitará las mejoras de 2027 a una evolución del motor actual.",
+      "Se introducirá una unidad de potencia y un chasis completamente nuevos en 2028.",
+      "El objetivo estratégico es pelear por el título mundial en 2030 con motores V8."
+    ],
+    "team": "sauber",
+    "teamColor": "#52E252",
+    "source": "Motorsport.com ES",
+    "originalLink": "https://es.motorsport.com/f1/news/sera-realmente-2027-ano-perdido-audi/10883341/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-F1&amp;utm_term=News&amp;utm_content=es",
+    "date": "2026-12-17T14:02:59.000Z"
+  },
+  {
+    "slug": "ferrari-celebra-su-comida-de-navidad-sin-vasseur-vigna-evita-nombrar-a-su-suceso",
+    "title": "Ferrari celebra su comida de Navidad sin Vasseur; Vigna evita nombrar a su sucesor",
+    "summary": "Benedetto Vigna lideró la reunión anual de Ferrari tras la dimisión de Frédéric Vasseur. El CEO interino evitó confirmar nombres como Christian Horner para el puesto de jefe de equipo.",
+    "content": "<p>La comida anual de Navidad de Ferrari en Maranello se celebró el miércoles sin la presencia de Frédéric Vasseur, quien presentó su dimisión el lunes por la mañana por motivos personales. Benedetto Vigna, CEO y jefe de equipo interino, asumió el rol de responder a los medios en un evento marcado por la cautela y la confidencialidad, con las cámaras de los teléfonos tapadas.</p><p>Durante la visita al campus, los periodistas recorrieron la sala de control de misión, donde la telemetría mostraba el GP de Gran Bretaña de 2026, una de las dos victorias de la temporada junto con Barcelona. En la sesión de preguntas, Vigna, acompañado por los directores técnicos Loic Serra y Enrico Gualtieri, el jefe de equipo adjunto Jerome D'Ambrosio y Piero Ferrari, evitó confirmar el perfil de su sucesor. El directivo descartó entrar en detalles sobre los nombres que circulan, incluyendo a Christian Horner, utilizando jerga corporativa para esquivar las preguntas más incisivas sobre la transición de liderazgo.</p>",
+    "category": "Equipo",
+    "keyPoints": [
+      "Frédéric Vasseur dimitió el lunes por motivos personales antes de la comida de Navidad.",
+      "Benedetto Vigna actuó como jefe de equipo interino durante el evento.",
+      "Ferrari ganó el GP de Gran Bretaña y Barcelona en la temporada 2026.",
+      "Vigna evitó confirmar a Christian Horner u otros nombres como sucesor de Vasseur."
+    ],
+    "team": "ferrari",
+    "teamColor": "#E8002D",
+    "source": "Motorsport.com ES",
+    "originalLink": "https://es.motorsport.com/f1/news/comida-navidad-ferrari-asi-fue/10883455/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-F1&amp;utm_term=News&amp;utm_content=es",
+    "date": "2026-12-17T12:41:55.000Z"
   },
   {
     "slug": "verstappen-y-lambiase-repasan-11-anos-de-colaboracion-en-podcast-de-red-bull",
@@ -120,6 +155,25 @@
     "source": "Motorsport.com ES",
     "originalLink": "https://es.motorsport.com/f1/news/tres-exigencias-mejorar-ferrari-2027-mensaje-pilotos/10883307/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-F1&amp;utm_term=News&amp;utm_content=es",
     "date": "2026-12-16T17:04:30.000Z"
+  },
+  {
+    "slug": "ferrari-presenta-el-sf-27-el-17-de-febrero-con-shakedown-en-fiorano",
+    "title": "Ferrari presenta el SF-27 el 17 de febrero con shakedown en Fiorano",
+    "summary": "Benedetto Vigna confirmó que el Ferrari SF-27 se revelará el 17 de febrero, día anterior al F1 Live de Milán. El monoplaza realizará un shakedown de 15 km en Fiorano ese mismo día con Leclerc y Hamilton.",
+    "content": "<p>Ferrari ha anunciado que su monoplaza para la temporada 2027, denominado SF-27, será presentado el miércoles 17 de febrero. La revelación coincidirá con el día anterior al evento F1 Live de Milán, donde la escudería estará presente. La información fue desvelada por Benedetto Vigna, director interino del equipo tras la dimisión de Frédéric Vasseur, durante una rueda de prensa en la sala de ensayos de pit stops supervisada por Diego Ioverno.</p><p>El SF-27 dará sus primeros pasos en pista el mismo día de su presentación con un shakedown de máximo 15 kilómetros (cinco vueltas) en el circuito de Fiorano, probablemente repartido entre Charles Leclerc y Lewis Hamilton. Ambos pilotos repetirán como compañeros de equipo por tercera temporada consecutiva. El objetivo es mejorar el rendimiento del SF-26, que cerró la temporada 2026 en segunda posición del Mundial de Constructores con 545 puntos, a casi 200 puntos de Mercedes, debido a limitaciones en la unidad de potencia y resistencia aerodinámica.</p>",
+    "category": "Equipo",
+    "keyPoints": [
+      "Nombre del monoplaza: SF-27",
+      "Fecha de presentación: 17 de febrero",
+      "Shakedown en Fiorano: 15 km / 5 vueltas",
+      "Pilotos: Charles Leclerc y Lewis Hamilton",
+      "Puntos 2026: 545 (2º en Constructores)"
+    ],
+    "team": "ferrari",
+    "teamColor": "#E8002D",
+    "source": "Motorsport.com ES",
+    "originalLink": "https://es.motorsport.com/f1/news/ferrari-anuncia-fecha-presentacion-nombre-coche-2027/10883304/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-F1&amp;utm_term=News&amp;utm_content=es",
+    "date": "2026-12-16T17:01:33.000Z"
   },
   {
     "slug": "norris-mercedes-sera-el-equipo-a-batir-en-f1-2027-pero-mclaren-tiene-confianza",
@@ -260,6 +314,24 @@
     "source": "Motorsport.com ES",
     "originalLink": "https://es.motorsport.com/f1/news/cadillac-pierde-dos-pesos-pesados-reestructuracion/10883055/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-F1&amp;utm_term=News&amp;utm_content=es",
     "date": "2026-12-15T19:56:26.000Z"
+  },
+  {
+    "slug": "stella-destaca-el-resurgimiento-de-piastri-tras-un-2026-irregular",
+    "title": "Stella destaca el resurgimiento de Piastri tras un 2026 irregular",
+    "summary": "Andrea Stella elogia el cambio de actitud de Oscar Piastri, quien cerró la temporada con tres podios consecutivos. El australiano finalizó séptimo en el campeonato con 200 puntos, a 84 de su compañero Lando Norris.",
+    "content": "<p>El director de McLaren, Andrea Stella, calificó de \"magnífico\" el trabajo de Oscar Piastri para recuperar su nivel competitivo al final de la temporada 2026. Según Stella, el piloto de 25 años realizó ajustes técnicos y personales junto a su equipo de ingenieros, lo que le permitió sumar puntos y podios de forma constante en las últimas carreras.</p><p>El cierre de campaña fue decisivo para Piastri: remontó de la 17ª a la 3ª posición en Las Vegas, mantuvo el tercer puesto en Qatar y finalizó segundo en Abu Dabi, a 1,672 segundos de Max Verstappen. A pesar de este buen final, el australiano concluyó la temporada en séptimo lugar con 200 puntos, sin victorias y a 84 puntos de Lando Norris (284 puntos), quien fue cuarto. El año comenzó con dificultades, incluyendo abandonos en Melbourne y China, y una sequía de 16 Grandes Premios sin podio antes de la racha final.</p>",
+    "category": "Piloto",
+    "keyPoints": [
+      "Piastri finalizó 7º en el campeonato con 200 puntos.",
+      "Lando Norris fue 4º con 284 puntos, 84 más que su compañero.",
+      "Piastri logró tres podios consecutivos en Las Vegas, Qatar y Abu Dabi.",
+      "En Abu Dabi, Piastri fue segundo a 1,672s de Verstappen tras salir 5º."
+    ],
+    "team": "mclaren",
+    "teamColor": "#FF8000",
+    "source": "Motorsport.com ES",
+    "originalLink": "https://es.motorsport.com/f1/news/stella-elogia-piastri-final-2026-trabajo-magnifico/10882835/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-F1&amp;utm_term=News&amp;utm_content=es",
+    "date": "2026-12-15T19:29:52.000Z"
   },
   {
     "slug": "williams-presentara-su-f1-2027-el-8-de-febrero-coincidiendo-con-su-50-aniversari",
@@ -1668,75 +1740,5 @@
     "source": "Motorsport.com ES",
     "originalLink": "https://es.motorsport.com/f1/news/lambiase-trucos-verstappen-se-lleva-mclaren/10881533/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-F1&amp;utm_term=News&amp;utm_content=es",
     "date": "2026-12-09T13:40:32.000Z"
-  },
-  {
-    "slug": "radios-de-piastri-en-abu-dhabi-tension-por-verstappen-y-gestion-de-norris",
-    "title": "Radios de Piastri en Abu Dhabi: tensión por Verstappen y gestión de Norris",
-    "summary": "Oscar Piastri igualó su mejor resultado de 2026 con un segundo puesto en Abu Dhabi. Las radios revelan la tensión por la ofensiva final de Max Verstappen y la gestión de la ventaja sobre su compañero Lando Norris.",
-    "content": "<p>En el Gran Premio de Abu Dhabi, Oscar Piastri terminó segundo, igualando su mejor resultado de la temporada 2026 (también segundo en Japón). El australiano rodó por detrás de su compañero Lando Norris, asegurando la tercera posición de McLaren en el Mundial de Constructores, mientras Max Verstappen lanzaba una ofensiva final tras adelantar a George Russell y Andrea Kimi Antonelli.</p><p>Las conversaciones con su ingeniero de carrera, Tom Stallard, muestran la tensión del momento. Stallard informó que Verstappen había hecho un 28.6 en su última vuelta y detalló sus maniobras (adelantamiento en la curva 6, pérdida en la 9 y recuperación en la 12). Piastri interrumpió al ingeniero con un \"No me digáis mierdas inútiles\", reflejando la presión psicológica que ejerce Verstappen, un factor que el expiloto Jolyon Palmer atribuye al respeto que genera el neerlandés en los retrovisores de sus rivales.</p>",
-    "category": "Piloto",
-    "keyPoints": [
-      "Piastri terminó 2º en Abu Dhabi, igualando su mejor resultado de 2026.",
-      "Verstappen adelantó a Russell y Antonelli antes de perseguir a los McLaren.",
-      "Stallard informó a Piastri de un 28.6 de Verstappen y sus maniobras en las curvas 6, 9 y 12.",
-      "Piastri mostró tensión e interrumpió a su ingeniero con comentarios directos."
-    ],
-    "team": "mclaren",
-    "teamColor": "#FF8000",
-    "source": "Motorsport.com ES",
-    "originalLink": "https://es.motorsport.com/f1/news/radios-piastri-mclaren-abu-dhabi/10881624/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-F1&amp;utm_term=News&amp;utm_content=es",
-    "date": "2026-12-09T13:09:37.000Z"
-  },
-  {
-    "slug": "vasseur-admite-que-ferrari-priorizo-el-chasis-sobre-el-motor-en-2026",
-    "title": "Vasseur admite que Ferrari priorizó el chasis sobre el motor en 2026",
-    "summary": "El director de Ferrari reconoce que decisiones iniciales favorecieron el chasis, generando un déficit de potencia. El equipo terminó segundo en constructores, pero cedió terreno a Mercedes en las últimas carreras.",
-    "content": "<p>Frederic Vasseur, director de Ferrari, admitió tras la última prueba de Abu Dabi que el equipo tomó decisiones iniciales que priorizaron el desarrollo del chasis frente a la unidad de potencia. \"Probablemente nos decantamos demasiado por el chasis y hemos pagado las consecuencias\", señaló, explicando que fue difícil prever el impacto relativo de ambas áreas en el tiempo por vuelta durante la fase de diseño.</p><p>Ferrari cerró la temporada 2026 en segunda posición en la clasificación de constructores, un avance respecto a 2025. Sin embargo, la Scuderia cayó a la cuarta posición en las dos últimas carreras, confirmando la distancia con Mercedes. El déficit de CV obligó a los ingenieros a buscar compromisos aerodinámicos para limitar la pérdida en rectas sin sacrificar carga excesivamente. Para el proyecto 2027, el equipo cuenta con datos de las 23 carreras disputadas para definir una jerarquía de prioridades más fiable que las suposiciones iniciales.</p>",
-    "category": "Equipo",
-    "keyPoints": [
-      "Vasseur reconoce que Ferrari priorizó el chasis sobre el motor en las fases iniciales de 2026.",
-      "El equipo terminó segundo en la clasificación de constructores, pero cuarto en las dos últimas carreras.",
-      "La falta de potencia obligó a realizar compromisos aerodinámicos para no perder demasiada velocidad en rectas.",
-      "Los datos de las 23 carreras de 2026 servirán para definir prioridades más precisas para el coche de 2027."
-    ],
-    "team": "general",
-    "teamColor": "#e10600",
-    "source": "Motorsport.com ES",
-    "originalLink": "https://es.motorsport.com/f1/news/vasseur-ferrar-centro-mucho-chasis-2026/10881335/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-F1&amp;utm_term=News&amp;utm_content=es",
-    "date": "2026-12-09T10:34:30.000Z"
-  },
-  {
-    "slug": "miami-gp-amplia-hard-rock-beach-club-un-55-y-busca-identidad-propia-para-2027",
-    "title": "Miami GP amplía Hard Rock Beach Club un 55% y busca identidad propia para 2027",
-    "summary": "El GP de Miami redobla su apuesta para 2027 con la ampliación del Hard Rock Beach Club y una estrategia para diferenciarse de Austin y Las Vegas. La presidenta Katharina Nowak confirma el enfoque en la cultura local y la gastronomía de los barrios de Miami.",
-    "content": "<p>El Gran Premio de Miami busca consolidar su identidad frente a otras carreras estadounidenses como Austin y Las Vegas. Katharina Nowak, presidenta del evento, explicó que la estrategia consiste en trasladar la cultura de la ciudad al circuito, ubicado en Miami Gardens a 24 km del centro. Para ello, cada zona de aficionados está tematizada según un barrio específico de Miami, incluyendo gastronomía, bebidas y entretenimiento local.</p><p>Para 2027, el evento firmó una ampliación de su acuerdo con Hard Rock, que pasará a ser patrocinador principal y dará nombre al gran premio. Como parte de esta alianza, el Hard Rock Beach Club, situado entre las curvas 11 y 13, ampliará su superficie en un 55% y contará con tres niveles de capacidad.</p>",
-    "category": "Equipo",
-    "keyPoints": [
-      "Hard Rock será patrocinador principal y dará nombre al GP en 2027",
-      "El Hard Rock Beach Club ampliará su superficie en un 55%",
-      "Las zonas de fans están tematizadas por barrios de Miami"
-    ],
-    "team": "general",
-    "teamColor": "#e10600",
-    "source": "Motorsport.com ES",
-    "originalLink": "https://es.motorsport.com/f1/news/miami-redobla-apuesta-quieren-ser-superbowl-formula1/10881600/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-F1&amp;utm_term=News&amp;utm_content=es",
-    "date": "2026-12-09T10:02:30.000Z"
-  },
-  {
-    "slug": "marko-responde-a-hamilton-hadjar-es-mi-pupilo-y-deberia-tener-otras-preocupacion",
-    "title": "Marko responde a Hamilton: 'Hadjar es mi pupilo y debería tener otras preocupaciones'",
-    "summary": "Helmut Marko replica a Lewis Hamilton tras ser llamado 'viejo' por el británico. El austriaco defiende su labor en el desarrollo de Isack Hadjar y cuestiona el rendimiento actual de Hamilton.",
-    "content": "<p>La disputa entre Lewis Hamilton y Helmut Marko escaló tras la pole position de Isack Hadjar en Abu Dhabi. Hamilton atribuyó el éxito de Red Bull a los 'cambios positivos' tras la marcha de Marko, calificándolo de 'viejo' y señalando la dificultad para los jóvenes pilotos en el equipo. En respuesta, Marko, de 83 años, afirmó en una entrevista con ORF que Hadjar es 'claramente un pupilo suyo' y sugirió que Hamilton 'debería tener otras preocupaciones' al mirar la parrilla de salida.</p><p>El conflicto tiene antecedentes: en septiembre de 2023, Marko recibió una advertencia escrita de la FIA por declaraciones sobre Sergio Pérez. En la última cita de la temporada, Hamilton se clasificó sexto y terminó sexto en la carrera, cerrando el Mundial de Pilotos de 2026 en la quinta posición. Marko fue quien incorporó a Hadjar al programa de jóvenes de Red Bull en 2021, tras su victoria en la Fórmula Regional en Mónaco, guiándolo desde los 17 años hasta la Fórmula 1.</p>",
-    "category": "Off-track",
-    "keyPoints": [
-      "Marko defiende su rol en el desarrollo de Isack Hadjar, a quien considera su pupilo.",
-      "Hamilton se clasificó y terminó sexto en el GP de Abu Dhabi, cerrando el año en la 5ª posición del Mundial.",
-      "Marko recibió una advertencia de la FIA en 2023 por comentarios sobre Sergio Pérez."
-    ],
-    "team": "ferrari",
-    "teamColor": "#E8002D",
-    "source": "Motorsport.com ES",
-    "originalLink": "https://es.motorsport.com/f1/news/marko-responde-hamilton-tras-llamarle-viejo/10881549/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-F1&amp;utm_term=News&amp;utm_content=es",
-    "date": "2026-12-09T09:26:03.000Z"
   }
 ]
