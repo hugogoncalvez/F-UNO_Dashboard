@@ -1,5 +1,57 @@
 [
   {
+    "slug": "jack-doohan-correra-en-super-gt-2027-con-toyota-tras-salir-de-alpine",
+    "title": "Jack Doohan correrá en Super GT 2027 con Toyota tras salir de Alpine",
+    "summary": "Toyota confirmó que Jack Doohan disputará la temporada 2027 en la división GT500 del Super GT japonés. El australiano, reemplazado por Franco Colapinto en Alpine en 2025, buscará continuidad tras un año como reserva de Haas.",
+    "content": "<p>Toyota anunció oficialmente que Jack Doohan integrará su programa deportivo para la temporada 2027 en el Super GT japonés. El piloto australiano de 23 años competirá en la categoría principal, GT500, dentro del TR Team SARD, manejando el Toyota GR Supra número 39 junto a Yuhi Sekiguchi, campeón de la categoría en 2021.</p><p>Esta es la primera temporada completa de Doohan en el certamen asiático, una oportunidad para recuperar la regularidad tras su salida de la Fórmula 1. Doohan había perdido su butaca titular en Alpine a favor de Franco Colapinto durante el Gran Premio de Emilia-Romaña de 2025, tras lo cual pasó a ser reserva y luego piloto de Haas en 2026. El anuncio se realizó durante la presentación del plan deportivo de la marca japonesa para el próximo año.</p>",
+    "category": "Piloto",
+    "keyPoints": [
+      "Jack Doohan correrá en Super GT 2027 (GT500) con Toyota TR Team SARD.",
+      "Compartirá el Toyota GR Supra #39 con Yuhi Sekiguchi.",
+      "Doohan fue reemplazado por Franco Colapinto en Alpine en 2025 y fue reserva de Haas en 2026."
+    ],
+    "team": "alpine",
+    "teamColor": "#0093CC",
+    "source": "Olé",
+    "originalLink": "https://www.ole.com.ar/autos/jack-doohan-formula-1-alpine-franco-colapinto-super-gt_0_gnJxRZpJAc.html",
+    "date": "2026-12-18T18:14:11.662Z"
+  },
+  {
+    "slug": "aston-martin-usa-ia-para-transcribir-en-tiempo-real-las-22-radios-de-la-f1",
+    "title": "Aston Martin usa IA para transcribir en tiempo real las 22 radios de la F1",
+    "summary": "Aston Martin colabora con CoreWeave para procesar comunicaciones de rivales mediante IA. El sistema transcribe 40 flujos de audio en menos de 5 segundos para optimizar la estrategia.",
+    "content": "<p>Aston Martin ha detallado su alianza con el patrocinador CoreWeave para implementar inteligencia artificial en el análisis de datos de la Fórmula 1. La herramienta principal es una plataforma que transcribe en tiempo real los 22 canales de radio de la parrilla, permitiendo identificar problemas de neumáticos, gestión de energía o paradas en boxes de los rivales.</p><p>El sistema procesa simultáneamente 40 flujos de audio de alta fidelidad, incluyendo las comunicaciones internas entre el muro, el garaje y la fábrica de Silverstone. Durante el Gran Premio de Mónaco de 2026, la IA gestionó más de 380.000 palabras distribuidas en 21.000 mensajes, logrando un tiempo de reacción inferior a cinco segundos para filtrar información relevante entre el ruido de motores y acentos diversos.</p>",
+    "category": "Técnica",
+    "keyPoints": [
+      "Colaboración tecnológica con CoreWeave para el procesamiento de datos.",
+      "Transcripción en tiempo real de 22 canales de radio y 40 flujos de audio internos.",
+      "Procesamiento de 380.000 palabras y 21.000 mensajes en el GP de Mónaco 2026.",
+      "Tiempo de reacción del sistema inferior a 5 segundos."
+    ],
+    "team": "aston-martin",
+    "teamColor": "#229971",
+    "source": "Motorsport.com ES",
+    "originalLink": "https://es.motorsport.com/f1/news/asi-utiliza-aston-martin-inteligencia-artificial-escuchar-rivales/10883783/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-F1&amp;utm_term=News&amp;utm_content=es",
+    "date": "2026-12-18T17:46:45.000Z"
+  },
+  {
+    "slug": "colapinto-define-a-belasteguin-como-uno-de-sus-idolos-deportivos-tras-ver-docume",
+    "title": "Colapinto define a Belasteguín como uno de sus ídolos deportivos tras ver documental",
+    "summary": "Franco Colapinto asistió a la avant premiere del documental 'Bela, el Boss' y elogió a Fernando Belasteguín. El piloto de F1 lo considera un ejemplo de disciplina y uno de sus máximos referentes, junto a Lionel Messi.",
+    "content": "<p>Franco Colapinto participó de la avant premiere del documental 'Bela, el Boss', que se estrenará el 21 de diciembre en Disney+. En la ocasión, el piloto argentino describió a Fernando Belasteguín, seis veces campeón del mundo de pádel, como uno de sus ídolos más grandes en el deporte, destacando su influencia personal y profesional.</p><p>Colapinto señaló que la relación con Belasteguín, quien fue número uno del pádel durante 13 años ininterrumpidos, le permitió crecer como deportista gracias a la disciplina y el esfuerzo diario. El piloto expresó su deseo de alcanzar el primer puesto en su categoría, citando a Bela y a Lionel Messi como sus principales referentes. Ambos deportistas, junto a figuras como Gabriela Sabatini, participarán en el partido de despedida de Carlos Tevez en la Bombonera este domingo.</p>",
+    "category": "Off-track",
+    "keyPoints": [
+      "El documental 'Bela, el Boss' se estrena el 21 de diciembre en Disney+.",
+      "Colapinto identifica a Belasteguín y Messi como sus principales ídolos deportivos.",
+      "Belasteguín fue número uno del pádel durante 13 años consecutivos."
+    ],
+    "team": "alpine",
+    "teamColor": "#0093CC",
+    "source": "Olé",
+    "originalLink": "https://www.ole.com.ar/autos/franco-colapinto-carino-fernando-belasteguin_0_tmpGbZnMEi.html",
+    "date": "2026-12-18T17:04:52.000Z"
+  },
+  {
     "slug": "katsuta-gana-el-reto-off-road-de-red-bull-ante-hadjar-ekstrom-y-marti",
     "title": "Katsuta gana el reto off-road de Red Bull ante Hadjar, Ekström y Martí",
     "summary": "Takamoto Katsuta se coronó campeón tras empatar puntos con Mattias Ekström y ganar la carrera final. Isack Hadjar lideró el salto de longitud con 36 metros, pero cedió terreno en las pruebas de velocidad.",
@@ -17,23 +69,6 @@
     "date": "2026-12-18T15:07:13.000Z"
   },
   {
-    "slug": "jack-doohan-correra-en-super-gt-2027-con-toyota-tras-salir-de-alpine",
-    "title": "Jack Doohan correrá en Super GT 2027 con Toyota tras salir de Alpine",
-    "summary": "Toyota confirmó que Jack Doohan disputará la temporada 2027 en la división GT500 del Super GT japonés. El australiano, reemplazado por Franco Colapinto en Alpine en 2025, buscará continuidad tras un año como reserva de Haas.",
-    "content": "<p>Toyota anunció oficialmente que Jack Doohan integrará su programa deportivo para la temporada 2027 en el Super GT japonés. El piloto australiano de 23 años competirá en la categoría principal, GT500, dentro del TR Team SARD, manejando el Toyota GR Supra número 39 junto a Yuhi Sekiguchi, campeón de la categoría en 2021.</p><p>Esta es la primera temporada completa de Doohan en el certamen asiático, una oportunidad para recuperar la regularidad tras su salida de la Fórmula 1. Doohan había perdido su butaca titular en Alpine a favor de Franco Colapinto durante el Gran Premio de Emilia-Romaña de 2025, tras lo cual pasó a ser reserva y luego piloto de Haas en 2026. El anuncio se realizó durante la presentación del plan deportivo de la marca japonesa para el próximo año.</p>",
-    "category": "Piloto",
-    "keyPoints": [
-      "Jack Doohan correrá en Super GT 2027 (GT500) con Toyota TR Team SARD.",
-      "Compartirá el Toyota GR Supra #39 con Yuhi Sekiguchi.",
-      "Doohan fue reemplazado por Franco Colapinto en Alpine en 2025 y fue reserva de Haas en 2026."
-    ],
-    "team": "alpine",
-    "teamColor": "#0093CC",
-    "source": "Olé",
-    "originalLink": "https://www.ole.com.ar/autos/jack-doohan-formula-1-alpine-franco-colapinto-super-gt_0_gnJxRZpJAc.html",
-    "date": "2026-12-18T14:39:39.000Z"
-  },
-  {
     "slug": "colapinto-pedalea-en-buenos-aires-y-confirma-su-presencia-en-la-despedida-de-tev",
     "title": "Colapinto pedalea en Buenos Aires y confirma su presencia en la despedida de Tevez",
     "summary": "Franco Colapinto disfruta de sus vacaciones en Argentina montando en bicicleta con Alejandro Lito Oviedo. El piloto de Alpine confirmó su asistencia al partido de despedida de Carlos Tevez en la Bombonera.",
@@ -49,6 +84,23 @@
     "source": "Clarín Deportes",
     "originalLink": "https://www.clarin.com/deportes/franco-colapinto-espera-despedida-carlos-tevez-pura-bicicleta-pedaleo-buenos-aires_0_F7xchb4e5Z.html",
     "date": "2026-12-18T11:41:23.000Z"
+  },
+  {
+    "slug": "wolff-defiende-a-antonelli-su-video-a-meloni-no-tenia-intencion-politica",
+    "title": "Wolff defiende a Antonelli: su vídeo a Meloni no tenía intención política",
+    "summary": "Toto Wolff aclaró que el mensaje de Kimi Antonelli a Giorgia Meloni era un saludo, no una postura política. El jefe de Mercedes advierte sobre la exposición mediática del joven campeón y su gestión de la fama.",
+    "content": "<p>Toto Wolff, jefe de Mercedes, defendió a su piloto Andrea Kimi Antonelli tras la polémica generada por un vídeo emitido en Atreju. En una entrevista con la Gazzetta dello Sport, Wolff aclaró que el mensaje dirigido a la presidenta de Italia, Giorgia Meloni, y a los jóvenes italianos no tenía ninguna intención política, sino que era un simple saludo.</p><p>Wolff señaló que el título mundial ha convertido a Antonelli en una figura expuesta, lo que requiere protegerlo de la fatiga por compromisos y gestionar su visibilidad. El equipo visitará oficialmente a Meloni el lunes junto al piloto. Wolff calificó los ataques en internet como absurdos y recordó que Antonelli es un joven deportista enfocado en competir, no en hacer política.</p>",
+    "category": "Piloto",
+    "keyPoints": [
+      "Wolff afirma que el vídeo de Antonelli a Meloni no era de derechas ni de izquierdas.",
+      "Mercedes visitará a la presidenta Meloni el lunes junto a Antonelli.",
+      "Wolff advierte sobre la exposición mediática y los ataques en redes sociales al joven campeón."
+    ],
+    "team": "mercedes",
+    "teamColor": "#27F4D2",
+    "source": "Motorsport.com ES",
+    "originalLink": "https://es.motorsport.com/f1/news/f1-toto-wolff-protege-a-antonelli-el-video-de-kimi-no-era-ni-de-derechas-ni-de-izquierdas/10883691/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-F1&amp;utm_term=News&amp;utm_content=es",
+    "date": "2026-12-18T11:36:16.000Z"
   },
   {
     "slug": "matteo-togninalli-abandona-ferrari-tras-la-dimision-de-frederic-vasseur",
@@ -136,6 +188,24 @@
     "source": "Motorsport.com ES",
     "originalLink": "https://es.motorsport.com/f1/news/bono-explica-por-que-beneficiado-tanto-hamilton-como-antonelli/10883552/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-F1&amp;utm_term=News&amp;utm_content=es",
     "date": "2026-12-17T19:06:17.000Z"
+  },
+  {
+    "slug": "adrian-sutil-inicia-juicio-en-stuttgart-por-fraude-con-60-delitos-de-apropiacion",
+    "title": "Adrian Sutil inicia juicio en Stuttgart por fraude con 60 delitos de apropiación indebida",
+    "summary": "El expiloto de F1 enfrenta cargos de fraude agravado y apropiación indebida por un esquema financiero con hiperdeportivos. La Fiscalía acusa un sistema rotatorio de financiación duplicada entre 2020 y 2025.",
+    "content": "<p>El juicio contra Adrian Sutil comenzó el miércoles en el Tribunal Regional de Stuttgart. La Fiscalía alemana le acusa de fraude agravado y apropiación indebida, delitos presuntamente cometidos en complicidad con otros. El escrito de acusación detalla 60 delitos de apropiación indebida ocurridos entre noviembre de 2020 y octubre de 2025.</p><p>Tras su retiro en 2014, Sutil operó en la compraventa de hiperdeportivos mediante empresas en Alemania y Suiza. Según la acusación, ante la caída de precios durante la pandemia, Sutil y sus coacusados obtuvieron financiación duplicada para vehículos ya financiados por entidades suizas o los vendieron sin notificar a los acreedores originales, afectando a más de la mitad de su inventario. Su abogado, Karsten Randt, admitió la existencia de financiación duplicada y contratos no liquidados, argumentando que era una medida de liquidez con intención de pago. Sutil enfrenta una pena estimada de entre cuatro y seis años de prisión.</p>",
+    "category": "Off-track",
+    "keyPoints": [
+      "60 delitos de apropiación indebida acusados entre nov 2020 y oct 2025",
+      "Esquema de 'financiación rotatoria' con vehículos hiperdeportivos",
+      "Pena potencial de 4 a 6 años de cárcel",
+      "Abogado admite financiación duplicada pero niega perjuicio intencional"
+    ],
+    "team": "general",
+    "teamColor": "#e10600",
+    "source": "Motorsport.com ES",
+    "originalLink": "https://es.motorsport.com/f1/news/adrian-sutil-enfrenta-seis-anos-carcel/10883535/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-F1&amp;utm_term=News&amp;utm_content=es",
+    "date": "2026-12-17T18:37:44.000Z"
   },
   {
     "slug": "santero-bicampeon-del-tc-revancha-sobre-canapino-y-su-vision-sobre-colapinto-en-",
@@ -1667,74 +1737,5 @@
     "source": "Motorsport.com ES",
     "originalLink": "https://es.motorsport.com/f1/news/ston-martin-anuncia-wheatley-jefe-equipo/10882054/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-F1&amp;utm_term=News&amp;utm_content=es",
     "date": "2026-12-10T16:30:00.000Z"
-  },
-  {
-    "slug": "hamilton-mi-edad-biologica-bajo-25-anos-gracias-al-descanso-y-habitos",
-    "title": "Hamilton: 'Mi edad biológica bajó 2,5 años gracias al descanso y hábitos'",
-    "summary": "Lewis Hamilton revela que su edad biológica mejoró dos años y medio tras priorizar el sueño y rutinas de recuperación. El piloto de Ferrari detalla su rutina matutina de estiramientos, baños de hielo y suplementación.",
-    "content": "<p>Lewis Hamilton, que cumplirá 42 años en enero, afirmó tras el Gran Premio de Abu Dhabi que su edad biológica ha disminuido dos años y medio gracias a cambios en sus hábitos de descanso. El siete veces campeón mundial reconoció que inicialmente su edad biológica era cuatro años mayor a la real debido a la falta de sueño, un factor crítico en un calendario de 24 carreras.</p><p>Para mantener su estado físico, Hamilton sigue una rutina matutina que incluye estiramientos inmediatos al despertar, baños de hielo o duchas frías, meditación y la ingesta de medio litro de suplementos AG1, marca de la cual es embajador global desde noviembre. Además, el piloto de Ferrari expresó optimismo para la próxima temporada, indicando que ha identificado áreas de mejora en su rendimiento, como su clasificación en el GP de México, y considera que las soluciones para corregirlas son sencillas.</p>",
-    "category": "Piloto",
-    "keyPoints": [
-      "Hamilton cumplirá 42 años en enero de 2026.",
-      "Su edad biológica mejoró 2,5 años tras mejorar el sueño.",
-      "Rutina diaria: estiramientos, hielo, meditación y suplementos AG1."
-    ],
-    "team": "ferrari",
-    "teamColor": "#E8002D",
-    "source": "Motorsport.com ES",
-    "originalLink": "https://es.motorsport.com/f1/news/trucos-hamilton-asegura-ser-mas-joven/10882017/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-F1&amp;utm_term=News&amp;utm_content=es",
-    "date": "2026-12-10T15:50:00.000Z"
-  },
-  {
-    "slug": "colapinto-giro-117-vueltas-en-test-de-pirelli-en-abu-dhabi-y-quedo-10",
-    "title": "Colapinto giró 117 vueltas en test de Pirelli en Abu Dhabi y quedó 10°",
-    "summary": "Franco Colapinto completó 117 vueltas en el test de neumáticos de Pirelli en Yas Marina, quedando décimo con un tiempo de 1m26s261. El piloto de Alpine probó los compuestos para 2027 tras finalizar la temporada 2026 en la 12ª posición.",
-    "content": "<p>Franco Colapinto participó en los test de neumáticos de Pirelli en el circuito de Yas Marina, Abu Dhabi, el martes posterior al Gran Premio. El argentino, que cerró la temporada 2026 en la 12ª posición con 35 puntos, completó un total de 117 vueltas (más de 600 km) para evaluar la nueva gama de componentes que se utilizarán en 2027.</p><p>En la sesión matutina, Colapinto dio 44 giros y se ubicó cuarto con un mejor tiempo de 1m26s734. En la vespertina, sumó 73 vueltas más y mejoró su registro a 1m26s261, finalizando décimo en la tabla de tiempos. El líder de la jornada fue Isack Hadjar (Red Bull) con 1m24s870. Alpine eligió a Colapinto para este trabajo, liberando a su compañero Pierre Gasly, mientras que Gabriele Mini, cuarto en la F2 2026, condujo el segundo auto destinado a jóvenes pilotos.</p>",
-    "category": "Piloto",
-    "keyPoints": [
-      "Colapinto completó 117 vueltas (más de 600 km) en el test de Pirelli.",
-      "Quedó décimo con un mejor tiempo de 1m26s261; Isack Hadjar lideró con 1m24s870.",
-      "Alpine liberó a Pierre Gasly para que Colapinto probara los neumáticos de 2027."
-    ],
-    "team": "alpine",
-    "teamColor": "#0093CC",
-    "source": "Clarín Deportes",
-    "originalLink": "https://www.clarin.com/deportes/franco-colapinto-cerro-ano-abu-dhabi-giro-117-vueltas-test-pirelli-quedo-top-10_0_4AnwetQ3jY.html",
-    "date": "2026-12-10T15:14:04.160Z"
-  },
-  {
-    "slug": "kimi-antonelli-dominio-en-f2-pese-a-criticas-y-coche-inferior",
-    "title": "Kimi Antonelli: dominio en F2 pese a críticas y coche inferior",
-    "summary": "Antonelli terminó la temporada 2024 de Fórmula 2 con casi 40 puntos de ventaja sobre Oliver Bearman. Su salto directo desde la Fórmula Regional fue criticado, pero su rendimiento superó las expectativas.",
-    "content": "<p>Andrea Kimi Antonelli cerró la temporada 2024 de Fórmula 2 con una ventaja de casi 40 puntos sobre su compañero de equipo, Oliver Bearman. Este resultado se logró a pesar de que el equipo Prema no estuvo preparado para el cambio reglamentario, lo que impidió al italiano luchar por el título con un monoplaza competitivo.</p><p>El salto directo de Antonelli desde la Fórmula Regional a la F2 generó críticas por considerarlo demasiado joven y sin experiencia suficiente. Sin embargo, el piloto de Mercedes demostró su valía, superando a Bearman, quien ya contaba con una temporada completa de experiencia previa y actualmente compite en la máxima categoría.</p>",
-    "category": "Piloto",
-    "keyPoints": [
-      "Antonelli terminó la F2 2024 con casi 40 puntos de ventaja sobre Oliver Bearman.",
-      "El equipo Prema no estuvo listo para el cambio reglamentario de 2024.",
-      "Antonelli saltó directamente de la Fórmula Regional a la F2, omitiendo la F3."
-    ],
-    "team": "mercedes",
-    "teamColor": "#27F4D2",
-    "source": "Motorsport.com ES",
-    "originalLink": "https://es.motorsport.com/f1/news/opinion-antonelli-campeon-era-moderna/10881811/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-F1&amp;utm_term=News&amp;utm_content=es",
-    "date": "2026-12-10T12:58:51.000Z"
-  },
-  {
-    "slug": "la-fia-aprueba-oficialmente-el-regreso-de-los-motores-v8-a-la-f1-en-2030",
-    "title": "La FIA aprueba oficialmente el regreso de los motores V8 a la F1 en 2030",
-    "summary": "El Consejo Mundial de la FIA aprobó en China el retorno de los motores V8 para la temporada 2030. La nueva normativa busca recuperar el sonido, reducir costes y equilibrar la tecnología con la habilidad del piloto.",
-    "content": "<p>El Consejo Mundial de la FIA, reunido en China, ha aprobado oficialmente el regreso de los motores V8 al Mundial de Fórmula 1 a partir de la temporada 2030. El objetivo principal es recuperar el sonido como parte del espectáculo y equilibrar la complejidad tecnológica con la habilidad del piloto, corrigiendo las críticas hacia los actuales V6 híbridos que restaban protagonismo a la conducción.</p><p>La nueva unidad de potencia consistirá en un motor V8 turbo de 2,1 litros que funcionará con combustible sostenible 'e-fuel'. El grupo motopropulsor tendrá un peso mínimo de 150 kg, una reducción de más de 30 kg respecto a la normativa actual. Se complementará con un motor eléctrico de 100 kW, capaz de proporcionar 100 kW adicionales en modo 'Overtake'. El reglamento detallado se aprobará en junio de 2027, mientras que las normas de chasis se definirán antes de ese año.</p>",
-    "category": "Reglamento",
-    "keyPoints": [
-      "Aprobación oficial por el Consejo Mundial de la FIA en China.",
-      "Motor V8 turbo de 2,1 litros con combustible 'e-fuel' y peso mínimo de 150 kg.",
-      "Motor eléctrico de 100 kW con 100 kW extra en modo 'Overtake'.",
-      "Reglamento detallado a aprobar en junio de 2027."
-    ],
-    "team": "general",
-    "teamColor": "#e10600",
-    "source": "Motorsport.com ES",
-    "originalLink": "https://es.motorsport.com/f1/news/oficial-aprobado-regreso-motor-v8-formula1-2030/10881978/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-F1&amp;utm_term=News&amp;utm_content=es",
-    "date": "2026-12-10T11:35:03.000Z"
   }
 ]
