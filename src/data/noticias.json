@@ -14,7 +14,7 @@
     "teamColor": "#0093CC",
     "source": "Olé",
     "originalLink": "https://www.ole.com.ar/autos/jack-doohan-formula-1-alpine-franco-colapinto-super-gt_0_gnJxRZpJAc.html",
-    "date": "2026-12-23T15:14:09.893Z"
+    "date": "2026-12-23T18:14:11.667Z"
   },
   {
     "slug": "colapinto-en-bici-por-san-andres-de-giles-no-lo-reconocieron-y-el-mismo-pidio-la",
@@ -31,7 +31,41 @@
     "teamColor": "#0093CC",
     "source": "Olé",
     "originalLink": "https://www.ole.com.ar/autos/franco-colapinto-kiosco-san-andres-giles-gladys-ole_0_7oYR4A0NI6.html",
-    "date": "2026-12-23T15:14:08.893Z"
+    "date": "2026-12-23T18:14:10.667Z"
+  },
+  {
+    "slug": "bernie-collins-mclaren-no-puede-culpar-solo-al-motor-mercedes-por-su-cuarto-pues",
+    "title": "Bernie Collins: McLaren no puede culpar solo al motor Mercedes por su cuarto puesto",
+    "summary": "El exestratega de Aston Martin señala que, además de las desventajas del motor comprado, McLaren tuvo fallos en el desarrollo del chasis. La escudería terminó cuarta en constructores, a un punto de Red Bull y 252 de Mercedes.",
+    "content": "<p>Bernie Collins, analista de Sky Sports, criticó la gestión de McLaren en la temporada 2026, argumentando que la escudería no puede atribuir su bajo rendimiento exclusivamente al motor Mercedes. Collins destacó que, al utilizar una unidad de potencia comprada, McLaren enfrentó dificultades técnicas iniciales, como la falta de datos precisos para definir las relaciones de cambio y la gestión del motor, lo que generó una desventaja competitiva frente a equipos con desarrollo propio.</p><p>El experto añadió que el desarrollo del chasis de McLaren también fue deficiente, rompiendo con su histórica fiabilidad en mejoras. La temporada concluyó con McLaren en cuarta posición del Mundial de Constructores, tras el rechazo de su recurso por la sanción a Lando Norris en Abu Dhabi. Quedaron a solo 1 punto de Red Bull (3º), 61 puntos de Ferrari (2º) y 252 de Mercedes (1º). En la clasificación de pilotos, Norris fue cuarto con 284 puntos y tres victorias, mientras que Oscar Piastri terminó séptimo con 200 puntos.</p>",
+    "category": "Equipo",
+    "keyPoints": [
+      "McClaren terminó 4º en Constructores 2026, a 1 punto de Red Bull y 252 de Mercedes.",
+      "Bernie Collins señala fallos en el desarrollo del chasis además de las limitaciones del motor Mercedes.",
+      "Lando Norris fue 4º en pilotos (284 pts, 3 victorias); Oscar Piastri 7º (200 pts)."
+    ],
+    "team": "mclaren",
+    "teamColor": "#FF8000",
+    "source": "Motorsport.com ES",
+    "originalLink": "https://es.motorsport.com/f1/news/mclaren-no-achacar-todos-problemas-motor-mercedes/10884414/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-F1&amp;utm_term=News&amp;utm_content=es",
+    "date": "2026-12-23T18:06:07.000Z"
+  },
+  {
+    "slug": "hamilton-y-leclerc-el-verdadero-peso-de-los-pilotos-en-el-diseno-del-ferrari-sf-",
+    "title": "Hamilton y Leclerc: el verdadero peso de los pilotos en el diseño del Ferrari SF-26",
+    "summary": "Lewis Hamilton afirma haber influido en la suspensión y frenos del Ferrari 2026, pero Fred Vasseur aclara que los pilotos solo reportan debilidades. El equipo adoptó push-rod y frenos Carbone Industrie a petición del británico.",
+    "content": "<p>Lewis Hamilton asegura haber tenido un peso decisivo en el diseño del Ferrari SF-26 para 2026, la primera temporada tras su llegada desde Mercedes. El británico solicitó el cambio de la suspensión de doble pull-rod de 2025 a una configuración push-rod en ambos ejes, así como la adopción de discos de freno de Carbone Industrie (manteniendo pinzas y pastillas de Brembo). Charles Leclerc adoptó posteriormente esta misma combinación de frenos durante los test en Barcelona.</p><p>Fred Vasseur, exdirector del equipo, desmintió que los pilotos dicten las grandes decisiones de ingeniería, calificando esas especulaciones de \"una auténtica gilipollez\". Según Vasseur, el rol de Hamilton y Leclerc se limita a identificar debilidades generales del coche, como equilibrio, comportamiento o estabilidad, y comunicarlas al equipo para mejorar el rendimiento.</p>",
+    "category": "Equipo",
+    "keyPoints": [
+      "Ferrari cambió a suspensión push-rod en el SF-26 a petición de Hamilton.",
+      "Hamilton solicitó discos de freno Carbone Industrie; Leclerc los adoptó en Barcelona.",
+      "Fred Vasseur aclaró que los pilotos solo reportan debilidades, no diseñan el coche."
+    ],
+    "team": "ferrari",
+    "teamColor": "#E8002D",
+    "source": "Motorsport.com ES",
+    "originalLink": "https://es.motorsport.com/f1/news/influencia-leclerc-hamilton-diseno-coche-ferrari/10883789/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-F1&amp;utm_term=News&amp;utm_content=es",
+    "date": "2026-12-23T17:28:09.000Z"
   },
   {
     "slug": "haas-cierra-2026-en-septimo-puesto-tras-frenar-a-audi-y-williams",
@@ -121,6 +155,23 @@
     "date": "2026-12-23T07:32:14.000Z"
   },
   {
+    "slug": "budkowski-reestructura-la-comunicacion-entre-fabrica-y-pista-en-cadillac",
+    "title": "Budkowski reestructura la comunicación entre fábrica y pista en Cadillac",
+    "summary": "El director de Cadillac implementó cambios organizativos antes de Las Vegas para corregir la desconexión operativa. El objetivo es mejorar la fiabilidad y la puesta a punto del monoplaza para 2027.",
+    "content": "<p>Marcin Budkowski, director de Cadillac, identificó una desconexión estructural entre las operaciones a pie de pista y las fábricas del equipo. Para solucionarlo, ejecutó cambios organizativos justo antes del Gran Premio de Las Vegas, enfocándose en optimizar la comunicación, los procesos y las herramientas disponibles.</p><p>Estas medidas buscan corregir los problemas de fiabilidad y la dificultad para encontrar la puesta a punto que frustraron a los pilotos Sergio Pérez y Valtteri Bottas. Cadillac ha reforzado su estructura con fichajes clave como Craig Skinner, Eric Blandin y Tim Lean, mientras prepara su primer chasis íntegramente desarrollado para la temporada 2027.</p>",
+    "category": "Equipo",
+    "keyPoints": [
+      "Cambios organizativos implementados antes de la carrera de Las Vegas",
+      "Fichajes de Craig Skinner, Eric Blandin y Tim Lean",
+      "Objetivo: mejorar comunicación fábrica-pista y fiabilidad para 2027"
+    ],
+    "team": "cadillac",
+    "teamColor": "#1e1e1e",
+    "source": "Motorsport.com ES",
+    "originalLink": "https://es.motorsport.com/f1/news/desconexion-estructural-cadillac-solucion/10884333/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-F1&amp;utm_term=News&amp;utm_content=es",
+    "date": "2026-12-22T19:35:19.000Z"
+  },
+  {
     "slug": "red-bull-atribuye-su-remontada-en-f1-2026-a-mejoras-en-chasis-y-motor",
     "title": "Red Bull atribuye su remontada en F1 2026 a mejoras en chasis y motor",
     "summary": "Pierre Wache explica que la recuperación de Red Bull, de la zona media al tercer puesto en constructores, se debió a la optimización del peso, la aerodinámica y la unidad de potencia. El equipo superó su desventaja inicial frente a McLaren mediante paquetes de mejoras estratégicos.",
@@ -137,6 +188,23 @@
     "source": "Motorsport.com ES",
     "originalLink": "https://es.motorsport.com/f1/news/red-bull-factores-remontada-temporada-2026/10884245/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-F1&amp;utm_term=News&amp;utm_content=es",
     "date": "2026-12-22T19:12:35.000Z"
+  },
+  {
+    "slug": "mclaren-mcl41-alarga-la-distancia-entre-ejes-y-ajusta-la-caja-de-cambios",
+    "title": "McLaren MCL41: alarga la distancia entre ejes y ajusta la caja de cambios",
+    "summary": "McLaren corrige el error del MCL40, que usó una distancia entre ejes 150 mm más corta del máximo para ganar peso. El nuevo MCL41 recupera la longitud estándar para mejorar la carga aerodinámica y la estabilidad en curvas medias y rápidas.",
+    "content": "<p>El director técnico de McLaren, Rob Marshall, ha confirmado que el MCL41 abandona la filosofía del MCL40, que fue el único coche de la parrilla en 2025 con una distancia entre ejes inferior al máximo permitido de 3.400 mm. El MCL40 era 150 mm más corto, lo que permitió acercarse al límite de peso mínimo de 768 kg, pero sacrificó la superficie del suelo y redujo la carga aerodinámica (downforce) frente a rivales que usaban la longitud máxima.</p><p>Esta configuración hizo al MCL40 difícil de pilotar, especialmente en curvas medias y rápidas, aunque fue muy reactivo en tramos lentos. Oscar Piastri admitió que el coche exigía ir siempre al límite, a diferencia de temporadas anteriores. Las dos victorias de Lando Norris en 2025 (Hungría y Zandvoort) se dieron en circuitos donde la conducción pura compensó las deficiencias aerodinámicas. Para 2026, el MCL41 alarga la distancia entre ejes y modifica las relaciones de la caja de cambios para lograr un comportamiento más constante y competitivo desde el inicio.</p>",
+    "category": "Técnica",
+    "keyPoints": [
+      "El MCL40 tenía una distancia entre ejes 150 mm más corta que el máximo de 3.400 mm.",
+      "La reducción de longitud en el MCL40 limitó la carga aerodinámica y la estabilidad en curvas rápidas.",
+      "El MCL41 recupera la longitud estándar y ajusta la secuencia de relaciones de la caja de cambios."
+    ],
+    "team": "mclaren",
+    "teamColor": "#FF8000",
+    "source": "Motorsport.com ES",
+    "originalLink": "https://es.motorsport.com/f1/news/avance-mclaren-mcl41-distancia-ejes-caja-cambios/10884484/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-F1&amp;utm_term=News&amp;utm_content=es",
+    "date": "2026-12-22T18:40:03.000Z"
   },
   {
     "slug": "montmelo-licita-renovacion-integral-de-12-m-para-el-regreso-de-la-f1-en-2028",
@@ -1670,74 +1738,5 @@
     "source": "Motorsport.com ES",
     "originalLink": "https://es.motorsport.com/f1/news/historia-trofeo-campeon-formula1/10882511/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-F1&amp;utm_term=News&amp;utm_content=es",
     "date": "2026-12-14T16:11:45.000Z"
-  },
-  {
-    "slug": "alex-wurz-advierte-de-una-nueva-era-schumacher-si-el-v8-de-2030-falla-en-detalle",
-    "title": "Alex Wurz advierte de una nueva 'era Schumacher' si el V8 de 2030 falla en detalles",
-    "summary": "El expiloto y colaborador de la GPDA alerta que el regreso del V8 en 2030 no garantiza mejoras si el reglamento no está bien definido. Critica la falta de competitividad actual, donde solo cuatro equipos han subido al podio en 2026.",
-    "content": "<p>Alex Wurz, expiloto de Fórmula 1 y actual colaborador de la GPDA, ha advertido sobre el riesgo de repetir los problemas de la 'era Schumacher' si el regreso de los motores V8 en 2030 no va acompañado de un reglamento técnico bien elaborado. Wurz sostiene que el cambio de motor por sí solo no garantiza una mejora competitiva y subraya la necesidad de definir con precisión detalles como la aerodinámica, los neumáticos y la recuperación de energía.</p><p>El austriaco calificó el reglamento vigente de 2026 como un 'fracaso' y señaló que las normas actuales 'no son buenas'. Sus críticas se basan en datos concretos: en la temporada 2026, los 69 puestos de podio fueron ocupados exclusivamente por Mercedes, Red Bull, Ferrari y McLaren. En contraste, en 2025, Williams, Racing Bulls y Sauber también lograron subir al podio al menos una vez, evidenciando una mayor paridad competitiva en el año anterior.</p>",
-    "category": "Reglamento",
-    "keyPoints": [
-      "La F1 volverá a usar motores V8 a partir de 2030.",
-      "En 2026, solo Mercedes, Red Bull, Ferrari y McLaren ocuparon los 69 puestos de podio.",
-      "Wurz critica que el reglamento de 2026 no ha logrado la paridad competitiva de años anteriores."
-    ],
-    "team": "general",
-    "teamColor": "#e10600",
-    "source": "Motorsport.com ES",
-    "originalLink": "https://es.motorsport.com/f1/news/regreso-V8-advierten-nueva-era-schumacher/10882781/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-F1&amp;utm_term=News&amp;utm_content=es",
-    "date": "2026-12-14T15:30:18.000Z"
-  },
-  {
-    "slug": "fred-vasseur-deja-a-ferrari-con-86-de-victorias-igual-que-binotto",
-    "title": "Fred Vasseur deja a Ferrari con 8,6% de victorias, igual que Binotto",
-    "summary": "Fred Vasseur concluye su mandato de cuatro años en Ferrari con un rendimiento deportivo estancado. El equipo logró 8 victorias en 93 carreras, un porcentaje idénto al de su predecesor Mattia Binotto.",
-    "content": "<p>Fred Vasseur dirigió a Ferrari durante cuatro temporadas (2023-2026), periodo en el que la Scuderia obtuvo 8 victorias en 93 grandes premios, lo que representa un 8,6% de efectividad. Esta cifra es prácticamente idéntica a la de Mattia Binotto, quien logró 7 victorias en 82 carreras (8,5%) entre 2019 y 2022. En ambos mandatos, el equipo terminó segundo en el Campeonato de Constructores dos veces.</p><p>La comparación con Maurizio Arrivabene (2015-2018) muestra un declive: bajo su gestión, Ferrari sumó 14 victorias en 81 carreras (17% de efectividad) y Sebastian Vettel fue subcampeón de pilotos en 2017 y 2018. En el periodo de Vasseur, Ferrari quedó por detrás de Red Bull (43 victorias), McLaren (23) y Mercedes (19), siendo el único equipo puntero que no ganó el título de constructores en las últimas cuatro temporadas.</p>",
-    "category": "Equipo",
-    "keyPoints": [
-      "Vasseur: 8 victorias en 93 carreras (8,6%) entre 2023 y 2026.",
-      "Binotto: 7 victorias en 82 carreras (8,5%) entre 2019 y 2022.",
-      "Arrivabene: 14 victorias en 81 carreras (17%) entre 2015 y 2018.",
-      "Ferrari no ganó el título de constructores en las últimas 4 temporadas, a diferencia de Red Bull, McLaren y Mercedes."
-    ],
-    "team": "ferrari",
-    "teamColor": "#E8002D",
-    "source": "Motorsport.com ES",
-    "originalLink": "https://es.motorsport.com/f1/news/realmente-fred-vasseur-hizo-ferrari-mejor-que-predecesores/10882759/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-F1&amp;utm_term=News&amp;utm_content=es",
-    "date": "2026-12-14T14:09:19.000Z"
-  },
-  {
-    "slug": "fred-vasseur-abandona-ferrari-benedetto-vigna-asume-el-mando-interino",
-    "title": "Fred Vasseur abandona Ferrari; Benedetto Vigna asume el mando interino",
-    "summary": "Fred Vasseur ha comunicado su dimisión como jefe de equipo de Ferrari, solicitando el fin de su contrato. Benedetto Vigna, CEO de la compañía, asume el cargo interinamente mientras no hay un sucesor definido.",
-    "content": "<p>Fred Vasseur ha dejado oficialmente su puesto como jefe de equipo de Ferrari en la Fórmula 1. El francés comunicó su decisión a la dirección y solicitó el año de contrato que aún le vinculaba a Maranello. El anuncio se hizo público antes del almuerzo de Navidad con la prensa, previsto para este miércoles, para evitar la filtración de una decisión ya tomada.</p><p>Benedetto Vigna, consejero delegado de Ferrari, asume el cargo de jefe de equipo interinamente. La dirección no tiene aún un nombre definido para la sustitución permanente. Christian Horner, valorado previamente, no figura entre los candidatos actuales. Antonello Coletta, director de Ferrari Endurance y Corse Clienti, es una opción posible si se reestructura el departamento de motorsport, aunque prefiere evitar asumir la gestión actual, marcada por el conflicto entre Lewis Hamilton y Charles Leclerc y la inminente presentación del monoplaza 679.</p>",
-    "category": "Equipo",
-    "keyPoints": [
-      "Fred Vasseur ha renunciado a su puesto y solicitado el fin de su contrato.",
-      "Benedetto Vigna asume el rol de jefe de equipo interinamente.",
-      "Christian Horner no es candidato; Antonello Coletta es una opción bajo reestructuración."
-    ],
-    "team": "ferrari",
-    "teamColor": "#E8002D",
-    "source": "Motorsport.com ES",
-    "originalLink": "https://es.motorsport.com/f1/news/sustituto-ferrari-vasseur-jefe-equipo/10882737/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-F1&amp;utm_term=News&amp;utm_content=es",
-    "date": "2026-12-14T12:23:57.000Z"
-  },
-  {
-    "slug": "perfil-y-funciones-de-los-directores-de-equipo-en-la-formula-1",
-    "title": "Perfil y funciones de los directores de equipo en la Fórmula 1",
-    "summary": "Los directores de F1 son empleados contratados que actúan como la cara pública y responsable del rendimiento de la escudería. A diferencia de los fundadores históricos, hoy operan bajo estructuras corporativas complejas y rinden cuentas a propietarios externos.",
-    "content": "<p>El director de equipo es el máximo responsable del rendimiento de la escudería y su representante público. A diferencia de figuras históricas como Colin Chapman (Lotus), Bruce McLaren o Frank Williams, que combinaban el diseño, la gestión y la conducción, los directores actuales son empleados contratados que no participan directamente en la operación técnica ni en la pista.</p><p>Estas figuras actúan como la cara visible del equipo, concediendo entrevistas y representando los intereses deportivos y políticos ante el organismo rector, comisarios y otras escuderías. Su posición refleja la integración de los equipos en organizaciones más amplias, donde comparten recursos y responden a propietarios externos que exigen retorno en resultados, como se observa en estructuras como Red Bull.</p>",
-    "category": "Equipo",
-    "keyPoints": [
-      "Los directores actuales son empleados contratados, a diferencia de los fundadores históricos que también pilotaban o diseñaban.",
-      "Su rol principal es ser la cara pública del equipo y gestionar relaciones políticas y deportivas con la FIA y otros equipos.",
-      "Operan dentro de estructuras corporativas más amplias y rinden cuentas a propietarios externos que exigen resultados."
-    ],
-    "team": "general",
-    "teamColor": "#e10600",
-    "source": "Motorsport.com ES",
-    "originalLink": "https://es.motorsport.com/f1/news/directores-equipo-formula1-quien-son-que-hacen/10348307/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-F1&amp;utm_term=News&amp;utm_content=es",
-    "date": "2026-12-14T11:06:26.000Z"
   }
 ]
