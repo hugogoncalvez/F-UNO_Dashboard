@@ -14,7 +14,7 @@
     "teamColor": "#0093CC",
     "source": "Olé",
     "originalLink": "https://www.ole.com.ar/autos/colapinto-dejo-f1-subio-tc-plenas-vacaciones_0_EC048ZAm2o.html",
-    "date": "2026-12-25T15:14:06.382Z"
+    "date": "2026-12-25T18:14:15.527Z"
   },
   {
     "slug": "colapinto-comparte-foto-con-messi-tras-despedida-de-tevez-en-la-bombonera",
@@ -31,7 +31,42 @@
     "teamColor": "#0093CC",
     "source": "Olé",
     "originalLink": "https://www.ole.com.ar/autos/franco-colapinto-foto-lionel-messi-despedida-tevez-posteo_0_t6ZLfGHlcv.html",
-    "date": "2026-12-25T15:14:05.382Z"
+    "date": "2026-12-25T18:14:14.527Z"
+  },
+  {
+    "slug": "piastri-la-adaptacion-a-los-monoplazas-de-2026-fue-su-mayor-reto-en-f1",
+    "title": "Piastri: La adaptación a los monoplazas de 2026 fue su mayor reto en F1",
+    "summary": "Oscar Piastri afirma que el cambio radical en el estilo de conducción exigido por los coches de 2026 fue su mayor desafío. El australiano cerró la temporada con tres podios, superando a Lando Norris en las dos últimas carreras.",
+    "content": "<p>Oscar Piastri reconoce que los monoplazas de Fórmula 1 de 2026 le exigieron un \"cambio radical\" en su estilo de conducción, describiéndolo como el mayor esfuerzo de adaptación de su carrera. El piloto de McLaren señala que la reducción de parámetros de las unidades de potencia en Miami, tras las tres primeras carreras, dejó a los coches con menor carga aerodinámica, lo que agravó la dificultad para adaptarse.</p><p>A pesar de las dificultades iniciales frente a su compañero Lando Norris, Piastri logró un buen final de temporada con tres podios consecutivos: terceros puestos en Las Vegas y Qatar, y un segundo lugar en Abu Dhabi. En las dos últimas carreras, el australiano terminó por delante de Norris, quien había dominado gran parte del curso, demostrando que Piastri se está acercando al nivel de rendimiento deseado.</p>",
+    "category": "Piloto",
+    "keyPoints": [
+      "Piastri califica la adaptación a los coches de 2026 como su mayor reto profesional.",
+      "El piloto obtuvo tres podios finales: 3º en Las Vegas, 3º en Qatar y 2º en Abu Dhabi.",
+      "Piastri superó a Lando Norris en las dos últimas carreras de la temporada."
+    ],
+    "team": "mclaren",
+    "teamColor": "#FF8000",
+    "source": "Motorsport.com ES",
+    "originalLink": "https://es.motorsport.com/f1/news/entrevista-piastri-primera-vez-tenido-esforzarme-tanto-adaptarme/10884907/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-F1&amp;utm_term=News&amp;utm_content=es",
+    "date": "2026-12-25T18:04:28.000Z"
+  },
+  {
+    "slug": "aston-martin-y-honda-vibraciones-y-falta-de-potencia-arruinan-la-temporada-2026",
+    "title": "Aston Martin y Honda: vibraciones y falta de potencia arruinan la temporada 2026",
+    "summary": "La alianza entre Aston Martin y Honda fracasó en 2026 debido a graves problemas de vibraciones y baja potencia del motor. Solo Fernando Alonso logró puntuar en tres carreras, manteniendo al equipo por delante de los debutantes.",
+    "content": "<p>Adrian Newey admitió en Australia que Aston Martin enfrentaba un año difícil tras llegar tarde y con un coche poco fiable a los test de pretemporada en Barcelona. Los monoplazas sufrieron vibraciones que dañaban las baterías y averías tempranas que causaron lesiones a Fernando Alonso y Lance Stroll, además de una unidad de potencia Honda carente de la potencia de sus rivales.</p><p>El equipo solo logró una llegada a meta en los tres primeros Grandes Premios, con Alonso terminando 18º en Japón. Honda resolvió el problema de vibraciones durante el parón de primavera, revelando que el chasis diseñado por Newey tenía un nivel respetable, aunque la falta de potencia y manejabilidad del motor lastró el rendimiento. La temporada cerró con tres puntuaciones de Alonso en Mónaco, Zandvoort y Sepang, suficientes para situar a Aston Martin por delante de los equipos debutantes.</p>",
+    "category": "Equipo",
+    "keyPoints": [
+      "Problemas de vibraciones y averías causaron lesiones a Alonso y Stroll en las primeras carreras.",
+      "Solo una llegada a meta en los tres primeros GPs; Alonso terminó 18º en Japón.",
+      "Honda solucionó las vibraciones en el parón de primavera, confirmando la viabilidad del chasis de Newey.",
+      "Alonso sumó puntos en Mónaco, Zandvoort y Sepang, únicos destellos de la temporada."
+    ],
+    "team": "aston-martin",
+    "teamColor": "#229971",
+    "source": "Motorsport.com ES",
+    "originalLink": "https://es.motorsport.com/f1/news/repaso-formula1-2026-aston-martin-pesadilla-honda/10884947/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-F1&amp;utm_term=News&amp;utm_content=es",
+    "date": "2026-12-25T16:39:34.000Z"
   },
   {
     "slug": "rivales-de-red-bull-aprovecharon-el-sistema-aduo-para-ganar-mejoras-en-f1-2026",
@@ -277,6 +312,23 @@
     "date": "2026-12-24T09:27:08.000Z"
   },
   {
+    "slug": "f1-2027-audi-honda-y-red-bull-ford-confirman-continuidad-ajustes-tecnicos-en-pot",
+    "title": "F1 2027: Audi, Honda y Red Bull-Ford confirman continuidad; ajustes técnicos en potencia",
+    "summary": "La parrilla de fabricantes de F1 se mantiene estable para 2027 con Audi, Honda y Red Bull-Ford. Se ajustan las potencias: el ICE sube a 420 kW y la batería a 4.5 MJ, eliminando el MGU-H.",
+    "content": "<p>Para la temporada 2027, la composición de la parrilla de fabricantes de Fórmula 1 permanece inalterada respecto a 2026. Audi continúa como nuevo proveedor, Honda mantiene su asociación oficial con Aston Martin y Red Bull, junto a Ford, sigue desarrollando su motor propio. Renault permanece fuera de la categoría como fabricante de motores.</p><p>Los reglamentos técnicos de 2027 introducen ajustes en la unidad de potencia turbohíbrida V6 1.6L. La potencia del motor de combustión interna (ICE) aumenta de 400 kW a 420 kW, mientras que la potencia eléctrica estándar baja de 350 kW a 300 kW, aunque se mantiene en 350 kW en modo de adelantamiento. La capacidad de la batería se eleva de 4.0 a 4.5 megajulios y la recuperación máxima de energía pasa de 350 kW a 375 kW. El componente MGU-H ha sido eliminado para simplificar el diseño y reducir costes, manteniendo la potencia total del sistema en torno a los 1.000 CV.</p>",
+    "category": "Técnica",
+    "keyPoints": [
+      "Parrilla 2027: Audi, Honda (Aston Martin) y Red Bull-Ford mantienen sus contratos.",
+      "Potencia ICE sube a 420 kW; potencia eléctrica estándar baja a 300 kW.",
+      "Capacidad de batería aumenta a 4.5 MJ y se elimina el componente MGU-H."
+    ],
+    "team": "pilotos",
+    "teamColor": "#e10600",
+    "source": "Motorsport.com ES",
+    "originalLink": "https://es.motorsport.com/f1/news/formel-1-antriebe-2027-alle-motorenpartner-und-vertragslaufzeiten/10884166/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-F1&amp;utm_term=News&amp;utm_content=es",
+    "date": "2026-12-24T08:45:16.000Z"
+  },
+  {
     "slug": "irvine-ferrari-no-puede-justificar-a-hamilton-o-leclerc-como-primer-piloto-por-s",
     "title": "Irvine: Ferrari no puede justificar a Hamilton o Leclerc como primer piloto por su igualdad",
     "summary": "Eddie Irvine señala que la paridad entre Hamilton y Leclerc impide designar un líder claro en Ferrari. La falta de jerarquía genera riesgo de restarse puntos, como ocurrió en la temporada 2026.",
@@ -377,6 +429,24 @@
     "source": "Motorsport.com ES",
     "originalLink": "https://es.motorsport.com/f1/news/mclaren-no-achacar-todos-problemas-motor-mercedes/10884414/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-F1&amp;utm_term=News&amp;utm_content=es",
     "date": "2026-12-23T18:06:07.000Z"
+  },
+  {
+    "slug": "red-bull-gana-5-de-las-ultimas-8-carreras-de-2026-y-verstappen-remonta-al-segund",
+    "title": "Red Bull gana 5 de las últimas 8 carreras de 2026 y Verstappen remonta al segundo puesto",
+    "summary": "Tras un inicio de temporada en la sexta posición, Red Bull dominó el cierre del campeonato 2026. Max Verstappen finalizó segundo en el mundial de pilotos, siendo el más puntuado en la segunda mitad de la temporada.",
+    "content": "<p>Red Bull cerró la temporada 2026 en la sexta posición tras un arranque complicado, pero ganó cinco de las últimas ocho carreras, superando al equipo campeón. Max Verstappen remontó hasta la segunda posición en la clasificación de pilotos, acumulando más puntos que Andrea Kimi Antonelli en la segunda mitad del año.</p><p>El rendimiento se debió a que el primer motor fabricado en Milton Keynes fue el punto fuerte del proyecto, mientras que el chasis resultó ser la debilidad inicial. La decisión de priorizar recursos en 2025 para asegurar la unidad de potencia generó un retraso inicial, pero la evolución mostrada a finales de 2026 ofrece confianza para 2027.</p>",
+    "category": "Equipo",
+    "keyPoints": [
+      "Red Bull ganó 5 de las últimas 8 carreras de la temporada 2026.",
+      "Max Verstappen finalizó segundo en el mundial de pilotos.",
+      "El motor fabricado en Milton Keynes fue el principal punto fuerte del equipo.",
+      "Verstappen superó a Andrea Kimi Antonelli en puntos en la segunda mitad de la temporada."
+    ],
+    "team": "redbull",
+    "teamColor": "#3671C6",
+    "source": "Motorsport.com ES",
+    "originalLink": "https://es.motorsport.com/f1/news/red-bull-doble-lectura-2026/10884660/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-F1&amp;utm_term=News&amp;utm_content=es",
+    "date": "2026-12-23T17:59:39.000Z"
   },
   {
     "slug": "hamilton-y-leclerc-el-verdadero-peso-de-los-pilotos-en-el-diseno-del-ferrari-sf-",
@@ -1666,75 +1736,5 @@
     "source": "Motorsport.com ES",
     "originalLink": "https://es.motorsport.com/f1/news/lando-norris-avisa-mercedes-seguira-siendo-el-equipo-a-batir-en-la-f1-2027/10883114/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-F1&amp;utm_term=News&amp;utm_content=es",
     "date": "2026-12-16T14:19:24.000Z"
-  },
-  {
-    "slug": "vasseur-el-deficit-de-ferrari-en-2026-no-es-solo-de-potencia-sino-de-integracion",
-    "title": "Vasseur: El déficit de Ferrari en 2026 no es solo de potencia, sino de integración",
-    "summary": "Fred Vasseur desmiente que Ferrari perdiera el título 2026 solo por falta de CV. Explica que el motor y el chasis se desarrollaron como un paquete integrado, con compromisos aerodinámicos y de peso.",
-    "content": "<p>Fred Vasseur, exjefe de equipo de Ferrari, rechazó la afirmación de Lewis Hamilton de que la Scuderia estaba entre 30 y 40 CV por detrás de Mercedes y Red Bull en la temporada 2026. Vasseur aclaró que el rendimiento no puede analizarse aislando la unidad de potencia del chasis, ya que ambos se desarrollaron como un conjunto integrado.</p><p>El exdirector técnico explicó que se tomaron decisiones de empaquetado que beneficiaban al chasis a costa de ciertos compromisos en el motor. Destacó dos factores clave: el concepto de ala de escape del SF-26, que aumentó la carga aerodinámica en curvas lentas pero redujo la velocidad en recta, y el uso de un turbo más pequeño. Esta última elección fue ventajosa en las salidas desde parado al inicio de la temporada, pero limitó la potencia total y se convirtió en un hándicap a medida que los rivales mejoraron sus propias salidas.</p>",
-    "category": "Técnica",
-    "keyPoints": [
-      "Vasseur niega la cifra de 30-40 CV de déficit frente a Mercedes y Red Bull.",
-      "El motor y el chasis de Ferrari se diseñaron como un paquete integrado con compromisos de empaquetado.",
-      "El turbo más pequeño del SF-26 mejoró las salidas iniciales pero limitó la potencia máxima.",
-      "El diseño del escape aumentó la carga aerodinámica en curvas lentas a costa de la velocidad en recta."
-    ],
-    "team": "ferrari",
-    "teamColor": "#E8002D",
-    "source": "Motorsport.com ES",
-    "originalLink": "https://es.motorsport.com/f1/news/deficit-ferrari-no-solo-potencia/10883201/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-F1&amp;utm_term=News&amp;utm_content=es",
-    "date": "2026-12-16T12:03:23.000Z"
-  },
-  {
-    "slug": "colapinto-rinde-homenaje-a-punch-con-camiseta-en-la-sede-de-alpine",
-    "title": "Colapinto rinde homenaje a Punch con camiseta en la sede de Alpine",
-    "summary": "Franco Colapinto visitó Enstone para despedir la temporada 2026 y mostró una camiseta en memoria del macaco viral Punch. El argentino cerró el año en la duodécima posición del Mundial con 35 puntos.",
-    "content": "<p>Franco Colapinto acudió a la sede de Alpine en Enstone para su último compromiso de 2026 antes de viajar a Argentina. Durante la visita, el piloto argentino mostró una camiseta con la imagen de Punch, el macaco japonés que se viralizó en febrero y falleció la semana pasada. Colapinto, quien definió al animal como su «Imperio Romano», pidió a los trabajadores organizar un homenaje en las instalaciones y admitió que duerme con la prenda.</p><p>En lo deportivo, el argentino cerró su segunda temporada con Alpine en la duodécima posición del Mundial de Constructores con 35 puntos. Sus mejores resultados fueron dos sextas plazas, logradas en Canadá y Las Vegas. La visita a Enstone incluyó también un encuentro con su compañero Pierre Gasly, con quien firmó autógrafos y repartió regalos antes de las vacaciones de invierno en el hemisferio norte.</p>",
-    "category": "Piloto",
-    "keyPoints": [
-      "Colapinto mostró una camiseta de Punch en la sede de Alpine en Enstone",
-      "El piloto terminó 12º en el Mundial de 2026 con 35 puntos",
-      "Sus mejores resultados fueron dos sextas plazas en Canadá y Las Vegas"
-    ],
-    "team": "alpine",
-    "teamColor": "#0093CC",
-    "source": "Motorsport.com ES",
-    "originalLink": "https://es.motorsport.com/f1/news/colapinto-visita-fabrica-alpine-mono-punch/10883175/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-F1&amp;utm_term=News&amp;utm_content=es",
-    "date": "2026-12-16T11:00:52.000Z"
-  },
-  {
-    "slug": "leclerc-se-despide-de-vasseur-sin-autocritica-tras-su-dimision-en-ferrari",
-    "title": "Leclerc se despide de Vasseur sin autocrítica tras su dimisión en Ferrari",
-    "summary": "Charles Leclerc publicó un mensaje de agradecimiento a Fred Vasseur tras su renuncia como jefe de Ferrari. El monegasco evitó cualquier referencia a las tensiones internas que precipitaron la salida del francés.",
-    "content": "<p>Charles Leclerc dedicó un mensaje en redes sociales a Fred Vasseur, quien dimitió como director de Ferrari en F1. El piloto monegasco, que publicó su post unas tres horas después que su compañero Lewis Hamilton, destacó el papel de Vasseur como mentor y su contribución a devolver a la Scuderia a la cima, sin mencionar las polémicas recientes.</p><p>Vasseur, quien aún tenía contrato vigente, decidió marcharse tras una temporada 2026 marcada por conflictos entre Leclerc y Hamilton. Ambos pilotos evitaron la autocrítica en sus despedidas públicas. Leclerc iniciará en 2027 su noveno año en Ferrari, mientras que Hamilton comenzará su tercero, dejando la gestión de su relación en manos del sucesor de Vasseur.</p>",
-    "category": "Equipo",
-    "keyPoints": [
-      "Fred Vasseur dimitió como jefe de Ferrari en F1.",
-      "Leclerc publicó su mensaje de despedida 3 horas después que Hamilton.",
-      "Ninguno de los dos pilotos hizo autocrítica pública por las tensiones internas.",
-      "Leclerc empezará su noveno curso en Ferrari en 2027."
-    ],
-    "team": "ferrari",
-    "teamColor": "#E8002D",
-    "source": "Motorsport.com ES",
-    "originalLink": "https://es.motorsport.com/f1/news/leclerc-despedida-vasseur-mensaje/10883148/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-F1&amp;utm_term=News&amp;utm_content=es",
-    "date": "2026-12-16T10:02:21.000Z"
-  },
-  {
-    "slug": "domenicali-defiende-el-reglamento-de-2026-y-promete-proteger-la-integridad-de-la",
-    "title": "Domenicali defiende el reglamento de 2026 y promete proteger la integridad de la F1",
-    "summary": "El CEO de la F1 celebra el título de Kimi Antonelli, el más joven de la historia, pero admite las críticas al nuevo reglamento. Asegura que protegerá la historia y los valores del deporte.",
-    "content": "<p>Stefano Domenicali, presidente y CEO de la Fórmula 1, ha publicado una carta de despedida de la temporada 2026 en la que destaca el campeonato de Andrea Kimi Antonelli. A sus 20 años, el piloto de Mercedes se convirtió en el campeón del mundo más joven de la historia y devolvió el título a Italia 73 años después, un logro que el dirigente italiano reconoció haber vivido con especial emoción.</p><p>Además de los éxitos deportivos, Domenicali abordó las críticas hacia el reglamento técnico de 2026, que generó debate por las carreras con adelantamientos percibidos como artificiales. El máximo responsable de la categoría admitió que algunas decisiones generaron opiniones divididas, pero reafirmó su compromiso personal: \"Siempre haré todo lo que esté en mi mano para proteger este deporte, su historia, sus valores y su integridad\".</p>",
-    "category": "Reglamento",
-    "keyPoints": [
-      "Kimi Antonelli es el campeón del mundo más joven de la historia (20 años).",
-      "El título devuelve la corona a Italia 73 años después.",
-      "Domenicali admite las críticas al reglamento de 2026 pero promete proteger la integridad de la F1."
-    ],
-    "team": "general",
-    "teamColor": "#e10600",
-    "source": "Motorsport.com ES",
-    "originalLink": "https://es.motorsport.com/f1/news/jefe-formula1-balance-temporada-2026/10883139/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-F1&amp;utm_term=News&amp;utm_content=es",
-    "date": "2026-12-16T09:36:36.000Z"
   }
 ]
