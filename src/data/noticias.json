@@ -14,7 +14,7 @@
     "teamColor": "#0093CC",
     "source": "Olé",
     "originalLink": "https://www.ole.com.ar/autos/colapinto-dejo-f1-subio-tc-plenas-vacaciones_0_EC048ZAm2o.html",
-    "date": "2026-12-27T18:14:08.741Z"
+    "date": "2026-12-28T11:14:06.149Z"
   },
   {
     "slug": "colapinto-enfrentara-34-carreras-en-f1-2027-con-dos-circuitos-nuevos",
@@ -31,7 +31,25 @@
     "teamColor": "#0093CC",
     "source": "Olé",
     "originalLink": "https://www.ole.com.ar/autos/francocolapinto-formula1-alpine-portimao-istanbulpark_0_P1dEOgoPky.html",
-    "date": "2026-12-27T18:14:07.741Z"
+    "date": "2026-12-28T11:14:05.149Z"
+  },
+  {
+    "slug": "red-bull-atribuye-su-mal-inicio-en-2026-al-desarrollo-prolongado-de-2025",
+    "title": "Red Bull atribuye su mal inicio en 2026 al desarrollo prolongado de 2025",
+    "summary": "Red Bull no sumó podios en las primeras cuatro carreras de 2026 tras priorizar el desarrollo del coche de 2025 hasta el final. Laurent Mekies defiende esa mentalidad competitiva que permitió a Verstappen pelear por el título el año pasado.",
+    "content": "<p>Red Bull arrancó la temporada 2026 sin conseguir ningún podio en las cuatro primeras citas, un escenario que llevó a Max Verstappen a ocupar la sexta posición del campeonato y a plantearse su retirada antes de renovar contrato. La escudería cayó a la zona media de la parrilla, con Verstappen eliminado en la Q2 en Japón, mientras Mercedes dominaba el inicio del año.</p><p>El director del equipo, Laurent Mekies, vinculó este retraso con la estrategia de 2025, cuando Red Bull prolongó el desarrollo del monoplaza anterior hasta el final de la temporada para pelear por el título. Mekies justificó la decisión: \"Nunca nos hemos arrepentido de haber apretado hasta la última carrera... Si tienes la más mínima oportunidad de luchar por el título, vas a aprovecharla\". Esta mentalidad permitió a Verstappen ganar seis de las últimas nueve carreras de 2025, cerrando el año por delante de Oscar Piastri, aunque detrás de Lando Norris.</p>",
+    "category": "Equipo",
+    "keyPoints": [
+      "Red Bull no logró podios en las primeras 4 carreras de 2026.",
+      "Verstappen llegó a estar 6º en el campeonato y consideró retirarse.",
+      "Laurent Mekies atribuye el retraso al desarrollo prolongado del coche de 2025.",
+      "En 2025, Verstappen ganó 6 de las últimas 9 carreras tras una remontada."
+    ],
+    "team": "redbull",
+    "teamColor": "#3671C6",
+    "source": "Motorsport.com ES",
+    "originalLink": "https://es.motorsport.com/f1/news/tres-factores-detras-complicado-inicio-red-bull-2026/10885172/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-F1&amp;utm_term=News&amp;utm_content=es",
+    "date": "2026-12-28T09:13:45.000Z"
   },
   {
     "slug": "alonso-rescata-el-chasis-del-aston-martin-2026-para-el-proyecto-2027",
@@ -1714,22 +1732,5 @@
     "source": "Motorsport.com ES",
     "originalLink": "https://es.motorsport.com/f1/news/asi-utiliza-aston-martin-inteligencia-artificial-escuchar-rivales/10883783/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-F1&amp;utm_term=News&amp;utm_content=es",
     "date": "2026-12-18T17:46:45.000Z"
-  },
-  {
-    "slug": "katsuta-gana-el-reto-off-road-de-red-bull-ante-hadjar-ekstrom-y-marti",
-    "title": "Katsuta gana el reto off-road de Red Bull ante Hadjar, Ekström y Martí",
-    "summary": "Takamoto Katsuta se coronó campeón tras empatar puntos con Mattias Ekström y ganar la carrera final. Isack Hadjar lideró el salto de longitud con 36 metros, pero cedió terreno en las pruebas de velocidad.",
-    "content": "<p>Isack Hadjar (F1), Takamoto Katsuta (WRC), Mattias Ekström (Dakar) y Pepe Martí (FE) compitieron en un desafío off-road de Red Bull. La competición constó de tres pruebas: salto de longitud, contrarreloj en buggy y una carrera final de cuatro vueltas con parrilla invertida y 'joker lap'.</p><p>En el salto, Hadjar logró 36 metros, superando a Katsuta (34 m), Ekström (28 m) y Martí (27 m). En la contrarreloj con buggy Taurus, Ekström marcó 1:00.00, seguido por Katsuta (1:00.84), Martí (+1.22s) y Hadjar (1:04.57). Katsuta y Ekström llegaron empatados a la final, donde Katsuta se impuso para obtener el título de 'campeón de las cuatro ruedas'.</p>",
-    "category": "Off-track",
-    "keyPoints": [
-      "Hadjar lideró el salto de longitud con 36 metros.",
-      "Ekström fue el más rápido en la contrarreloj con 1:00.00.",
-      "Katsuta ganó la carrera final y el título general."
-    ],
-    "team": "redbull",
-    "teamColor": "#3671C6",
-    "source": "Motorsport.com ES",
-    "originalLink": "https://es.motorsport.com/f1/news/hadjar-pepe-marti-reto-red-bull-coches-off-road/10883757/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-F1&amp;utm_term=News&amp;utm_content=es",
-    "date": "2026-12-18T15:07:13.000Z"
   }
 ]
