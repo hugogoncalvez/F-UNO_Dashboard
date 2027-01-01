@@ -15,7 +15,7 @@
     "teamColor": "#0093CC",
     "source": "Olé",
     "originalLink": "https://www.ole.com.ar/autos/43-franco-colapinto-toca-dorsales-pilotos-f1-formula-1-2027_0_uiknVucqos.html",
-    "date": "2027-01-01T15:14:27.425Z"
+    "date": "2027-01-01T18:14:03.618Z"
   },
   {
     "slug": "colapinto-cerro-2025-con-2045-km-en-bicicleta-por-las-rutas-de-buenos-aires",
@@ -32,7 +32,42 @@
     "teamColor": "#0093CC",
     "source": "Clarín Deportes",
     "originalLink": "https://www.clarin.com/deportes/franco-colapinto-termino-ano-pedaleando-2045-kilometros-horas-13-minutos-rutas-buenos-aires_0_XUUlZhnoRe.html",
-    "date": "2027-01-01T15:14:26.425Z"
+    "date": "2027-01-01T18:14:02.618Z"
+  },
+  {
+    "slug": "dani-miron-de-13-anos-cierra-2026-como-numero-uno-mundial-del-karting-fia",
+    "title": "Dani Mirón, de 13 años, cierra 2026 como número uno mundial del karting FIA",
+    "summary": "El piloto hispano-neerlandés Daniel Mirón lidera el ranking internacional de la FIA con 6.639 puntos, superando a Noah Baglin. Ferrari anunció en octubre su incorporación a su academia de jóvenes talentos.",
+    "content": "<p>Daniel Mirón, de 13 años y afincado en Alicante, ha finalizado la temporada 2026 en la primera posición del ranking internacional de karting de la FIA. Según la Real Federación Española de Automovilismo (RFEDA), Mirón acumuló 6.639 puntos, superando a los británicos Noah Baglin (6.612) y Will Green (6.172) entre los 1.131 pilotos clasificados.</p><p>El español logró el liderato tras vencer en la categoría OK Junior de la WSK Final Cup en Viterbo, Italia, donde remontó una desventaja de 109 puntos para ganar por 27. Además, fue subcampeón del mundo y de Europa, y campeón de la Champions of the Future Euro Series y la ROK Cup Superfinal. Ferrari confirmó en octubre su ingreso en su academia, y en 2027 Mirón competirá en la categoría OK.</p>",
+    "category": "Piloto",
+    "keyPoints": [
+      "Daniel Mirón (13 años) es el número 1 del ranking FIA de karting 2026 con 6.639 puntos.",
+      "Superó a Noah Baglin (6.612) tras ganar la WSK Final Cup en Viterbo.",
+      "Ferrari lo incorporó a su academia de jóvenes pilotos en octubre de 2026."
+    ],
+    "team": "ferrari",
+    "teamColor": "#E8002D",
+    "source": "Motorsport.com ES",
+    "originalLink": "https://es.motorsport.com/karting/news/dani-miron-joya-espanola-ferrari-acaba-2026-como-numero-uno-mundial-karting/10885890/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-F1&amp;utm_term=News&amp;utm_content=es",
+    "date": "2027-01-01T18:03:10.000Z"
+  },
+  {
+    "slug": "fia-confirma-cambios-en-f1-2027-reparto-energetico-58-42-y-30-kw-en-combustion",
+    "title": "FIA confirma cambios en F1 2027: reparto energético 58-42 y +30 kW en combustión",
+    "summary": "Nikolas Tombazis revela que los pilotos perciben un cambio notable en el simulador para 2027. El reglamento ajusta la potencia eléctrica a 300 kW y aumenta el flujo de combustible un 5%.",
+    "content": "<p>Nikolas Tombazis, director de monoplazas de la FIA, confirmó que los pilotos han probado las especificaciones de 2027 en el simulador y perciben una mejora significativa respecto a las problemáticas unidades de potencia de 2026. El objetivo es corregir el excesivo protagonismo de la carga de baterías mediante una reestructuración del reparto energético, que pasará de 53-47 a 58-42 a favor de la combustión.</p><p>Para 2027, la potencia del motor eléctrico se reduce de 350 kW a 300 kW (manteniendo el modo de 350 kW solo para adelantamientos), mientras que el motor de combustión gana potencia gracias a un incremento del 5% en el flujo de combustible. Tombazis estima un aumento neto de 30 kW o más en la potencia térmica. Las modificaciones se dividen en tres fases: ajustes de emergencia aplicados en el GP de Miami 2025, los cambios de 2027 y una última fase para 2028, que incluirá un aumento del 13% en el flujo de combustible y un depósito mayor, antes de congelar el desarrollo a mediados de esa temporada.</p>",
+    "category": "Técnica",
+    "keyPoints": [
+      "Reparto energético 2027: 58% combustión / 42% eléctrico.",
+      "Potencia eléctrica reducida a 300 kW (350 kW solo para overtaking).",
+      "Incremento del 5% en el flujo de combustible para 2027.",
+      "Fase 2028: +13% flujo de combustible y depósito mayor."
+    ],
+    "team": "pilotos",
+    "teamColor": "#e10600",
+    "source": "Motorsport.com ES",
+    "originalLink": "https://es.motorsport.com/f1/news/pilotos-cambios-notables-motores-2027-fia-exclusiva/10885901/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-F1&amp;utm_term=News&amp;utm_content=es",
+    "date": "2027-01-01T17:42:59.000Z"
   },
   {
     "slug": "alonso-quiero-estar-en-paz-y-no-dejar-la-f1-por-falta-de-resultados",
@@ -120,6 +155,24 @@
     "source": "Motorsport.com ES",
     "originalLink": "https://es.motorsport.com/f1/news/sueno-verstappen-dejarle-sin-pilotar-nunca-para-ferrari/10885819/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-F1&amp;utm_term=News&amp;utm_content=es",
     "date": "2027-01-01T10:03:19.000Z"
+  },
+  {
+    "slug": "sergio-perez-cadillac-f1-debe-priorizar-resultados-inmediatos-sobre-planes-a-lar",
+    "title": "Sergio Pérez: Cadillac F1 debe priorizar resultados inmediatos sobre planes a largo plazo",
+    "summary": "El mexicano advierte que el equipo no puede sacrificar el progreso actual por ambiciones futuras. La destitución de Graeme Lowdon y la llegada de Marcin Budkowski marcan un giro hacia la exigencia de resultados inmediatos.",
+    "content": "<p>Sergio Pérez, comprometido con Cadillac hasta finales de 2029, ha señalado que el equipo debe abandonar la mentalidad de esperar resultados a largo plazo. Según el piloto, en la Fórmula 1 el tiempo no garantiza el éxito, por lo que la cultura organizativa debe centrarse en actuar de inmediato para evitar el estancamiento.</p><p>Esta presión se materializó en el verano pasado con la destitución del jefe de equipo Graeme Lowdon y su sustitución por Marcin Budkowski, exdirector ejecutivo de Alpine. Aunque Cadillac logró colocar dos coches en la parrilla tras la aprobación de su inscripción en marzo de 2025, el equipo ha sufrido problemas de fiabilidad, especialmente en los frenos, y dificultades para desarrollar rendimiento. Mientras se construye la nueva fábrica en Fishers (Indianápolis) y se desarrollan motores en Charlotte, las operaciones actuales siguen basadas en Silverstone (Reino Unido) con tren motriz de Ferrari.</p>",
+    "category": "Equipo",
+    "keyPoints": [
+      "Sergio Pérez está comprometido con Cadillac hasta finales de 2029.",
+      "Graeme Lowdon fue destituido y reemplazado por Marcin Budkowski en verano.",
+      "El equipo enfrenta problemas de fiabilidad, particularmente en los frenos.",
+      "La nueva fábrica se construirá en Fishers, Indiana, mientras opera desde Silverstone."
+    ],
+    "team": "cadillac",
+    "teamColor": "#1e1e1e",
+    "source": "Motorsport.com ES",
+    "originalLink": "https://es.motorsport.com/f1/news/cadillac-tuvo-dejar-pensar-largo-plazo-vamos-contrarreloj/10885771/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-F1&amp;utm_term=News&amp;utm_content=es",
+    "date": "2027-01-01T09:39:03.000Z"
   },
   {
     "slug": "f1-en-navidad-jim-clark-y-graham-hill-decidieron-el-titulo-en-sudafrica-1962-196",
@@ -277,6 +330,23 @@
     "source": "Motorsport.com ES",
     "originalLink": "https://es.motorsport.com/f1/news/31-12-how-red-bull-made-major-strides-with-its-f1-engine-in-2026-without-aduo-upgrades/10885693/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-F1&amp;utm_term=News&amp;utm_content=es",
     "date": "2026-12-31T12:02:12.000Z"
+  },
+  {
+    "slug": "lando-norris-recibe-la-mbe-del-rey-carlos-iii-por-servicios-al-automovilismo-y-l",
+    "title": "Lando Norris recibe la MBE del rey Carlos III por servicios al automovilismo y la beneficencia",
+    "summary": "El piloto de McLaren fue nombrado Miembro de la Orden del Imperio Británico en la lista de Año Nuevo 2027. Norris considera este galardón más significativo que su título de F1 de 2025 por su impacto social.",
+    "content": "<p>Lando Norris ha sido incluido en la lista de distinciones de Año Nuevo de 2027 del rey Carlos III, recibiendo el título de Miembro de la Orden del Imperio Británico (MBE) por sus servicios al automovilismo y a la beneficencia. A sus 27 años, el piloto de McLaren calificó este reconocimiento como un logro \"casi más importante\" que su primer campeonato mundial de Fórmula 1, obtenido el 7 de diciembre de 2025 en Abu Dhabi, donde superó a Max Verstappen por dos puntos.</p><p>En declaraciones a BBC Sport, Norris destacó que conectar con personas y tener un impacto positivo, incluso \"salvar vidas\", tiene un valor superior a la gloria deportiva. Esta distinción refuerza su labor fuera de la pista, que incluye campañas con la organización de salud mental Mind y la cofundación en septiembre de 2026 de la escudería juvenil LN4 Fusion y el programa LN4 Legacy, diseñado para apoyar económicamente a jóvenes pilotos sin respaldo financiero.</p>",
+    "category": "Piloto",
+    "keyPoints": [
+      "Norris recibió la MBE en la lista de Año Nuevo 2027 del rey Carlos III.",
+      "El piloto considera el galardón más importante que su título de F1 de 2025.",
+      "Cofundó la escudería LN4 Fusion y el programa LN4 Legacy en septiembre de 2026."
+    ],
+    "team": "mclaren",
+    "teamColor": "#FF8000",
+    "source": "Motorsport.com ES",
+    "originalLink": "https://es.motorsport.com/f1/news/lando-norris-awarded-bigger-achievement-than-f1-title-in-new-years-honour-list/10885715/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-F1&amp;utm_term=News&amp;utm_content=es",
+    "date": "2026-12-31T11:29:38.000Z"
   },
   {
     "slug": "mclaren-pierde-el-tercer-puesto-de-constructores-ante-red-bull-en-2025",
@@ -1664,74 +1734,5 @@
     "source": "Olé",
     "originalLink": "https://www.ole.com.ar/autos/franco-colapinto-kiosco-san-andres-giles-gladys-ole_0_7oYR4A0NI6.html",
     "date": "2026-12-23T18:14:10.667Z"
-  },
-  {
-    "slug": "bernie-collins-mclaren-no-puede-culpar-solo-al-motor-mercedes-por-su-cuarto-pues",
-    "title": "Bernie Collins: McLaren no puede culpar solo al motor Mercedes por su cuarto puesto",
-    "summary": "El exestratega de Aston Martin señala que, además de las desventajas del motor comprado, McLaren tuvo fallos en el desarrollo del chasis. La escudería terminó cuarta en constructores, a un punto de Red Bull y 252 de Mercedes.",
-    "content": "<p>Bernie Collins, analista de Sky Sports, criticó la gestión de McLaren en la temporada 2026, argumentando que la escudería no puede atribuir su bajo rendimiento exclusivamente al motor Mercedes. Collins destacó que, al utilizar una unidad de potencia comprada, McLaren enfrentó dificultades técnicas iniciales, como la falta de datos precisos para definir las relaciones de cambio y la gestión del motor, lo que generó una desventaja competitiva frente a equipos con desarrollo propio.</p><p>El experto añadió que el desarrollo del chasis de McLaren también fue deficiente, rompiendo con su histórica fiabilidad en mejoras. La temporada concluyó con McLaren en cuarta posición del Mundial de Constructores, tras el rechazo de su recurso por la sanción a Lando Norris en Abu Dhabi. Quedaron a solo 1 punto de Red Bull (3º), 61 puntos de Ferrari (2º) y 252 de Mercedes (1º). En la clasificación de pilotos, Norris fue cuarto con 284 puntos y tres victorias, mientras que Oscar Piastri terminó séptimo con 200 puntos.</p>",
-    "category": "Equipo",
-    "keyPoints": [
-      "McClaren terminó 4º en Constructores 2026, a 1 punto de Red Bull y 252 de Mercedes.",
-      "Bernie Collins señala fallos en el desarrollo del chasis además de las limitaciones del motor Mercedes.",
-      "Lando Norris fue 4º en pilotos (284 pts, 3 victorias); Oscar Piastri 7º (200 pts)."
-    ],
-    "team": "mclaren",
-    "teamColor": "#FF8000",
-    "source": "Motorsport.com ES",
-    "originalLink": "https://es.motorsport.com/f1/news/mclaren-no-achacar-todos-problemas-motor-mercedes/10884414/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-F1&amp;utm_term=News&amp;utm_content=es",
-    "date": "2026-12-23T18:06:07.000Z"
-  },
-  {
-    "slug": "red-bull-gana-5-de-las-ultimas-8-carreras-de-2026-y-verstappen-remonta-al-segund",
-    "title": "Red Bull gana 5 de las últimas 8 carreras de 2026 y Verstappen remonta al segundo puesto",
-    "summary": "Tras un inicio de temporada en la sexta posición, Red Bull dominó el cierre del campeonato 2026. Max Verstappen finalizó segundo en el mundial de pilotos, siendo el más puntuado en la segunda mitad de la temporada.",
-    "content": "<p>Red Bull cerró la temporada 2026 en la sexta posición tras un arranque complicado, pero ganó cinco de las últimas ocho carreras, superando al equipo campeón. Max Verstappen remontó hasta la segunda posición en la clasificación de pilotos, acumulando más puntos que Andrea Kimi Antonelli en la segunda mitad del año.</p><p>El rendimiento se debió a que el primer motor fabricado en Milton Keynes fue el punto fuerte del proyecto, mientras que el chasis resultó ser la debilidad inicial. La decisión de priorizar recursos en 2025 para asegurar la unidad de potencia generó un retraso inicial, pero la evolución mostrada a finales de 2026 ofrece confianza para 2027.</p>",
-    "category": "Equipo",
-    "keyPoints": [
-      "Red Bull ganó 5 de las últimas 8 carreras de la temporada 2026.",
-      "Max Verstappen finalizó segundo en el mundial de pilotos.",
-      "El motor fabricado en Milton Keynes fue el principal punto fuerte del equipo.",
-      "Verstappen superó a Andrea Kimi Antonelli en puntos en la segunda mitad de la temporada."
-    ],
-    "team": "redbull",
-    "teamColor": "#3671C6",
-    "source": "Motorsport.com ES",
-    "originalLink": "https://es.motorsport.com/f1/news/red-bull-doble-lectura-2026/10884660/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-F1&amp;utm_term=News&amp;utm_content=es",
-    "date": "2026-12-23T17:59:39.000Z"
-  },
-  {
-    "slug": "hamilton-y-leclerc-el-verdadero-peso-de-los-pilotos-en-el-diseno-del-ferrari-sf-",
-    "title": "Hamilton y Leclerc: el verdadero peso de los pilotos en el diseño del Ferrari SF-26",
-    "summary": "Lewis Hamilton afirma haber influido en la suspensión y frenos del Ferrari 2026, pero Fred Vasseur aclara que los pilotos solo reportan debilidades. El equipo adoptó push-rod y frenos Carbone Industrie a petición del británico.",
-    "content": "<p>Lewis Hamilton asegura haber tenido un peso decisivo en el diseño del Ferrari SF-26 para 2026, la primera temporada tras su llegada desde Mercedes. El británico solicitó el cambio de la suspensión de doble pull-rod de 2025 a una configuración push-rod en ambos ejes, así como la adopción de discos de freno de Carbone Industrie (manteniendo pinzas y pastillas de Brembo). Charles Leclerc adoptó posteriormente esta misma combinación de frenos durante los test en Barcelona.</p><p>Fred Vasseur, exdirector del equipo, desmintió que los pilotos dicten las grandes decisiones de ingeniería, calificando esas especulaciones de \"una auténtica gilipollez\". Según Vasseur, el rol de Hamilton y Leclerc se limita a identificar debilidades generales del coche, como equilibrio, comportamiento o estabilidad, y comunicarlas al equipo para mejorar el rendimiento.</p>",
-    "category": "Equipo",
-    "keyPoints": [
-      "Ferrari cambió a suspensión push-rod en el SF-26 a petición de Hamilton.",
-      "Hamilton solicitó discos de freno Carbone Industrie; Leclerc los adoptó en Barcelona.",
-      "Fred Vasseur aclaró que los pilotos solo reportan debilidades, no diseñan el coche."
-    ],
-    "team": "ferrari",
-    "teamColor": "#E8002D",
-    "source": "Motorsport.com ES",
-    "originalLink": "https://es.motorsport.com/f1/news/influencia-leclerc-hamilton-diseno-coche-ferrari/10883789/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-F1&amp;utm_term=News&amp;utm_content=es",
-    "date": "2026-12-23T17:28:09.000Z"
-  },
-  {
-    "slug": "alonso-regala-pala-al-4-a-norris-y-recibe-body-de-piastri-en-el-secret-santa-de-",
-    "title": "Alonso regala pala al 4 a Norris y recibe body de Piastri en el Secret Santa de F1",
-    "summary": "El vídeo del intercambio de regalos de F1 en Abu Dhabi muestra la broma de Alonso a Norris con una pala tachada al 4. Piastri sorprendió al asturiano con un body para su hijo Leonard y una vela de Alpine.",
-    "content": "<p>Fernando Alonso entregó a Lando Norris una pala de pádel con el número 14, tachando el '1' para dejar visible el '4', el dorsal que Norris recuperará tras la coronación de Andrea Kimi Antonelli. La dedicatoria de Alonso, publicada el 23 de diciembre, bromeaba sobre el cambio de circunstancias, lo que provocó la risa de Norris, quien respondió que le había ganado en pádel.</p><p>Alonso recibió un regalo de Oscar Piastri que combinaba humor y sentimentalidad: una vela con la palabra 'Alpine' y un body para bebés con la letra 'L', inicial de su hijo Leonard. El detalle apuntaba directamente a la relación de Piastri con el equipo francés y la familia del bicampeón.</p>",
-    "category": "Off-track",
-    "keyPoints": [
-      "Alonso regaló una pala de pádel al 4 a Norris, burlándose de su cambio de dorsal.",
-      "Norris respondió bromeando que le había ganado en pádel a Alonso.",
-      "Piastri regaló a Alonso una vela de Alpine y un body con la letra 'L' para su hijo Leonard."
-    ],
-    "team": "pilotos",
-    "teamColor": "#e10600",
-    "source": "Motorsport.com ES",
-    "originalLink": "https://es.motorsport.com/f1/news/alonso-trolea-norris-piastri-sorprende-regalo-para-hijo-amigo-invisible-2/10884657/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-F1&amp;utm_term=News&amp;utm_content=es",
-    "date": "2026-12-23T16:34:36.000Z"
   }
 ]
