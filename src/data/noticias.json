@@ -15,7 +15,7 @@
     "teamColor": "#0093CC",
     "source": "Olé",
     "originalLink": "https://www.ole.com.ar/autos/43-franco-colapinto-toca-dorsales-pilotos-f1-formula-1-2027_0_uiknVucqos.html",
-    "date": "2027-01-01T18:14:03.618Z"
+    "date": "2027-01-02T11:14:02.571Z"
   },
   {
     "slug": "colapinto-cerro-2025-con-2045-km-en-bicicleta-por-las-rutas-de-buenos-aires",
@@ -32,7 +32,77 @@
     "teamColor": "#0093CC",
     "source": "Clarín Deportes",
     "originalLink": "https://www.clarin.com/deportes/franco-colapinto-termino-ano-pedaleando-2045-kilometros-horas-13-minutos-rutas-buenos-aires_0_XUUlZhnoRe.html",
-    "date": "2027-01-01T18:14:02.618Z"
+    "date": "2027-01-02T11:14:01.571Z"
+  },
+  {
+    "slug": "binotto-el-titulo-de-bortoleto-tendria-mas-merito-que-el-de-antonelli",
+    "title": "Binotto: El título de Bortoleto tendría más mérito que el de Antonelli",
+    "summary": "Mattia Binotto defiende que un Mundial de Gabriel Bortoleto con Audi sería un logro mayor que el de Antonelli, ya que implicaría construir el éxito desde cero. El jefe de Audi reconoce la frustración del piloto tras ver a sus rivales de F2 brillar en F1.",
+    "content": "<p>Mattia Binotto, jefe de equipo de Audi, explicó por qué un título mundial de Gabriel Bortoleto tendría más mérito que el de Andrea Kimi Antonelli. Binotto señaló que, a diferencia de Antonelli (Mercedes) o Isack Hadjar (Red Bull), Bortoleto optó por Sauber, que terminó último en el Mundial de Constructores de 2024, sabiendo que la escudería se convertiría en el equipo oficial de Audi en 2026.</p><p>El director de Audi reconoció la frustración de Bortoleto al ver cómo Hadjar logró su primera pole en F1 y Antonelli se convirtió en el campeón más joven de la historia, mientras Bortoleto ocupaba la 16ª posición en la parrilla. Binotto argumentó que el valor de un eventual título para Bortoleto radica en ser el primer campeón de la historia de Audi en F1, habiendo contribuido directamente al desarrollo del equipo desde sus inicios, lo cual considera un logro \"completamente diferente\" y mayor.</p>",
+    "category": "Equipo",
+    "keyPoints": [
+      "Bortoleto ganó la F2 en 2024 con 22,5 puntos de ventaja sobre Hadjar y 101,5 sobre Antonelli.",
+      "Binotto afirma que ser el primer campeón de Audi en F1 es un logro mayor que ganar con un equipo ya consolidado.",
+      "Bortoleto eligió Sauber (futuro Audi) sabiendo que terminaría último en 2024, a diferencia de Antonelli y Hadjar."
+    ],
+    "team": "pilotos",
+    "teamColor": "#e10600",
+    "source": "Motorsport.com ES",
+    "originalLink": "https://es.motorsport.com/f1/news/binotto-explica-titulo-bortoleto-valdria-mas/10885845/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-F1&amp;utm_term=News&amp;utm_content=es",
+    "date": "2027-01-02T10:22:24.000Z"
+  },
+  {
+    "slug": "ferrari-2026-innovacion-aerodinamica-penalizada-por-sobrepeso-y-motor-debil",
+    "title": "Ferrari 2026: Innovación aerodinámica penalizada por sobrepeso y motor débil",
+    "summary": "El SF-26 de Ferrari llegó con innovaciones como el alerón 'Maracena' y el dispositivo FTM, pero 15 kg de sobrepeso y falta de potencia lo dejaron por detrás de Mercedes. La ampliación del procedimiento de salida por la FIA eliminó una ventaja clave del diseño del turbo.",
+    "content": "<p>La temporada 2026 de Ferrari se caracterizó por un enfoque innovador bajo la dirección técnica de Loic Serra, quien debutó con el chasis SF-26. El coche incorporó el alerón trasero rotatorio 'Maracena' y el dispositivo FTM, un alerón de escape diseñado para maximizar la carga aerodinámica trasera aprovechando un vacío reglamentario. A pesar de liderar en rendimiento aerodinámico, el equipo no pudo competir con el dominio inicial de Mercedes debido a 15 kg de sobrepeso y a la insuficiente potencia de su motor, aunque mantuvo una ventaja clara sobre McLaren y Red Bull.</p><p>Una desventaja crítica surgió en las salidas: Ferrari diseñó un turbocompresor más pequeño para facilitar el arranque sin el sistema MGU-H, pero la FIA amplió el procedimiento de salida tras los test de invierno, neutralizando esta ventaja. Además, el diseño del turbo redujo la velocidad punta en rectas. Loic Serra defendió la integración del sistema, señalando que el dispositivo FTM comprometía la entrega de potencia y la resistencia aerodinámica a cambio de carga, un coste aceptado dentro de la filosofía de coche como conjunto.</p>",
+    "category": "Equipo",
+    "keyPoints": [
+      "El SF-26 fue el primer chasis desarrollado bajo la dirección técnica de Loic Serra.",
+      "El coche sufrió 15 kg de sobrepeso y déficit de potencia frente a Mercedes.",
+      "La FIA amplió el procedimiento de salida, eliminando la ventaja del turbo pequeño de Ferrari."
+    ],
+    "team": "ferrari",
+    "teamColor": "#E8002D",
+    "source": "Motorsport.com ES",
+    "originalLink": "https://es.motorsport.com/f1/news/repaso-ferrari-2026/10885960/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-F1&amp;utm_term=News&amp;utm_content=es",
+    "date": "2027-01-02T09:59:33.000Z"
+  },
+  {
+    "slug": "agenda-2027-liga-con-nuevo-formato-5-mundiales-y-fechas-clave-de-copas",
+    "title": "Agenda 2027: Liga con nuevo formato, 5 Mundiales y fechas clave de copas",
+    "summary": "La Liga Profesional 2027 estrena formato sin zonas con 30 partidos por club. El año incluye cinco Mundiales, la final de la Libertadores el 27 de noviembre y Superclásicos en abril y septiembre.",
+    "content": "<p>La Liga Profesional 2027 adopta un formato sin zonas donde cada club disputa 30 partidos: uno contra cada rival y dos contra su clásico. El Torneo Apertura se juega del 24 de enero al 6 de junio, mientras que el Clausura va del 4 de julio al 12 de diciembre. Los 16 primeros de cada torneo acceden a playoffs, y el campeón de la Liga se define por la Tabla Anual tras la fecha del 7 de noviembre. Habrá dos descensos: uno por la tabla anual y otro por promedios.</p><p>El calendario internacional es intenso: la Libertadores inicia el 3 de febrero (final el 27 de noviembre) y la Sudamericana el 3 de marzo (final el 20 de noviembre). Argentina albergará o participará en cinco Mundiales: handball (enero), fútbol femenino (desde el 24 de junio), vóley femenino y básquet (agosto), vóley masculino (septiembre) y rugby (desde el 1 de octubre). Los Superclásicos Boca-River están fijados para los fines de semana del 4 de abril y 12 de septiembre.</p>",
+    "category": "Off-track",
+    "keyPoints": [
+      "Liga 2027: Formato sin zonas, 30 partidos por club, 16 clasificados a playoffs.",
+      "Apertura: 24 de enero al 6 de junio. Clausura: 4 de julio al 12 de diciembre.",
+      "5 Mundiales en 2027: Handball, Fútbol Femenino, Vóley F/M, Básquet y Rugby.",
+      "Superclásicos: 4 de abril (Boca) y 12 de septiembre (River).",
+      "Finales de copas: Sudamericana el 20/11 y Libertadores el 27/11."
+    ],
+    "team": "general",
+    "teamColor": "#e10600",
+    "source": "Olé",
+    "originalLink": "https://www.ole.com.ar/futbol-primera/agenda-deportiva-2027-fixture-liga-profesional-2027-torneo-apertura-2027-torneo-clausura-2027-superclasico-2027-copa-argentina-2027-copa-libertadores-2027-recopa-boca-palmeiras-seleccion-argentina-2027-messi-40-anos-mundial-femenino-2027-mundial-rugby-2027-colapinto-f1-2027_0_YDegBTruCg.html",
+    "date": "2027-01-01T20:05:24.000Z"
+  },
+  {
+    "slug": "leclerc-defiende-su-vinculo-con-ferrari-tras-roces-con-hamilton-en-2026",
+    "title": "Leclerc defiende su vínculo con Ferrari tras roces con Hamilton en 2026",
+    "summary": "Leclerc separa la rivalidad interna del respeto por Hamilton, a quien considera una motivación. Tras un 2026 tenso con sanciones y órdenes de equipo, el monegasco reafirma su lealtad a la Scuderia.",
+    "content": "<p>En una entrevista con Sky Sport F1, Charles Leclerc estableció una línea divisoria entre la competencia interna y su lealtad a Ferrari. El monegasco reconoció que Hamilton fue una figura inspiradora durante sus años en karting y ve su convivencia como una oportunidad para aprender y demostrar su valía, priorizando ganar con la Scuderia.</p><p>La relación se tensó en 2026 tras un 2025 donde Leclerc dominó por 242 a 156 puntos. En 2026, Hamilton invirtió la dinámica: ganó 10-13 en clasificación pero superó a Leclerc en carreras, terminando quinto (283 pts) frente al sexto puesto del monegasco (262 pts). Los roces incluyeron un incidente en Monza, una sanción de 5 segundos a Leclerc en México y una colisión en Las Vegas con penalización de 10 segundos. La tensión culminó en Qatar, donde Ferrari ordenó a Leclerc mantener su posición.</p>",
+    "category": "Piloto",
+    "keyPoints": [
+      "Hamilton terminó 2026 en 5º con 283 puntos; Leclerc fue 6º con 262.",
+      "Leclerc recibió sanciones de 5s en México y 10s en Las Vegas por incidentes con Hamilton.",
+      "Ferrari ordenó a Leclerc mantener su posición en Qatar tras los roces previos."
+    ],
+    "team": "ferrari",
+    "teamColor": "#E8002D",
+    "source": "Motorsport.com ES",
+    "originalLink": "https://es.motorsport.com/f1/news/leclerc-mensaje-fans-ferrari-tras-ano-tensiones-hamilton/10885880/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-F1&amp;utm_term=News&amp;utm_content=es",
+    "date": "2027-01-01T18:59:13.000Z"
   },
   {
     "slug": "dani-miron-de-13-anos-cierra-2026-como-numero-uno-mundial-del-karting-fia",
@@ -1666,73 +1736,5 @@
     "source": "Motorsport.com ES",
     "originalLink": "https://es.motorsport.com/f1/news/irvine-explica-por-que-ferrari-no-puede-decantarse-numero-uno/10884320/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-F1&amp;utm_term=News&amp;utm_content=es",
     "date": "2026-12-24T07:50:30.000Z"
-  },
-  {
-    "slug": "fia-impone-cierre-obligatorio-de-9-dias-en-f1-que-esta-prohibido-y-que-se-permit",
-    "title": "FIA impone cierre obligatorio de 9 días en F1: qué está prohibido y qué se permite",
-    "summary": "La FIA prohíbe el desarrollo aerodinámico y la fabricación de piezas desde el 24 de diciembre hasta el 1 de enero. Los equipos no pueden externalizar tareas ni usar túneles de viento durante este periodo inamovible.",
-    "content": "<p>El artículo A1.2.2, sección F, del Reglamento operativo de la Fórmula 1 establece un cierre obligatorio de nueve días naturales consecutivos que comienza el 24 de diciembre. Esta pausa inamovible, vigente desde 2023, impide a los equipos y fabricantes de unidades de potencia realizar actividades de diseño, desarrollo y producción hasta el 2 de enero, fecha en la que se retoma la actividad plena.</p><p>Según el artículo F3.1.2, quedan prohibidas específicamente: la operación de túneles de viento, las simulaciones CFD para desarrollo aerodinámico, la fabricación de modelos y piezas, el montaje de componentes y cualquier trabajo de desarrollo por parte de empleados, consultores o subcontratistas. El reglamento prohíbe explícitamente eludir estas restricciones mediante teletrabajo o externalización, obligando a las escuderías a notificar el periodo de cierre a sus proveedores.</p>",
-    "category": "Reglamento",
-    "keyPoints": [
-      "Cierre obligatorio de 9 días naturales desde el 24 de diciembre hasta el 1 de enero.",
-      "Prohibición total de uso de túneles de viento, simulaciones CFD y fabricación de piezas.",
-      "Veda a la externalización de tareas o al teletrabajo para eludir las restricciones de desarrollo."
-    ],
-    "team": "general",
-    "teamColor": "#e10600",
-    "source": "Motorsport.com ES",
-    "originalLink": "https://es.motorsport.com/f1/news/paron-invernal-formula1-permitido-prohibido/10882732/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-F1&amp;utm_term=News&amp;utm_content=es",
-    "date": "2026-12-24T07:17:04.000Z"
-  },
-  {
-    "slug": "antonelli-todavia-estoy-lejos-de-mi-maximo-potencial-de-cara-a-la-f1-2027",
-    "title": "Antonelli: 'Todavía estoy lejos de mi máximo potencial' de cara a la F1 2027",
-    "summary": "El campeón del mundo Andrea Kimi Antonelli advierte a sus rivales que aún no ha alcanzado su techo de rendimiento. El piloto de Mercedes afronta su tercer año en F1 con la intención de mejorar sus resultados de 2026.",
-    "content": "<p>Andrea Kimi Antonelli, vigente campeón del mundo, ha declarado en el podcast oficial de la F1, 'Beyond the Grid', que todavía le queda mucho camino por recorrer para alcanzar su máximo nivel de rendimiento. El piloto de Mercedes, que disputará su tercera temporada en la máxima categoría en 2027, se muestra consciente de que su potencial es grande pero aún no ha sido explotado por completo.</p><p>Antonelli explicó que su objetivo es repetir y mejorar los resultados de la temporada 2026, donde vivió un punto de inflexión tras su primera victoria en el Gran Premio de China, seguida de una racha de cinco triunfos consecutivos. El italiano considera que haber ganado el Mundial le ha liberado de la presión de demostrar su valía, permitiéndole enfocarse en el aprendizaje continuo y la mejora técnica.</p>",
-    "category": "Piloto",
-    "keyPoints": [
-      "Antonelli será el vigente campeón del mundo en la temporada 2027.",
-      "El piloto de Mercedes afirma que aún no ha alcanzado su máximo potencial.",
-      "Su primera victoria en F1 fue en el Gran Premio de China, iniciando una racha de cinco triunfos seguidos."
-    ],
-    "team": "mercedes",
-    "teamColor": "#27F4D2",
-    "source": "Motorsport.com ES",
-    "originalLink": "https://es.motorsport.com/f1/news/antonelli-avisa-rivale-2027-todavia-lejos-alcanzar-maximo-potencial/10884077/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-F1&amp;utm_term=News&amp;utm_content=es",
-    "date": "2026-12-23T18:38:30.000Z"
-  },
-  {
-    "slug": "jack-doohan-correra-en-super-gt-2027-con-toyota-tras-salir-de-alpine",
-    "title": "Jack Doohan correrá en Super GT 2027 con Toyota tras salir de Alpine",
-    "summary": "Toyota confirmó que Jack Doohan disputará la temporada 2027 en la división GT500 del Super GT japonés. El australiano, reemplazado por Franco Colapinto en Alpine en 2025, buscará continuidad tras un año como reserva de Haas.",
-    "content": "<p>Toyota anunció oficialmente que Jack Doohan integrará su programa deportivo para la temporada 2027 en el Super GT japonés. El piloto australiano de 23 años competirá en la categoría principal, GT500, dentro del TR Team SARD, manejando el Toyota GR Supra número 39 junto a Yuhi Sekiguchi, campeón de la categoría en 2021.</p><p>Esta es la primera temporada completa de Doohan en el certamen asiático, una oportunidad para recuperar la regularidad tras su salida de la Fórmula 1. Doohan había perdido su butaca titular en Alpine a favor de Franco Colapinto durante el Gran Premio de Emilia-Romaña de 2025, tras lo cual pasó a ser reserva y luego piloto de Haas en 2026. El anuncio se realizó durante la presentación del plan deportivo de la marca japonesa para el próximo año.</p>",
-    "category": "Piloto",
-    "keyPoints": [
-      "Jack Doohan correrá en Super GT 2027 (GT500) con Toyota TR Team SARD.",
-      "Compartirá el Toyota GR Supra #39 con Yuhi Sekiguchi.",
-      "Doohan fue reemplazado por Franco Colapinto en Alpine en 2025 y fue reserva de Haas en 2026."
-    ],
-    "team": "alpine",
-    "teamColor": "#0093CC",
-    "source": "Olé",
-    "originalLink": "https://www.ole.com.ar/autos/jack-doohan-formula-1-alpine-franco-colapinto-super-gt_0_gnJxRZpJAc.html",
-    "date": "2026-12-23T18:14:11.667Z"
-  },
-  {
-    "slug": "colapinto-en-bici-por-san-andres-de-giles-no-lo-reconocieron-y-el-mismo-pidio-la",
-    "title": "Colapinto, en bici por San Andrés de Giles: no lo reconocieron y él mismo pidió la foto",
-    "summary": "Franco Colapinto visitó un kiosco en San Andrés de Giles durante sus vacaciones sin ser reconocido por la dueña. El propio piloto ofreció tomarse una foto de recuerdo antes de irse.",
-    "content": "<p>Franco Colapinto protagonizó un encuentro casual en San Andrés de Giles, localidad bonaerense donde reside su padre, Aníbal. El piloto de Fórmula 1 salió a andar en bicicleta y se detuvo en un kiosco ubicado en la esquina de Scully y Chacabuco, donde compró una botella de agua junto a un amigo. La dueña del local, Gladys, no lo reconoció durante la conversación inicial, que se extendió mientras el perro de la comerciante descansaba en el local.</p><p>La situación cambió cuando un vecino advirtió a Gladys que acababa de atender al piloto de F1. Antes de que se formara una multitud para pedir fotos, Colapinto tomó la iniciativa y le propuso a la kiosquera tomarse una imagen juntos en la entrada del negocio. Además, el piloto mostró entusiasmo al ver un sticker con el número 43 en la funda del celular de la hija de Gladys, confirmando que era su fanática.</p>",
-    "category": "Off-track",
-    "keyPoints": [
-      "Colapinto visitó un kiosco en la esquina de Scully y Chacabuco, San Andrés de Giles.",
-      "La dueña del local no lo reconoció hasta que un vecino se lo indicó.",
-      "El piloto ofreció personalmente la foto de recuerdo a la comerciante."
-    ],
-    "team": "alpine",
-    "teamColor": "#0093CC",
-    "source": "Olé",
-    "originalLink": "https://www.ole.com.ar/autos/franco-colapinto-kiosco-san-andres-giles-gladys-ole_0_7oYR4A0NI6.html",
-    "date": "2026-12-23T18:14:10.667Z"
   }
 ]
